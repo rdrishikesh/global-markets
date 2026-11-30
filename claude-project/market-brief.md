@@ -118,11 +118,12 @@ Prices are Yahoo Finance daily closes; macro figures are official releases. Stat
 
 ## Written analysis already produced (each item was checked against its sources)
 
-**Headline:** US stocks rose (S&P 500 1.60%, Nasdaq Composite 2.31%) as investors bought battered AI shares (Mint), but CNBC reported the S&P 500 is in a November correction.
-- Company effect, Nvidia (mixed on sp500, nasdaq): CNBC said Huang's return did little to ease AI jitters. Weights are not provided.
-- Company effect, Broadcom (up on sp500, nasdaq): Mint named Broadcom among shares that rebounded as investors returned to battered AI shares.
-- Company effect, SAP (mixed on dax, eurostoxx50): CNBC reported SAP is reportedly cutting at least 10,000 jobs in an AI push.
-- Company effect, Imperial Brands (up on ftse100): Morningstar said Imperial Brands lit up the FTSE as stocks rallied; Bloomberg reported Altria and Japan Tobacco eye Imperial.
+**Headline:** US stocks rebounded as battered AI shares gained: S&P 500 1d 1.60%, Nasdaq Composite 1d 2.31%, though both remain down over 1m (-5.77% and -9.12%).
+- Company effect, Nvidia (up on sp500, nasdaq): Yahoo Finance reported Nvidia was among names that bounced back as stocks surged $3.5 trillion; CNBC said Huang's return sparked a fleeting rally.
+- Company effect, Broadcom (up on sp500, nasdaq): Mint reported Broadcom shares rebounded as investors returned to battered AI shares.
+- Company effect, Imperial Brands (up on ftse100): Morningstar's London close headline said Imperial Brands lit up the FTSE as stocks rallied.
+- Company effect, Tata Consultancy Services (down on nifty50, sensex): Mint named TCS among stocks leading losses in the Nifty 50 and Sensex.
+- Company effect, Infosys (down on nifty50, sensex): Mint named Infosys among stocks leading losses in the Nifty 50 and Sensex.
 
 ## Headlines collected today
 
@@ -190,7 +191,6 @@ Prices are Yahoo Finance daily closes; macro figures are official releases. Stat
 ## Data warnings
 
 - 6 news feed(s) could not be read this time: Federal Reserve press releases (HTTP 404); Euronews business (HTTP 406); Guardian business (HTTP 403); Google News: site:economist.com stock markets indices (no items); Google News: site:economist.com central bank inflation oil dollar (no items); Google News: Bovespa Brazil Mexico stocks (no items).
-- The written analysis is from 2026-11-27 and is being refreshed; the numbers are current.
 
 ## How to use this file
 
