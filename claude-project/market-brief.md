@@ -82,9 +82,10 @@ Prices are Yahoo Finance daily closes; macro figures are official releases. Stat
 
 ## Written analysis already produced (each item was checked against its sources)
 
-**Headline:** Wall Street rebounded on tech and AI: Nasdaq Composite 1d 1.45%, S&P 500 0.65%, VIX down 7.77% to 21.96, after Yahoo Finance reported tech's worst November in 18 years.
-- Company effect, Alphabet (up on sp500, nasdaq): Wall Street ended higher led by rebounding Alphabet and other AI stocks, according to Reuters-style wire reports carried by the Straits Times and Mint.
-- Company effect, Nvidia (mixed on nasdaq, sp500): Nvidia is overhauling export-control compliance, per Bloomberg and the FT, on the eve of CEO testimony to Congress; the notes describe scrutiny, not an index effect.
+**Headline:** Europe and Asia-Pacific closed mostly higher on 2026-12-01 (Euro Stoxx 50 0.67%, Nikkei 225 0.46%); WSJ and Bloomberg point to a tech/AI rally, while euro zone inflation eased to 3.7%.
+- Company effect, Nvidia (up on sp500, nasdaq): Investing.com reported Wall St futures climbed amid a report that Trump is mulling an Nvidia stake.
+- Company effect, Meta Platforms (up on sp500, nasdaq): Investing.com headlined Meta stock gaining today.
+- Company effect, Mahindra & Mahindra (down on sensex): Business Standard: M&M shares tank 4% to become top Sensex loser after November auto sales disappointed.
 
 ## Headlines collected today
 
@@ -152,7 +153,6 @@ Prices are Yahoo Finance daily closes; macro figures are official releases. Stat
 ## Data warnings
 
 - 5 news feed(s) could not be read this time: Euronews business (HTTP 406); Guardian business (HTTP 403); Google News: site:barrons.com central bank inflation oil dollar (no items); Google News: site:economist.com central bank inflation oil dollar (no items); Google News: Bovespa Brazil Mexico stocks (no items).
-- The written analysis is from 2026-12-01 and is being refreshed; the numbers are current.
 
 ## How to use this file
 
