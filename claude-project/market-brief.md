@@ -118,12 +118,9 @@ Prices are Yahoo Finance daily closes; macro figures are official releases. Stat
 
 ## Written analysis already produced (each item was checked against its sources)
 
-**Headline:** US stocks rebounded as battered AI shares gained: S&P 500 1d 1.60%, Nasdaq Composite 1d 2.31%, though both remain down over 1m (-5.77% and -9.12%).
-- Company effect, Nvidia (up on sp500, nasdaq): Yahoo Finance reported Nvidia was among names that bounced back as stocks surged $3.5 trillion; CNBC said Huang's return sparked a fleeting rally.
-- Company effect, Broadcom (up on sp500, nasdaq): Mint reported Broadcom shares rebounded as investors returned to battered AI shares.
-- Company effect, Imperial Brands (up on ftse100): Morningstar's London close headline said Imperial Brands lit up the FTSE as stocks rallied.
-- Company effect, Tata Consultancy Services (down on nifty50, sensex): Mint named TCS among stocks leading losses in the Nifty 50 and Sensex.
-- Company effect, Infosys (down on nifty50, sensex): Mint named Infosys among stocks leading losses in the Nifty 50 and Sensex.
+**Headline:** Wall Street rebounded on tech and AI: Nasdaq Composite 1d 1.45%, S&P 500 0.65%, VIX down 7.77% to 21.96, after Yahoo Finance reported tech's worst November in 18 years.
+- Company effect, Alphabet (up on sp500, nasdaq): Wall Street ended higher led by rebounding Alphabet and other AI stocks, according to Reuters-style wire reports carried by the Straits Times and Mint.
+- Company effect, Nvidia (mixed on nasdaq, sp500): Nvidia is overhauling export-control compliance, per Bloomberg and the FT, on the eve of CEO testimony to Congress; the notes describe scrutiny, not an index effect.
 
 ## Headlines collected today
 
@@ -191,7 +188,6 @@ Prices are Yahoo Finance daily closes; macro figures are official releases. Stat
 ## Data warnings
 
 - 7 news feed(s) could not be read this time: Federal Reserve press releases (HTTP 404); Euronews business (HTTP 406); Guardian business (HTTP 403); Google News: site:barrons.com central bank inflation oil dollar (no items); Google News: site:economist.com central bank inflation oil dollar (no items); Google News: Hang Seng China stocks PBOC (no items).
-- The written analysis is from 2026-11-30 and is being refreshed; the numbers are current.
 
 ## How to use this file
 
