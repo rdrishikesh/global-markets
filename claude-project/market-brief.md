@@ -118,10 +118,9 @@ Prices are Yahoo Finance daily closes; macro figures are official releases. Stat
 
 ## Written analysis already produced (each item was checked against its sources)
 
-**Headline:** Europe and Asia-Pacific closed mostly higher on 2026-12-01 (Euro Stoxx 50 0.67%, Nikkei 225 0.46%); WSJ and Bloomberg point to a tech/AI rally, while euro zone inflation eased to 3.7%.
-- Company effect, Nvidia (up on sp500, nasdaq): Investing.com reported Wall St futures climbed amid a report that Trump is mulling an Nvidia stake.
-- Company effect, Meta Platforms (up on sp500, nasdaq): Investing.com headlined Meta stock gaining today.
-- Company effect, Mahindra & Mahindra (down on sensex): Business Standard: M&M shares tank 4% to become top Sensex loser after November auto sales disappointed.
+**Headline:** Wall Street rose on 2026-12-01 as the AI trade steadied (S&P 500 1d 0.81%, Nasdaq 1d 1.31%), the US 10-year yield closed at 5.05, and India's Sensex fell 1d -1.10% on 2026-12-02.
+- Company effect, Nvidia (mixed on nasdaq, sp500): WSJ reported Jensen Huang's congressional testimony raised concerns of more regulatory scrutiny; FT reported he admitted chips were smuggled into China. Effect on index weights is not stated.
+- Company effect, Samsung Electronics and SK Hynix (up on kospi): FT reported KOSPI rose for a fifth day, driven by gains for Samsung and SK Hynix.
 
 ## Headlines collected today
 
@@ -189,7 +188,6 @@ Prices are Yahoo Finance daily closes; macro figures are official releases. Stat
 ## Data warnings
 
 - 3 news feed(s) could not be read this time: Guardian business (HTTP 403); Google News: site:economist.com central bank inflation oil dollar (no items); Google News: Bovespa Brazil Mexico stocks (no items).
-- The written analysis is from 2026-12-01 and is being refreshed; the numbers are current.
 
 ## How to use this file
 
