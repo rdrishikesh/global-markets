@@ -118,9 +118,9 @@ Prices are Yahoo Finance daily closes; macro figures are official releases. Stat
 
 ## Written analysis already produced (each item was checked against its sources)
 
-**Headline:** Wall Street rose on 2026-12-01 as the AI trade steadied (S&P 500 1d 0.81%, Nasdaq 1d 1.31%), the US 10-year yield closed at 5.05, and India's Sensex fell 1d -1.10% on 2026-12-02.
-- Company effect, Nvidia (mixed on nasdaq, sp500): WSJ reported Jensen Huang's congressional testimony raised concerns of more regulatory scrutiny; FT reported he admitted chips were smuggled into China. Effect on index weights is not stated.
-- Company effect, Samsung Electronics and SK Hynix (up on kospi): FT reported KOSPI rose for a fifth day, driven by gains for Samsung and SK Hynix.
+**Headline:** US tech's rebound stalled after Jensen Huang's testimony (Nasdaq Composite 1d -0.32%, S&P 500 1d 0.18%, Dow 1d 0.78%), while the FTSE 100 posted a record close (Morningstar) and WSJ said the dollar rose to a 21-month high.
+- Company effect, Nvidia (down on sp500, nasdaq): FT reported Nvidia shares were lower after CEO Jensen Huang's admission that chips had been smuggled into China; WSJ reported tech stocks fell after lawmakers' dissatisfaction with his testimony.
+- Company effect, Macy's (down on sp500): CNBC reported Macy's stock dropped 15% as guidance underwhelmed Wall Street.
 
 ## Headlines collected today
 
@@ -188,7 +188,6 @@ Prices are Yahoo Finance daily closes; macro figures are official releases. Stat
 ## Data warnings
 
 - 2 news feed(s) could not be read this time: Guardian business (HTTP 403); Google News: site:economist.com central bank inflation oil dollar (no items).
-- The written analysis is from 2026-12-02 and is being refreshed; the numbers are current.
 
 ## How to use this file
 
