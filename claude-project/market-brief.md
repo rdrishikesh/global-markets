@@ -118,10 +118,9 @@ Prices are Yahoo Finance daily closes; macro figures are official releases. Stat
 
 ## Written analysis already produced (each item was checked against its sources)
 
-**Headline:** US indices closed mixed as the AI rebound stalled amid Nvidia scrutiny, FTSE 100 set a record close, Indian benchmarks fell, and WSJ reported the dollar at a 21-month high on Fed rate-rise bets.
-- Company effect, Nvidia (down on sp500, nasdaq): WSJ reported tech stocks falling after lawmakers criticised CEO Jensen Huang's testimony on China dealings; FT reported shares lower after his admission that chips had been smuggled into China.
-- Company effect, Marvell (down on sp500, nasdaq): Yahoo Finance reported Wall Street futures pointing to a mixed open as Nvidia and Marvell shares retreated.
-- Company effect, Macy's (down on sp500): CNBC reported the stock down 15% as guidance underwhelmed, despite a sixth consecutive quarter of comparable sales growth.
+**Headline:** US stocks ended mixed as Nvidia's Senate testimony and a quantum-security scare shook crypto: S&P 500 0.06%, Nasdaq 0.34%, Dow -0.20%, bitcoin -9.09%.
+- Company effect, Nvidia (down on sp500, nasdaq, dow): CEO Jensen Huang faced bipartisan Senate scrutiny over China chip exports; WSJ reported traders rotating out of Nvidia into other chip makers in a mixed session.
+- Company effect, Toronto-Dominion Bank (up on tsx): WSJ reported TD lifting its dividend a second time this year as quarterly earnings climbed; Investing.com said bank earnings helped the TSX edge higher.
 
 ## Headlines collected today
 
@@ -189,7 +188,6 @@ Prices are Yahoo Finance daily closes; macro figures are official releases. Stat
 ## Data warnings
 
 - 5 news feed(s) could not be read this time: Euronews business (HTTP 406); Guardian business (HTTP 403); Google News: site:economist.com stock markets indices (no items); Google News: site:economist.com central bank inflation oil dollar (no items); Google News: Hang Seng China stocks PBOC (no items).
-- The written analysis is from 2026-12-03 and is being refreshed; the numbers are current.
 
 ## How to use this file
 
