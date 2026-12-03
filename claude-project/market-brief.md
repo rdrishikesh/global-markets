@@ -118,9 +118,10 @@ Prices are Yahoo Finance daily closes; macro figures are official releases. Stat
 
 ## Written analysis already produced (each item was checked against its sources)
 
-**Headline:** US tech's rebound stalled after Jensen Huang's testimony (Nasdaq Composite 1d -0.32%, S&P 500 1d 0.18%, Dow 1d 0.78%), while the FTSE 100 posted a record close (Morningstar) and WSJ said the dollar rose to a 21-month high.
-- Company effect, Nvidia (down on sp500, nasdaq): FT reported Nvidia shares were lower after CEO Jensen Huang's admission that chips had been smuggled into China; WSJ reported tech stocks fell after lawmakers' dissatisfaction with his testimony.
-- Company effect, Macy's (down on sp500): CNBC reported Macy's stock dropped 15% as guidance underwhelmed Wall Street.
+**Headline:** US indices closed mixed as the AI rebound stalled amid Nvidia scrutiny, FTSE 100 set a record close, Indian benchmarks fell, and WSJ reported the dollar at a 21-month high on Fed rate-rise bets.
+- Company effect, Nvidia (down on sp500, nasdaq): WSJ reported tech stocks falling after lawmakers criticised CEO Jensen Huang's testimony on China dealings; FT reported shares lower after his admission that chips had been smuggled into China.
+- Company effect, Marvell (down on sp500, nasdaq): Yahoo Finance reported Wall Street futures pointing to a mixed open as Nvidia and Marvell shares retreated.
+- Company effect, Macy's (down on sp500): CNBC reported the stock down 15% as guidance underwhelmed, despite a sixth consecutive quarter of comparable sales growth.
 
 ## Headlines collected today
 
