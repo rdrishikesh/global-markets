@@ -118,9 +118,11 @@ Prices are Yahoo Finance daily closes; macro figures are official releases. Stat
 
 ## Written analysis already produced (each item was checked against its sources)
 
-**Headline:** US stocks ended mixed as Nvidia's Senate testimony and a quantum-security scare shook crypto: S&P 500 0.06%, Nasdaq 0.34%, Dow -0.20%, bitcoin -9.09%.
-- Company effect, Nvidia (down on sp500, nasdaq, dow): CEO Jensen Huang faced bipartisan Senate scrutiny over China chip exports; WSJ reported traders rotating out of Nvidia into other chip makers in a mixed session.
-- Company effect, Toronto-Dominion Bank (up on tsx): WSJ reported TD lifting its dividend a second time this year as quarterly earnings climbed; Investing.com said bank earnings helped the TSX edge higher.
+**Headline:** AI-led tech sell-off hit Wall Street (Nasdaq -2.22%, S&P 500 -1.35%) as the FT reported a surprise loss of 6,000 US jobs; the FTSE 100 closed at a high (+0.46%).
+- Company effect, Nvidia (down on nasdaq, sp500): Yahoo Finance reported Nvidia and AMD led the AI sell-off as the Nasdaq plunged nearly 2% at midday.
+- Company effect, AMD (down on nasdaq): Yahoo Finance reported AMD, with Nvidia, led the AI sell-off that pulled the Nasdaq lower.
+- Company effect, Broadcom (down on nasdaq, sp500): Mint reported Broadcom among AI chip stocks falling sharply after reports OpenAI was missing revenue targets.
+- Company effect, Axis Bank (up on nifty50, sensex): Business Standard reported Axis Bank rose the most, up over 3 per cent, as banks led the rally despite the RBI hike.
 
 ## Headlines collected today
 
@@ -188,7 +190,7 @@ Prices are Yahoo Finance daily closes; macro figures are official releases. Stat
 ## Data warnings
 
 - 4 news feed(s) could not be read this time: Guardian business (HTTP 403); Google News: site:economist.com stock markets indices (no items); Google News: site:economist.com central bank inflation oil dollar (no items); Google News: Hang Seng China stocks PBOC (no items).
-- The written analysis is from 2026-12-03 and is being refreshed; the numbers are current.
+- Dropped "Stress in lower-rated and private credit": it must cite at least one source note and one market data series.
 
 ## How to use this file
 
