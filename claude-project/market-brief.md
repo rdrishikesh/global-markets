@@ -118,11 +118,10 @@ Prices are Yahoo Finance daily closes; macro figures are official releases. Stat
 
 ## Written analysis already produced (each item was checked against its sources)
 
-**Headline:** AI-led tech sell-off hit Wall Street (Nasdaq -2.22%, S&P 500 -1.35%) as the FT reported a surprise loss of 6,000 US jobs; the FTSE 100 closed at a high (+0.46%).
-- Company effect, Nvidia (down on nasdaq, sp500): Yahoo Finance reported Nvidia and AMD led the AI sell-off as the Nasdaq plunged nearly 2% at midday.
-- Company effect, AMD (down on nasdaq): Yahoo Finance reported AMD, with Nvidia, led the AI sell-off that pulled the Nasdaq lower.
-- Company effect, Broadcom (down on nasdaq, sp500): Mint reported Broadcom among AI chip stocks falling sharply after reports OpenAI was missing revenue targets.
-- Company effect, Axis Bank (up on nifty50, sensex): Business Standard reported Axis Bank rose the most, up over 3 per cent, as banks led the rally despite the RBI hike.
+**Headline:** Reuters reported a sharp Wall Street drop as Nvidia sparked fresh AI worries: S&P 500 1d -1.47%, Nasdaq Composite 1d -2.37%, while FTSE 100 gained 0.46%.
+- Company effect, Nvidia (down on sp500, nasdaq): Financial Times reported Nvidia found material weaknesses in financial-reporting controls and is unable to file its quarterly report; Reuters tied the sharp Wall Street drop to Nvidia.
+- Company effect, TD Bank (up on tsx): WSJ reported Toronto-Dominion Bank is lifting its dividend for a second time this year as quarterly earnings climb.
+- Company effect, TSMC (mixed on taiex): CNBC reported TSMC added $100 billion to its Arizona buildout, raising investment to $265 billion; the notes give no stated index effect.
 
 ## Headlines collected today
 
@@ -190,7 +189,6 @@ Prices are Yahoo Finance daily closes; macro figures are official releases. Stat
 ## Data warnings
 
 - 5 news feed(s) could not be read this time: Guardian business (HTTP 403); Google News: site:economist.com stock markets indices (no items); Google News: site:economist.com central bank inflation oil dollar (no items); Google News: Hang Seng China stocks PBOC (no items); Google News: Bovespa Brazil Mexico stocks (no items).
-- The written analysis is from 2026-12-04 and is being refreshed; the numbers are current.
 
 ## How to use this file
 
