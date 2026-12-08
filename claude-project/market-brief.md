@@ -118,10 +118,9 @@ Prices are Yahoo Finance daily closes; macro figures are official releases. Stat
 
 ## Written analysis already produced (each item was checked against its sources)
 
-**Headline:** Nvidia and Tesla led a US tech sell-off (Nasdaq -1.49%, VIX 23.26); Asian indices mostly rebounded, with KOSPI up 2.00%, as a Federal Reserve decision loomed.
-- Company effect, Nvidia (down on sp500, nasdaq, taiex): Scrutiny over governance, delayed filings and possible export limits dragged US tech; Bloomberg tied Taiwan's slide to Nvidia reviewing chip shipments.
-- Company effect, Tesla (down on sp500, nasdaq): Merger talks with SpaceX collapsed over valuation, with a reported $168 billion wiped off Tesla's market value.
-- Company effect, British American Tobacco (mixed on ftse100): Announced a £1.5 billion buyback and guided 2027 growth in line with 2026; the index effect is not stated in the notes.
+**Headline:** US indices rose ahead of the Fed decision (S&P 500 0.48%, Nasdaq 0.84%) while major European indices were flat to lower; 20-day volatility percentiles stay high.
+- Company effect, Nvidia (down on sp500, nasdaq): The FT reported the US stock rebound fizzled as Nvidia fell further amid volatility in the AI trade.
+- Company effect, Tesla (down on nasdaq, sp500): WSJ reported Tesla extended its slide after failed SpaceX talks; Mint said investors are reassessing its growth prospects and valuation.
 
 ## Headlines collected today
 
@@ -189,7 +188,6 @@ Prices are Yahoo Finance daily closes; macro figures are official releases. Stat
 ## Data warnings
 
 - 5 news feed(s) could not be read this time: Euronews business (HTTP 406); Guardian business (HTTP 403); Google News: site:economist.com stock markets indices (no items); Google News: site:economist.com central bank inflation oil dollar (no items); Google News: Bovespa Brazil Mexico stocks (no items).
-- The written analysis is from 2026-12-08 and is being refreshed; the numbers are current.
 
 ## How to use this file
 
