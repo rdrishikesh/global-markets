@@ -1,4 +1,4 @@
-# Market brief (generated 2026-12-08T08:11:22.747Z)
+# Market brief (generated 2026-12-08T21:59:56.284Z)
 
 Prices are Yahoo Finance daily closes; macro figures are official releases. Statistics are computed by code. Base rates describe the past and are not predictions.
 
@@ -6,45 +6,45 @@ Prices are Yahoo Finance daily closes; macro figures are official releases. Stat
 
 | Index | Region | Last | 1d | 5d | 1m | YTD | vs 200d avg | RSI14 | Drawdown |
 |---|---|---|---|---|---|---|---|---|---|
-| S&P 500 | Americas | 7222.54 | -1.02% | -1.66% | -1.78% | +5.51% | -1.99% | 41.72 | -7.63% |
-| Dow Jones Industrial Average | Americas | 50420.61 | -0.67% | -0.79% | -2.14% | +4.90% | -0.78% | 44.78 | -7.23% |
-| Nasdaq Composite | Americas | 23826.04 | -1.49% | -2.67% | -2.01% | +2.51% | -5.55% | 41.59 | -13.67% |
-| Russell 2000 | Americas | 2725.26 | -1.72% | -0.95% | -0.17% | +9.80% | -3.26% | 46.11 | -11.18% |
-| S&P/TSX Composite | Americas | 35298.10 | -0.45% | +0.99% | -1.37% | +11.31% | +1.19% | 51.33 | -4.49% |
-| Bovespa | Americas | 168867.00 | -0.83% | -5.32% | +1.61% | +4.80% | -6.38% | 41.4 | -19.23% |
-| S&P/BMV IPC | Americas | 70972.50 | -0.81% | -1.36% | -0.16% | +10.36% | +4.91% | 53.88 | -1.53% |
-| FTSE 100 | Europe | 10976.90 | +0.01% | +2.63% | +2.84% | +10.53% | +3.85% | 63.46 | +0.00% |
-| DAX | Europe | 25799.36 | -0.45% | +1.68% | -0.08% | +5.34% | +3.11% | 52 | -3.63% |
-| CAC 40 | Europe | 8346.75 | -0.01% | +2.41% | +2.55% | +2.42% | +1.89% | 62.07 | -4.35% |
-| Euro Stoxx 50 | Europe | 6188.39 | -0.21% | +1.58% | +0.29% | +6.77% | +0.91% | 51.77 | -5.54% |
-| IBEX 35 | Europe | 19498.40 | +0.16% | +0.54% | +0.67% | +12.66% | +3.31% | 52.66 | -3.54% |
-| FTSE MIB | Europe | 49763.00 | -0.26% | +0.95% | -0.58% | +10.72% | -0.36% | 49.17 | -7.36% |
-| Swiss Market Index | Europe | 15144.25 | -0.21% | +1.90% | +2.35% | +14.15% | +8.79% | 62.33 | -0.32% |
-| AEX | Europe | 1122.93 | +0.41% | +2.22% | +0.21% | +18.04% | +4.82% | 55.25 | -1.94% |
-| Nikkei 225 | Asia-Pacific | 60012.33 | +0.65% | -0.57% | +4.49% | +19.22% | -4.06% | 47.99 | -17.07% |
-| Hang Seng | Asia-Pacific | 22570.82 | +0.98% | -1.01% | -7.68% | -11.94% | -9.17% | 42.64 | -19.30% |
-| Shanghai Composite | Asia-Pacific | 3639.59 | +1.08% | -0.37% | -0.58% | -8.30% | -7.36% | 51.07 | -14.21% |
-| Shenzhen Component | Asia-Pacific | 10768.18 | +1.59% | -2.12% | -3.39% | -20.38% | -21.90% | 46.05 | -34.23% |
-| Nifty 50 | Asia-Pacific | 25982.10 | +0.23% | +0.34% | +5.89% | -0.56% | +8.24% | 65.51 | -1.32% |
-| BSE Sensex | Asia-Pacific | 84815.10 | +0.40% | +0.39% | +6.94% | -0.48% | +9.98% | 67.02 | -1.10% |
-| KOSPI | Asia-Pacific | 5328.41 | +2.00% | +0.83% | +6.17% | +26.44% | -18.26% | 50.78 | -41.54% |
-| S&P/ASX 200 | Asia-Pacific | 9142.10 | -0.22% | +2.39% | +1.34% | +4.91% | +3.53% | 63.49 | -1.40% |
+| S&P 500 | Americas | 7257.08 | +0.48% | -1.99% | -1.62% | +6.01% | -1.54% | 43.59 | -7.19% |
+| Dow Jones Industrial Average | Americas | 50738.80 | +0.63% | -0.39% | -1.07% | +5.57% | -0.17% | 47.65 | -6.64% |
+| Nasdaq Composite | Americas | 24026.11 | +0.84% | -3.12% | -2.25% | +3.37% | -4.78% | 43.74 | -12.95% |
+| Russell 2000 | Americas | 2716.49 | -0.32% | -1.79% | -1.37% | +9.45% | -3.59% | 45.08 | -11.47% |
+| S&P/TSX Composite | Americas | 35425.11 | +0.36% | +1.24% | -2.80% | +11.71% | +1.53% | 52.89 | -4.15% |
+| Bovespa | Americas | 167726.17 | -0.68% | -3.95% | -0.46% | +4.10% | -6.96% | 39.88 | -19.77% |
+| S&P/BMV IPC | Americas | 70871.57 | -0.14% | -1.14% | -0.73% | +10.21% | +4.76% | 53.11 | -1.67% |
+| FTSE 100 | Europe | 10951.74 | -0.23% | +1.54% | +1.57% | +10.27% | +3.59% | 61.74 | -0.23% |
+| DAX | Europe | 25758.99 | -0.16% | +0.78% | -1.93% | +5.18% | +2.94% | 51.33 | -3.78% |
+| CAC 40 | Europe | 8310.46 | -0.43% | +1.13% | +0.94% | +1.98% | +1.46% | 59.13 | -4.76% |
+| Euro Stoxx 50 | Europe | 6173.87 | -0.23% | +0.59% | -1.85% | +6.52% | +0.67% | 50.77 | -5.76% |
+| IBEX 35 | Europe | 19399.80 | -0.51% | -0.36% | -1.74% | +12.09% | +2.76% | 50.49 | -4.03% |
+| FTSE MIB | Europe | 49765.30 | +0.00% | -0.34% | -3.18% | +10.72% | -0.38% | 49.19 | -7.36% |
+| Swiss Market Index | Europe | 15129.49 | -0.10% | +1.02% | +1.23% | +14.03% | +8.64% | 61.54 | -0.42% |
+| AEX | Europe | 1122.37 | -0.05% | +1.53% | -0.67% | +17.98% | +4.71% | 54.99 | -1.99% |
+| Nikkei 225 | Asia-Pacific | 59623.36 | -0.54% | -0.74% | -2.38% | +18.44% | -4.66% | 46.47 | -17.61% |
+| Hang Seng | Asia-Pacific | 22351.86 | +0.36% | -2.40% | -8.70% | -12.79% | -10.13% | 38.29 | -20.08% |
+| Shanghai Composite | Asia-Pacific | 3600.62 | -0.50% | -2.01% | -1.33% | -9.28% | -8.40% | 46.22 | -15.13% |
+| Shenzhen Component | Asia-Pacific | 10599.24 | -0.95% | -4.97% | -5.16% | -21.63% | -23.21% | 42.41 | -35.26% |
+| Nifty 50 | Asia-Pacific | 25921.20 | +0.87% | -0.88% | +8.18% | -0.80% | +7.99% | 64.77 | -1.55% |
+| BSE Sensex | Asia-Pacific | 84478.13 | +0.81% | -0.64% | +9.28% | -0.87% | +9.55% | 65.87 | -1.50% |
+| KOSPI | Asia-Pacific | 5223.94 | -0.34% | +0.05% | +3.25% | +23.96% | -19.86% | 48.26 | -42.69% |
+| S&P/ASX 200 | Asia-Pacific | 9135.80 | -0.07% | +1.53% | +1.18% | +4.84% | +3.46% | 63 | -1.46% |
 | TAIEX | Asia-Pacific | 38886.28 | -5.07% | -5.43% | -2.05% | +34.26% | -7.33% | 41.59 | -21.95% |
-| Straits Times Index | Asia-Pacific | 4931.57 | -0.22% | -1.34% | -4.78% | +6.14% | -6.27% | 29.86 | -15.00% |
+| Straits Times Index | Asia-Pacific | 4942.29 | -1.32% | -0.93% | -6.68% | +6.37% | -6.08% | 30.59 | -14.82% |
 
 ## Factors (rates, dollar, oil, gold, volatility, FX, Bitcoin)
 
-- VIX (volatility): 23.26 (1d +7.34%, 1m -9.28%) as of 2026-12-07
-- US 10-year Treasury yield: 5.00 (1d -0.36%, 1m +3.45%) as of 2026-12-07
-- US Dollar Index: 104.71 (1d +0.07%, 1m +2.36%) as of 2026-12-08
-- EUR/USD: 1.09 (1d +0.41%, 1m -2.52%) as of 2026-12-08
-- USD/INR: 92.57 (1d -0.44%, 1m -1.42%) as of 2026-12-08
-- USD/JPY: 160.48 (1d -0.16%, 1m +1.38%) as of 2026-12-08
-- Brent crude oil: 90.61 (1d +0.80%, 1m -7.84%) as of 2026-12-08
-- WTI crude oil: 82.18 (1d +0.72%, 1m -9.52%) as of 2026-12-08
-- Gold: 3804.90 (1d +0.53%, 1m -6.63%) as of 2026-12-08
-- Copper: 5.63 (1d +2.91%, 1m -9.49%) as of 2026-12-08
-- Bitcoin: 47481.67 (1d +0.17%, 1m -26.83%) as of 2026-12-08
+- VIX (volatility): 21.83 (1d -6.15%, 1m +9.59%) as of 2026-12-08
+- US 10-year Treasury yield: 5.00 (1d +0.00%, 1m +2.98%) as of 2026-12-08
+- US Dollar Index: 104.74 (1d +0.09%, 1m +2.38%) as of 2026-12-08
+- EUR/USD: 1.09 (1d +0.42%, 1m -2.51%) as of 2026-12-08
+- USD/INR: 92.53 (1d -0.48%, 1m -1.47%) as of 2026-12-08
+- USD/JPY: 160.75 (1d +0.01%, 1m +1.55%) as of 2026-12-08
+- Brent crude oil: 90.70 (1d +0.90%, 1m -7.75%) as of 2026-12-08
+- WTI crude oil: 82.30 (1d +0.87%, 1m -9.39%) as of 2026-12-08
+- Gold: 3781.00 (1d -0.10%, 1m -7.21%) as of 2026-12-08
+- Copper: 5.58 (1d +2.05%, 1m -10.24%) as of 2026-12-08
+- Bitcoin: 47405.91 (1d +0.01%, 1m -26.95%) as of 2026-12-08
 
 ## Macro indicators (official sources)
 
@@ -90,31 +90,31 @@ Prices are Yahoo Finance daily closes; macro figures are official releases. Stat
 
 ## Largest companies in the indices (hand-kept list, no weights), biggest movers first
 
-- Tesla (sp500, nasdaq): 1d -10.36%, 5d -11.02%
 - SoftBank Group (nikkei): 1d +7.52%, 5d +3.93%
-- Nvidia (sp500, nasdaq): 1d -5.72%, 5d -14.21%
 - Tokyo Electron (nikkei): 1d +5.37%, 5d +2.07%
-- Shopify (tsx): 1d +3.99%, 5d +6.94%
-- Meta (sp500, nasdaq): 1d +3.98%, 5d +2.70%
-- Caterpillar (dow): 1d -3.88%, 5d -1.50%
-- Tencent (hangseng): 1d +3.30%, 5d +0.11%
-- Meituan (hangseng): 1d +2.95%, 5d +2.80%
+- TCS (nifty50, sensex): 1d +4.66%, 5d +2.48%
+- Infosys (nifty50, sensex): 1d +4.32%, 5d +3.17%
+- Microsoft (sp500, nasdaq, dow): 1d +3.99%, 5d +0.30%
+- Petrobras (bovespa): 1d -3.77%, 5d -2.87%
+- Tencent (hangseng): 1d +3.01%, 5d -0.17%
 - SK Hynix (kospi): 1d +2.92%, 5d +0.79%
-- SAP (dax, eurostoxx50): 1d +2.71%, 5d -2.34%
-- ASML (aex, eurostoxx50): 1d -2.28%, 5d +3.09%
-- Infosys (nifty50, sensex): 1d +2.26%, 5d +6.19%
+- Meituan (hangseng): 1d +2.65%, 5d +2.49%
+- Shopify (tsx): 1d +2.60%, 5d +6.85%
 - CATL (shenzhen): 1d -2.21%, 5d -8.52%
-- Goldman Sachs (dow): 1d -2.20%, 5d -3.50%
-- Broadcom (sp500, nasdaq): 1d -2.19%, 5d -4.34%
-- AIA (hangseng): 1d +2.14%, 5d +2.90%
 - Kweichow Moutai (shanghai): 1d -2.01%, 5d +1.41%
-- Microsoft (sp500, nasdaq, dow): 1d +1.90%, 5d -5.88%
+- AIA (hangseng): 1d +1.94%, 5d +2.69%
+- UniCredit (ftsemib): 1d +1.92%, 5d +1.26%
 - Toyota (nikkei): 1d -1.87%, 5d -0.70%
-- Banco Santander (ibex35): 1d -1.86%, 5d -2.37%
-- Alibaba (hangseng): 1d +1.71%, 5d -1.55%
+- Iberdrola (ibex35): 1d -1.75%, 5d +0.51%
+- Amazon (sp500, nasdaq): 1d +1.63%, 5d -1.16%
+- Itau Unibanco (bovespa): 1d -1.63%, 5d -7.56%
 - Midea Group (shenzhen): 1d -1.58%, 5d +0.24%
-- AstraZeneca (ftse100): 1d +1.52%, 5d +4.33%
+- Meta (sp500, nasdaq): 1d +1.54%, 5d +1.95%
 - Fast Retailing (nikkei): 1d -1.51%, 5d -7.49%
+- Alibaba (hangseng): 1d +1.48%, 5d -1.77%
+- Hon Hai (Foxconn) (taiex): 1d +1.40%, 5d -4.19%
+- Apple (sp500, nasdaq): 1d +1.31%, 5d +0.81%
+- HSBC (ftse100): 1d -1.25%, 5d -2.66%
 
 ## Written analysis already produced (each item was checked against its sources)
 
@@ -125,70 +125,71 @@ Prices are Yahoo Finance daily closes; macro figures are official releases. Stat
 
 ## Headlines collected today
 
-- Money Market Operations as on December 07, 2026 (RBI, 2026-12-08T09:00:00.000Z) https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64146
-- Aussie dollar slips to around 85 Singapore cents as Australia’s central bank holds rates (Straits Times, 2026-12-08T08:10:00.000Z) https://www.straitstimes.com/business/companies-markets/aussie-dollar-slips-below-85-singapore-cents-as-australias-central-bank-holds-rates
-- QatarEnergy turns to US LNG as Hormuz crisis puts pressure on global energy markets (Euronews, 2026-12-08T08:06:56.000Z) https://www.euronews.com/2026/12/08/qatarenergy-turns-to-us-lng-as-hormuz-crisis-puts-pressure-on-global-energy-markets
-- Turkic states launch trade platform and expand investment ties at Baku summit (Euronews, 2026-12-08T08:02:41.000Z) https://www.euronews.com/2026/12/08/turkic-states-launch-trade-platform-and-expand-investment-ties-at-baku-summit
-- Nomura sees Nifty at 28,000 by Dec.'27; Kotak Mahindra AMC bets on EMs (Business Standard, 2026-12-08T07:57:27.000Z) https://www.business-standard.com/markets/news/nomura-sees-nifty-at-28-000-by-dec-27-kotak-mahindra-amc-bets-on-ems-126120800544_1.html
-- ECB Hike This Month Would Be Proportionate Response, Lane Says (Bloomberg, 2026-12-08T07:55:00.000Z) https://www.bloomberg.com/news/articles/2026-12-08/ecb-hike-this-month-would-be-proportionate-response-lane-says
-- LNG tanker attacked in Hormuz as Vance says U.S. not eyeing ‘major combat operations’ against Iran (CNBC, 2026-12-08T07:53:49.000Z) https://www.cnbc.com/2026/12/08/trump-iran-war-hormuz-oil.html
-- HSBC's Kervanci On Middle East's Investment Potential (Bloomberg, 2026-12-08T07:52:38.000Z) https://www.bloomberg.com/news/videos/2026-12-08/hsbc-s-kervanci-on-middle-east-s-investment-potential-video
-- Thyssenkrupp shares slump premarket on earnings, cash flow outlook (Investing.com, 2026-12-08T07:48:17.000Z) https://www.investing.com/news/earnings/thyssenkrupp-shares-slump-premarket-on-earnings-cash-flow-outlook-5072722
-- AI Trade Steadies After Nvidia Turmoil (Bloomberg, 2026-12-08T07:45:34.000Z) https://www.bloomberg.com/news/videos/2026-12-08/daybreak-europe-12-08-2026-video
-- HAL, BEL, Mazagon Dock among world's top 100 arms producers: Check stocks' outlook and price targets (Mint, 2026-12-08T07:45:15.000Z) https://www.livemint.com/market/stock-market-news/hal-bel-mazagon-dock-among-worlds-top-100-arms-producers-check-stocks-outlook-and-price-targets-11796715404184.html
-- TechM's AI pivot is exciting, but the road isn’t smooth (Mint, 2026-12-08T07:44:35.000Z) https://www.livemint.com/market/mark-to-market/tech-mahindra-techm-ai-strategy-growth-margin-targets-share-price-outlook-11796712977336.html
-- BAT sees 2027 growth in line with 2026, raises buyback to £1.5 bln (Investing.com, 2026-12-08T07:42:25.000Z) https://www.investing.com/news/stock-market-news/bat-sees-2027-growth-in-line-with-2026-raises-buyback-to-15-bln-5072714
-- China-built C909 jet to make Australian debut with new Darwin-Bali route (SCMP, 2026-12-08T07:42:02.000Z) https://www.scmp.com/economy/china-economy/article/3377256/china-built-c909-jet-make-australian-debut-new-darwin-bali-route
-- Dollar Might Be Open to Pullbacks as Fed Looms (WSJ, 2026-12-08T07:42:00.000Z) https://www.wsj.com/finance/currencies/aussie-dollar-down-but-not-out-as-rba-looms-f47bd335?mod=rss_markets_main
-- British American Tobacco Announces £1.5 Billion Share Buyback (Bloomberg, 2026-12-08T07:38:00.000Z) https://www.bloomberg.com/news/newsletters/2026-12-08/british-american-tobacco-announces-1-5-billion-share-buyback
-- Oil extends decline as surplus concern outweighs Hormuz shipping risk (Investing.com, 2026-12-08T07:36:42.000Z) https://www.investing.com/news/commodities-news/oil-extends-decline-as-surplus-concern-outweighs-hormuz-shipping-risk-5072314
-- Crude oil price slips as ample supply outweighs Hormuz risk (Business Standard, 2026-12-08T07:35:46.000Z) https://www.business-standard.com/markets/news/crude-oil-price-slips-as-ample-supply-outweighs-hormuz-risk-126120800516_1.html
-- Barclays cuts ADM stock price target to $80 on flat 2027 outlook (Investing.com, 2026-12-08T07:33:15.000Z) https://www.investing.com/news/analyst-ratings/barclays-cuts-adm-stock-price-target-to-80-on-flat-2027-outlook-93CH-5072708
-- Adani Ports looks to acquisitions as growth pace moderates (Mint, 2026-12-08T07:32:36.000Z) https://www.livemint.com/market/mark-to-market/adani-ports-acquisitions-evos-deal-karanja-terminal-cargo-growth-11796711547767.html
-- China’s $1.16 trillion trade surplus raises stakes for Xi-Trump summit (Investing.com, 2026-12-08T07:30:21.000Z) https://www.investing.com/news/economy-news/chinas-november-exports-grow-302-yy-trade-surplus-hits-116-trillion-5072368
-- Philip R. Lane: Interview with Le Monde (ECB, 2026-12-08T07:30:00.000Z) https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261208~e1478da05e.en.html
-- US Democrats to push for end to Iran war, reversal of Trump tariffs in first 100 days, says Schumer (Moneycontrol, 2026-12-08T07:29:58.000Z) https://news.google.com/rss/articles/CBMi7wFBVV95cUxOcnkyZ3ZzMFpOcjcyb2lSVEQ4OWUyaUVpOC1YMTNSWG1HZEVwTkVIdEFSWEtpY04xYVFmMFhGQlBIMDU0dUkzc0RrQjRMNG5TUU03bG5xbVdZZ3pJRlJSeGxpazN6NVhNTUJYZGtiTjdKN0JXM1Frb25VZWlEcnVyVEs2RnkyWEFIQTh6QXhwbkh1ZklUZ2xkQmxBLWluXzkxMEZfRGdCVjA3WnhXbDk2LXV1cmo2SXplVWpPSW9MSTk4Y2NnUVdsSnU2UTY5UmZLUEVmQTlmaDk3cUsxVTVfY0VDZlN1emoyWjk5Zm9hQdIB7wFBVV95cUxOcnkyZ3ZzMFpOcjcyb2lSVEQ4OWUyaUVpOC1YMTNSWG1HZEVwTkVIdEFSWEtpY04xYVFmMFhGQlBIMDU0dUkzc0RrQjRMNG5TUU03bG5xbVdZZ3pJRlJSeGxpazN6NVhNTUJYZGtiTjdKN0JXM1Frb25VZWlEcnVyVEs2RnkyWEFIQTh6QXhwbkh1ZklUZ2xkQmxBLWluXzkxMEZfRGdCVjA3WnhXbDk2LXV1cmo2SXplVWpPSW9MSTk4Y2NnUVdsSnU2UTY5UmZLUEVmQTlmaDk3cUsxVTVfY0VDZlN1emoyWjk5Zm9hQQ?oc=5
-- DBS’ Tan Su Shan to investors: Stay invested, pick Hong Kong (Straits Times, 2026-12-08T07:20:00.000Z) https://www.straitstimes.com/business/tan-su-shan-to-investors-stay-invested-pick-hong-kong
-- Small Caps Set to End Years of Underperformance: Taking Stock (Bloomberg, 2026-12-08T07:19:46.000Z) https://www.bloomberg.com/news/articles/2026-12-08/small-caps-set-to-end-years-of-underperformance-taking-stock
-- Small-cap IT stock hits 20% upper circuit following Sensex, Nifty rally | Is it time to book profits? Experts' views (Mint, 2026-12-08T07:18:48.000Z) https://www.livemint.com/market/stock-market-news/smallcap-it-stock-aurionpro-solutions-hits-20-upper-circuit-following-sensex-nifty-rally-time-to-book-profits-11796712633281.html
-- Cupid, Kaynes Technology among 19 smallcap stocks to report rising profits for 4 straight quarters (Economic Times, 2026-12-08T07:09:36.000Z) https://economictimes.indiatimes.com/markets/stocks/news/cupid-kaynes-technology-among-19-smallcap-stocks-to-report-rising-profits-for-4-straight-quarters/slideshow/136551921.cms
-- Japan shares higher at close of trade; Nikkei 225 up 0.67% (Investing.com, 2026-12-08T07:07:42.000Z) https://news.google.com/rss/articles/CBMisAFBVV95cUxPM29DbzF2QTM4clBBUUpMbVM2M1F0RVE1akFVdnVHY1ppVmQzc2NhNzZZLUwyWWhCYmdnZWFiam5zc3loYmVUS3dzZ3o0aE9kN3E3NjBYZ3ljcGRZcWdxRmNMQjVFbnJHREtmeDBBcUZsT2hsckVfSk9BVnlrSk9DdlVMbEplOEtYYjRNajc5UXBiVmNNS0JhNjZyNHY2OUtqSzhxbUo4TmlfVXlVMzlfWg?oc=5
-- Brazil Unveils Debut Panda Bond as Lula Strengthens China Links (Bloomberg, 2026-12-08T06:55:08.000Z) https://www.bloomberg.com/news/articles/2026-12-08/brazil-unveils-debut-panda-bond-domestic-debt-market-lula-strengthens-china-links
-- JPMorgan Cuts Korea’s Kospi Target by 42% as AI Trade Stutters (Bloomberg, 2026-12-08T06:53:56.000Z) https://www.bloomberg.com/news/articles/2026-12-08/jpmorgan-slashes-kospi-korean-stock-target-ai-trade-stutters
-- FTSE 100 Live Updates: UK Stocks Set to Lag Market Rebound (Bloomberg, 2026-12-08T06:49:56.000Z) https://www.bloomberg.com/news/live-blog/2026-12-08/ftse-100-live-updates-pound-gilts-bonds-bat-ai-trade-nvidia-oil-prices-what-s-moving-uk-markets-right-now-markets-today-mxecagha
-- DBS Bank launches tokenised physical gold in Singapore, starting from 1g (Straits Times, 2026-12-08T06:45:00.000Z) https://www.straitstimes.com/business/dbs-bank-launches-tokenised-physical-gold-in-singapore-starting-from-1g
-- Asian Stocks Broadly Gain, Shrugging off Wall Street Losses (WSJ, 2026-12-08T06:43:00.000Z) https://www.wsj.com/finance/stocks/asian-stocks-mixed-after-tesla-spacex-merger-talks-collapse-d99d421d?mod=rss_markets_main
-- Wealth hub bet: Citi bolsters team as Hong Kong, mainland China rich ranks grow (SCMP, 2026-12-08T06:41:50.000Z) https://www.scmp.com/business/banking-finance/article/3377246/wealth-hub-bet-citi-bolsters-team-hong-kong-mainland-china-rich-ranks-grow
-- Japan Government Bonds Rally as Takaichi Seeks to Free Up Funds (Bloomberg, 2026-12-08T06:18:09.000Z) https://www.bloomberg.com/news/articles/2026-12-08/japan-bonds-jgb-rally-demand-for-long-dated-debt-improves
-- Wall Street’s Longer Trading Hours Show Early Promise in Asia (Bloomberg, 2026-12-08T06:12:00.000Z) https://news.google.com/rss/articles/CBMirwFBVV95cUxQQ2VHel9FSEZ4X09kY1dtWTZNVmlsSk5jeFEzZm1lbTdCa1JCVkg0RWZ0LWJUWVg3MTRDWnpIbTI1Q2RnWFRYUVU2elNaRUxKbTdQWG9ZZ0dFbDUzZXp1bmQzV0VkLUFaT0hESERTNmFqS3BmOEtQbzg5NkhILWluLUdmM21VNW8xd3d1Z0sxdDg4UjZtdGZqY3p2Qm9rQWpqcEduYnZYZVJOQm0wNjZB?oc=5
-- Print Edition | Wall Street Journal (WSJ, 2026-12-08T05:39:39.000Z) https://news.google.com/rss/articles/CBMiX0FVX3lxTE1BWlRwS3R5Q2tuYXdZcHNuWXAwcXp5TGRRMlFMcXM5WUVjLTRxd2NuWUNCR09UQmMwMGswN2ttWUxaR2NWUGpOTmJPUnNsUlp2LVZCekZZQUFxeFVVc2k0?oc=5
-- Hong Kong Adds Liquidity Tool to Aid Yuan’s Offshore Appeal (Bloomberg, 2026-12-08T05:37:00.000Z) https://news.google.com/rss/articles/CBMitAFBVV95cUxOUndxZ2FkcW1DMVp2eGtfREZ6ZDFxaWFwcWVFUmVSYjNVRnkyeHZodmxkX0xLVE56YVdQU0NMb25xX0poSTByWnU1NkZrWWlzeTlmV0htZUN6dTZrVlc4Mk1va2tGdWl5d1ViNmxZNHZrV1AzanZUcEN0cGZBMW14RkNrQndHZGxSZlppVXNVX3hiUTlDbnk4d3JpQXFtaEsyX1kzblJ0MXVqajF0UEdNMkFJX2w?oc=5
-- Japan's Q3 GDP contraction widens on weak exports, inventories (Reuters, 2026-12-08T05:05:36.000Z) https://news.google.com/rss/articles/CBMimAFBVV95cUxOdktveG9CZWlSWjAwdWFmRVpHdVdTOFpSV1JlRGVWa1pWRjhjSDlSQmlPWERJUkE3QmEzMnYyeG5JTkF1Q2RRV2lzcDVaS0FQajNTUWlrV1JFOEZMSFNOSkVCV1F1NlR0ZlJjRzlpOFU3UGQ0cDJBS1FaVHZ5U1FFSHZYT1liUnNRbXAzeWRMbG9rVFlsaW9Ccg?oc=5
-- South Korea holds opportunities beyond the chipmakers (Financial Times, 2026-12-08T05:01:05.000Z) https://news.google.com/rss/articles/CBMihAFBVV95cUxPaV9fR0h3VzJPZkR3bW9rSHpyaE9EMERHdXR6VVYxdVhtMXRFU2RHYlE3RDB5b3htSUtxUlFnVGVMcUItMmZadmpnZWVIQkUyQ0tCUVZsaHJPYk5NMzRWMUhIYnRBM3FkYW1FODRIZGV0RDN0dENwODh2ZUJsYXljNDdReUc?oc=5
-- US Stock Market Live Updates: Nasdaq futures rise as Nvidia rebounds, oil extends losses for fourth day (Economic Times, 2026-12-08T03:21:15.000Z) https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/dow-jones-today-live-updates-us-stock-market-nasdaq-sp-500-tesla-nvidia-ai-stocks-earnings-treasury-yield-news-8th-december-2026/liveblog/136546832.cms
-- Stock Market LIVE: Sensex rises 200 pts, Nifty around 26,000; IT, realty, auto shares outperform (Business Standard, 2026-12-08T02:33:27.000Z) https://www.business-standard.com/markets/news/stock-market-live-december-8-nse-bse-sensex-today-nifty50-gift-nifty-ipo-today-126120800089_1.html
-- Aurobindo Pharma, HCL Tech, Acutaas shares: Top 3 stocks to buy on 8 Dec;check expected returns, stop loss, target price (Mint, 2026-12-08T01:51:32.000Z) https://www.livemint.com/market/stock-market-news/aurobindo-pharma-hcl-tech-acutaas-shares-top-3-stocks-to-buy-on-8-dec-check-expected-returns-stop-loss-target-price-11796659886806.html
-- Stock market outlook today, 8 Dec:Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues (Mint, 2026-12-08T01:08:14.000Z) https://www.livemint.com/market/stock-market-news/stock-market-outlook-today-8-dec-sensex-nifty-prediction-djia-s-p-nasdaq-gift-nifty-kospi-nikkei-taiwan-cues-11796690047013.html
-- Taiwan Leveraged ETFs Surge on Retail Demand, Fueling Swings (Mint, 2026-12-08T00:23:39.000Z) https://www.livemint.com/market/taiwan-leveraged-etfs-surge-on-retail-demand-fueling-swings-11796689420503.html
-- Stock Market Today, Dec. 7: Nasdaq Tumbles as Nvidia's CEO Controversy and Anthropic's AI Slowdown Warning Rattle Wall Street (Yahoo Finance, 2026-12-07T22:32:13.000Z) https://news.google.com/rss/articles/CBMikwFBVV95cUxOdVV3eUZMNjRxRHFhVEMtYlFsM0dpR0hsdHdBbzluRUZCWktueVNTcUdwLVRoZUNYS01obHVkVEtQRXl0TTBCcEFUemY2VGNTUnhFSG9WZWZibmRhTVExMmFDanNaZTNlSUlxeEdES21CdHRKeHV6aFFoOEZuQzRMN1dMN1RhWkN2UDRfZVBUNGNBQ28?oc=5
+- Democratic Senators Back AOC's Run for Schumer’s Seat (Bloomberg, 2026-12-08T21:56:58.000Z) https://www.bloomberg.com/news/videos/2026-12-08/democratic-senators-back-aoc-s-run-for-schumer-s-seat-video
+- Chinese CEO charged with conspiracy to divert Nvidia tech to China (CNBC, 2026-12-08T21:54:50.000Z) https://www.cnbc.com/2026/12/08/nvidia-china-chips-ceo-doj.html
+- International Bancshares reports cybersecurity incident affecting customer data (Investing.com, 2026-12-08T21:54:38.000Z) https://www.investing.com/news/sec-filings/international-bancshares-reports-cybersecurity-incident-affecting-customer-data-93CH-5074838
+- U.S. Treasury Yields Rise Ahead of Fed Decision; Eurozone Bond Yields Fall (WSJ, 2026-12-08T21:53:00.000Z) https://www.wsj.com/economy/central-banking/u-s-treasury-yields-little-changed-as-market-ponders-feds-rate-path-beyond-expected-hike-2eca4ee6?mod=rss_markets_main
+- Meta board changes officer designation for CTO Andrew Bosworth (Investing.com, 2026-12-08T21:50:56.000Z) https://www.investing.com/news/sec-filings/meta-board-changes-officer-designation-for-cto-andrew-bosworth-93CH-5074821
+- Wall Street indexes advance as tech rebounds, investors await Fed decision (Straits Times, 2026-12-08T21:50:54.000Z) https://www.straitstimes.com/business/companies-markets/wall-street-indexes-advance-as-tech-rebounds-investors-await-fed-decision
+- Stocks are in a rocky patch as 2026 winds down. Revamp your bond holdings to boost returns (CNBC, 2026-12-08T21:49:12.000Z) https://www.cnbc.com/2026/12/08/bond-investing-treasury-yields.html
+- Jana builds stake in Regal Rexnord, sees room for shares to rise (Investing.com, 2026-12-08T21:48:34.000Z) https://www.investing.com/news/stock-market-news/jana-builds-stake-in-regal-rexnord-sees-room-for-shares-to-rise-5074811
+- Nth Cycle Holdings completes domestication and amends charter documents (Investing.com, 2026-12-08T21:47:37.000Z) https://www.investing.com/news/sec-filings/nth-cycle-holdings-completes-domestication-and-amends-charter-documents-93CH-5074810
+- GameStop stock slips on revenue miss despite record Q3 operating income (Investing.com, 2026-12-08T21:46:53.000Z) https://www.investing.com/news/earnings/gamestop-stock-slips-on-revenue-miss-despite-record-q3-operating-income-5074809
+- Congress Works on Plans to Avoid Shutdown by the Weekend (Bloomberg, 2026-12-08T21:46:45.000Z) https://www.bloomberg.com/news/videos/2026-12-08/congress-works-on-plans-to-avoid-shutdown-by-the-weekend-video
+- U.S. Stocks Up Ahead of Fed Decision (WSJ, 2026-12-08T21:46:00.000Z) https://www.wsj.com/finance/stocks/u-s-stocks-up-ahead-of-fed-decision-d6270cb5?mod=rss_markets_main
+- Applied Digital prices $1.49B senior secured notes to fund Louisiana data center (Investing.com, 2026-12-08T21:44:34.000Z) https://www.investing.com/news/company-news/applied-digital-prices-149b-senior-secured-notes-to-fund-louisiana-data-center-93CH-5074796
+- Polar Power cuts total debt by $5.2M, renews bank forbearance (Investing.com, 2026-12-08T21:44:31.000Z) https://www.investing.com/news/company-news/polar-power-cuts-total-debt-by-52m-renews-bank-forbearance-93CH-5074795
+- Ormat Technologies launches $500M common stock offering (Investing.com, 2026-12-08T21:44:28.000Z) https://www.investing.com/news/company-news/ormat-technologies-launches-500m-common-stock-offering-93CH-5074794
+- PAR Technology announces retirement of chief legal officer and succession plan (Investing.com, 2026-12-08T21:42:46.000Z) https://www.investing.com/news/sec-filings/par-technology-announces-retirement-of-chief-legal-officer-and-succession-plan-93CH-5074792
+- US diesel prices expected to remain elevated in 2027 as Iran war reverberates (Financial Times, 2026-12-08T21:41:59.000Z) https://www.ft.com/content/f060f5eb-465c-4a1e-b752-f9dde645e8d2?syn-25a6b1a6=1
+- Congress scrambles to avoid government shutdown looming days away (CNBC, 2026-12-08T21:38:30.000Z) https://www.cnbc.com/2026/12/08/government-shutdown-congress.html
+- Freedom Holding Corp. CEO Timur Turlov Reaffirms Commitment to Nasdaq Listing (Morningstar, 2026-12-08T21:37:29.000Z) https://news.google.com/rss/articles/CBMizAFBVV95cUxNSVRLNU9CVUJLTzlXNkFQbDlUSlhzY3dTYnJ0QkZHUGdGWHB3UlgwZXItdUZUYTJ3ekM5bHZVSHdzMWp3M0xqSWRZVkNic3pHcldXTEhGYmVYd2ZXNHNNcjJsaWhjSmYzRGhDNXgtTjFwS2NrVFdabVlzZFFtS005Q3pTMm9BQ3pTWlF4a2pMa1dyTzNzTElFdllyN1ktN09GamQ0ZjBPRzl5cV9URmhSNWVxT2E1NjZHeVMxOENqREdKUU12azNqdmtqWEs?oc=5
+- Markets Waver As Fed Decision Looms (WSJ, 2026-12-08T21:37:00.000Z) https://www.wsj.com/finance/stocks/markets-waver-as-fed-decision-looms-c8ae5913?mod=rss_markets_main
+- Lululemon says it will exit footwear category, reports declining sales (CNBC, 2026-12-08T21:36:51.000Z) https://www.cnbc.com/2026/12/08/lululemon-lulu-q3-2026-earnings.html
+- Lululemon Trims Outlook, Turnaround May Take More Time (Bloomberg, 2026-12-08T21:33:44.000Z) https://www.bloomberg.com/news/videos/2026-12-08/lululemon-trims-outlook-turnaround-may-take-more-time-video
+- Oil Fluctuates on Waning Risk Appetite (Bloomberg, 2026-12-08T21:28:13.000Z) https://www.bloomberg.com/news/videos/2026-12-08/bloomberg-businessweek-daily-12-8-2026-video
+- Anthropic’s Quick Entry Into Major Indexes Faces State Pushback (Bloomberg, 2026-12-08T21:26:06.000Z) https://www.bloomberg.com/news/articles/2026-12-08/anthropic-s-quick-entry-into-major-indexes-faces-state-pushback
+- SEC charges brokers with fraud linked to alleged China ‘pump and dump’ schemes (Financial Times, 2026-12-08T21:21:53.000Z) https://www.ft.com/content/908eaa19-36c4-443a-9bbb-63083a7e97bf?syn-25a6b1a6=1
+- Yen Crumbles Past 160, Putting Markets on Intervention Watch (WSJ, 2026-12-08T21:15:23.000Z) https://news.google.com/rss/articles/CBMipwFBVV95cUxPMEFaZi1VMmd4ZGZ4Q1NxWG8xY3Bxc3AzTE84bVktZzQyc1h2eEd6czlpaUY2ZEN4NVZyZ08td0xrd0ZUZVlPdTZiUUh0Y0dyMV8wYndTQi1zLUNENng5TG5LRGFuaUY3SHQ1T2NjUVR6M0h1LXVrTGhDSGp4U1NsNngyZEY2UURkM21rMjdGTmtNMnNEeGszcTFvbzVpaWtndm1FVmU4RQ?oc=5
+- Russell Wins Alternatives Mandate From Japan’s Tohoku University (Bloomberg, 2026-12-08T21:00:00.000Z) https://www.bloomberg.com/news/articles/2026-12-08/russell-wins-alternatives-mandate-from-japan-s-tohoku-university
+- Wall Street Sees Record Muni Sales Above $600 Billion in 2027 (Mint, 2026-12-08T18:37:22.000Z) https://www.livemint.com/market/wall-street-sees-record-muni-sales-above-600-billion-in-2027-11796755042762.html
+- Sheinbaum Seeks to Calm Business Fears Over Supreme Court Tax Ruling (Bloomberg, 2026-12-08T17:42:39.000Z) https://www.bloomberg.com/news/articles/2026-12-08/sheinbaum-seeks-to-calm-business-fears-over-supreme-court-tax-ruling
+- LONDON MARKET CLOSE: Retailers peg back FTSE 100 as US rate call looms (Morningstar, 2026-12-08T17:10:12.000Z) https://news.google.com/rss/articles/CBMi3gFBVV95cUxPYTcyT21GdlpRREVfT1Z5TFBsT0Jwd0REeFB4VlI1NUFiMzBHZnNtYmdGRkZlc2pUUWYzc0w3RTRtLUZ3Qm01amVjOVdsSUZYWUo0UWl5YmREWTNNSW9KWmFVaXNoNW11bUlXdnpaa0ZVSXc1R3hlNkpRY3pEQXZqMGlnLVZydVdHc1RLQi1UMFotNmpSbjNsS1FrdmxTODZNaDBEWklFR01ndU9EdEpPNk5qNXJMNmpQa1lTNnZzazFfVE1QVlY0LTZPRE1EVy1UQXVsZ2Nzd3MtY255Y2c?oc=5
+- Bank of Japan’s Governor Signals Possible December Rate Hike (WSJ, 2026-12-08T16:49:20.000Z) https://news.google.com/rss/articles/CBMiowFBVV95cUxPdkNuajZBc2cyeUgxS0swNVI2NkpkRVJ5SUNUSFc1cUNuaDdhdUtERjduZjVDMHZpb3BZWXFwZnp0MmlZUnhQalR5a0w5bXJKYTJoaVJVRUhJcUxpTVAtLXVWdXdNS0RVdG40YjcwMlRkZTNmbkN4djNFSGlrc2tESy1yMzhVNEpDUFBkeDdPQ0k1d2diRzJPUi1KQ0hNNlBmY0Uw?oc=5
+- Nifty expiry passes without sharp swings under revised CAS framework (Business Standard, 2026-12-08T15:39:22.000Z) https://www.business-standard.com/markets/news/nifty-expiry-passes-without-sharp-swings-under-revised-cas-framework-126120801191_1.html
+- S&P Dow Jones Indices and Kalshi Launch First Indices Based on Kalshi Basketball Event Contracts, Powered by Databricks – Company Announcement - FT.com (Financial Times, 2026-12-08T15:00:00.000Z) https://news.google.com/rss/articles/CBMimAFBVV95cUxPQmJ5MEVBZjFLbUQwZ2ZSNlhPRGh2eEJVUHNKYTVKcE9QM1h3aEx5TEFodXpXVDc4VmFiT1FubDZKMl9CY1RSUTFIc3NwUnhOZHROdWwtUVpKVldMOEtjbGtlcm1MTkhDWm5SckNCR3hYYW53Mk1KbWpHeS1Fa0xuRWtkdkFHdk5UNUdHclQ1bmFKVS05YXY3Zg?oc=5
+- Nifty 50 eyes positive 2026 close after sharp November recovery: How close is Dalal Street to a comeback? (Mint, 2026-12-08T13:58:30.000Z) https://www.livemint.com/market/stock-market-news/nifty-50-eyes-positive-2026-close-after-sharp-november-recovery-how-close-is-dalal-street-to-a-comeback-11796737767063.html
+- Piccadily Agro Industries among 8 stocks that hit 52-week lows and fell up to 20% in a month (Economic Times, 2026-12-08T12:38:41.000Z) https://economictimes.indiatimes.com/markets/stocks/news/piccadily-agro-industries-among-8-stocks-that-hit-52-week-lows-and-fell-up-to-20-in-a-month/slideshow/136562157.cms
+- Singapore still ‘lukewarm’ on financing commodity trading after scandals (Financial Times, 2026-12-08T12:00:04.000Z) https://www.ft.com/content/1de27eed-6335-4d67-b388-5a53fda9e10b?syn-25a6b1a6=1
+- LONDON MARKET MIDDAY: FTSE 100 fades from record level but peers rise (Morningstar, 2026-12-08T11:59:06.000Z) https://news.google.com/rss/articles/CBMi3AFBVV95cUxOOWJtQlUxaERxdllWcXUzVWNHNWo1N3daeERaOUUzVC1FNUNoUE9fb0JtVE1Rd3hhTlNETDVHeUJ6SXVSb05fdGdEQ3RJRDVfVHNCSm52V1JXNjdIRG4xcTVNNW53VGV5NWFycHVESVIxZk11RHhJZklUaENzSHItd2dLT0toaUs2enNwdzBrRDJ1Q0ZOaTZiWXJ4TFhQUnJkR1NSdEg2ZmRERmhDS2RiQXB4MGRyMFVLYWstakxuWWRwN1BaQ0hUUmJBcTJXQXNQSHNzZG0wWUhkU21V?oc=5
+- China’s Industrial Spending Is Stoking a Costly ‘Arms Race’ for Everyone (WSJ, 2026-12-08T11:55:00.000Z) https://www.wsj.com/world/china/chinas-industrial-spending-is-stoking-a-costly-arms-race-for-everyone-410ac546?mod=rss_worldnews
+- Hong Kong’s mid-sized developers have weathered worst of slump, FEC says (SCMP, 2026-12-08T11:27:16.000Z) https://www.scmp.com/business/companies/article/3377317/hong-kongs-mid-sized-developers-have-weathered-worst-slump-fec-says
+- U.S. Treasury Yields Turn Higher; Eurozone Bond Yields Fall on German Data, Fading Supply (WSJ, 2026-12-08T10:15:00.000Z) https://news.google.com/rss/articles/CBMi2AFBVV95cUxNX3lZOE1YMW9MeFZPOVp3QTU2YnE4R1JoUHBGRzU2ZnpQSEMzY084Qkw0NWNCak4tVV9ZVUg0RFYyZGQxV1NhV1dMbThFeDc4RkRIcGhpaE1fY1Y1amlTWVVjQ1NYMXQzZld5Mk5QQW9UUzhSUXJnUEFYdDRjOFFUNjZSTUg3UjhKNkhtRzVEZ3ZtVFJhZEt3dGQwOG5HdlNFN280LVhJd2hHNHJHU1VDMHJKOWJnaEpMMlF0MWhOT19ZMHRTY0lXTUdDR3RJQ0FvMWNGdGdxSlU?oc=5
+- Gold Holds Steady As Fed Begins Two-day Meeting (Nasdaq, 2026-12-08T09:59:00.000Z) https://news.google.com/rss/articles/CBMiggFBVV95cUxQcmFmWlRneXlBRUdmMlVGLTU5RXdvTU1pUHFIV2Jka2FTYWs5MjlXcTIwMUVqNWpWd2Z3MXpXMWJDNnZTVklWU3d2RUxaS1pwVmhuWlJFdVNIRDdHVW9WOGY2Zlo1eVlkbzVnb3d4am53OVBQSHhSN3VzRkcza3BrNHhR?oc=5
+- European Shares Advance as Oil Prices Decline Ahead of Federal Reserve Interest Rate Decision (Yahoo Finance, 2026-12-08T09:58:17.000Z) https://news.google.com/rss/articles/CBMiiwFBVV95cUxPSmVYRHh1QmhtbnFKSERpdS1NbC1oUmhvcFN1VlgyYjR0ODgxUGZaTjV5ckFQc2xfTktiLTVlVDBaNlBSbWZJYmJRQms1eFVIUmFQdjlkN3FSYWRRWEJsbjMxdjEtN2pMdmRYMjZ1UWc2b2RwLVRHVnk1X3ZEMFNNd2dCWGRGMmtMZmt3?oc=5
+- Stock Market Today: Tesla Extends Slide After Failed SpaceX Talks (WSJ, 2026-12-08T09:48:43.000Z) https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-08-2026?mod=rss_markets_main
+- Sharda Motor rallies 5%, hits 52-week high; stock up 47% from October low (Business Standard, 2026-12-08T09:27:30.000Z) https://www.business-standard.com/markets/news/sharda-motor-rallies-5-hits-52-week-high-stock-up-47-from-october-low-126120800647_1.html
+- Alleged Spy for China Is Arrested in Australia (WSJ, 2026-12-08T09:20:00.000Z) https://www.wsj.com/world/china/alleged-spy-for-china-is-arrested-in-australia-4679e11f?mod=rss_worldnews
+- How US Fed rate hike decision will impact Sensex, Nifty? What recent FOMC outcomes suggest for Indian stock markets (Mint, 2026-12-08T09:09:07.000Z) https://www.livemint.com/market/stock-market-news/how-us-fed-rate-hike-decision-will-impact-sensex-nifty-what-recent-fomc-outcomes-suggest-for-indian-stock-markets-11796718567623.html
+- Hong Kong fourth-most competitive financial hub as gap with Singapore narrows: NYU study (SCMP, 2026-12-08T09:00:35.000Z) https://www.scmp.com/business/banking-finance/article/3377280/hong-kong-fourth-most-competitive-financial-hub-gap-singapore-narrows-nyu-study
+- Singapore’s DayOne joins Portugal’s data centre boom with $7 billion project (Straits Times, 2026-12-08T09:00:00.000Z) https://www.straitstimes.com/business/singapores-dayone-joins-portugals-data-centre-boom-with-7-billion-project
+- Small Caps Set to End Years of Underperformance: Taking Stock (Bloomberg, 2026-12-08T07:19:00.000Z) https://news.google.com/rss/articles/CBMisAFBVV95cUxPUHJONWRNbXd2NlJVem5sSy13SVJDbDhqdXY2clRDU3V1V2RCdm8wWjI2dFd6dmU0cmVFa2xUbU5EamF4bVZJX1piY3VRRzN1dWR0NUxYaTdfWl9vWWFkQjBlai1PMUMwWmM4b1p5R1lxOXc2bzFTS1JvVTlELVNxUEkzbjVieFV3bXB3eFJNN1JqMjdpTDNTTE9sLTl5MHVsTnF0QjNkUTBrRy1EeXRuRQ?oc=5
+- South Korea holds opportunities beyond the chipmakers (Financial Times, 2026-12-08T05:00:28.000Z) https://www.ft.com/content/18bce808-d523-49ae-b7dc-40620d504590?syn-25a6b1a6=1
+- Stock market outlook today, 8 Dec:Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues (Mint, 2026-12-08T01:08:14.000Z) https://news.google.com/rss/articles/CBMiigJBVV95cUxNWjN1dUtnR3hvSVZpQVVhYjZEb1prS3hRNldHZTlCbkNKbEwzWWtBTGtEM2JjaV9TWEwtVjVtZTllMFNBMUFNanE0elZ3NV9Jb19PdFJta0hYTFQ1VUpUUXVpWEhZdWlQYlRpT3NaQzlyS3FfVHU2SkhYMW5FMlpIWDU1aUstVmpMajI3Z1ZzVFMyajRBdzVha3JWT2RGTUZuSVY3SjR6WkdTSDhjWXdBVzdQTW1uWkxDSGxfRU5fZGQ5ZHV5SV9wYzcxOHhTN0NFNVl6bl9wWjA5czFBMnpVa0IxRzZQMkkxTXhTYVJ6WnBxTHhQVlVUekNwVUhZZzVVendydldiTzZ4QdIBjwJBVV95cUxPaS1EcW5FbV9HY1FDWkxULTQ1N0F1VktxYTBaWGlfSllXM3BTVEt3bVdNdVJMNzV2a3pIUDJLUlNQTmhCODNMR2xWUnh6UHExX05ZRXpWb3ZUVlFub0VRWjJocU8xRXp0Qy1NT3VmVEVCbWdlNW9HMXRMSFA2NlRZRFA3T2dHcnBUSDNQV1FtakxLMFpaRlRFYjM5YzRQSHVYRXFTbVJwV3l2TkpENXlaTE44SVp1am0tbTR4SEFZS3BLSWZjeG5HcHV0X2dsZHhQQWVRSVBlTWp2WTdSbi1pVWw3N3RjZlhWcGZxZlhuVEhhSk0yaF9kMzNOM1lHRzBfajdKbDFCNjgxNm9aRDF3?oc=5
+- Taiwan Leveraged ETFs Surge on Retail Demand, Fueling Swings (Bloomberg, 2026-12-07T23:57:54.000Z) https://news.google.com/rss/articles/CBMirwFBVV95cUxNZU9QYUwwYkJQQjN2X3hLNzZiWTBkUGJHZGd1RXN0NVlDUGNrb2NDVldmSUtSNnFqc29QSGg5X3BxbEpaU0g4R3JUamY1Nzc4ZzU4YXBfRWdfNEVFS0VaeGs5YkJYNU94Q1J4ZU05NTY5Z0x5UVFtUEh4d3BXWERiWHlzM253QXdwYlFmZXZRYUg0UWVGbkRDWVhhbDRIeWF2b0gzRThBMUVOSGJEX3RJ?oc=5
 - Dow Jones Industrial Average (DJIA) Index Price Today - The Wall Street Journal (WSJ, 2026-12-07T21:48:00.000Z) https://news.google.com/rss/articles/CBMiVEFVX3lxTE9rQ0w4ZVpNT2ZLRkJUZDU1bnBLTk5QSHlTNDNtbUlYSTRqN0V0UnlhVDBMU3lsWng1TDNGdXd0aVRPZlNUZ1dKbFhKTG9KRkplclJTdA?oc=5
-- U.S. Treasury Yields Steady (WSJ, 2026-12-07T19:27:00.000Z) https://www.wsj.com/economy/trade/u-s-treasury-yields-edge-up-feds-wednesday-policy-decision-awaited-13fb2e21?mod=rss_socialeconomyfeed
-- FTSE 100 hits record intraday high ahead of central bank decisions (Reuters, 2026-12-07T17:48:24.000Z) https://news.google.com/rss/articles/CBMiuwFBVV95cUxQeFNXZTJ2VlZ0di1jbE9BbExOT1FhOHJBUzBDazlGU1h6dkd2SVNFb0xPcVh2T0JhaWMwcktiMk1YNXJpQlVYcUhwT3hOSUZGMnYtSkVXZzZ3NEc3UXJBUkJuVmdBSDQzRUlfU3RkYWtHcnBSTGY3VGhSMDNTUmpnUXFyRU1jSTZUekYtOVRIVTVCRjFPdDJXSWtZckF2TXRNalN1UmhTWHlYUnQ0MUE4QVdXdlFQSlFSNGkw?oc=5
+- Cyberattacks disrupt global business; factory, logistics cos hit, IPO cancelled (Economic Times, 2026-12-07T18:31:57.000Z) https://economictimes.indiatimes.com/markets/us-stocks/news/cyberattacks-disrupt-global-business-factory-logistics-cos-hit-ipo-cancelled/articleshow/136545541.cms
 - Mexico hikes minimum wage for 2027 despite inflation concerns (Reuters, 2026-12-07T16:27:15.000Z) https://news.google.com/rss/articles/CBMiqgFBVV95cUxQWjZMdi1adjRkYzJjYkJMYlI5MDRwSUVwQ3JVc0JYcGFUQ2tyUnVRZXNYeEFqdUM5VXNCSTYxVklBb29ia1E3em9QNGxPcm5BajBMZ2U1WWZvcktkSS1FSmIzTl9BRkphbnVqQnM2Qm93VlV4VnZoS28wM2hPVHpnSTB6d0o4QmRJYUotSFI0eHRrV1c2cjBNeS00ZnJKaHBUeWt6Mjc0TXhQZw?oc=5
-- Mexico Raises 2027 Minimum Wage 10.5% in Deal With Companies (Bloomberg, 2026-12-07T15:11:56.000Z) https://www.bloomberg.com/news/articles/2026-12-07/mexico-raises-2027-minimum-wage-10-5-in-deal-with-companies
-- Wall Street Futures Fall Sharply as Tesla and Nvidia Decline Ahead of Federal Reserve Rate Decision: Dow Jones, S&P, Nasdaq (Yahoo Finance, 2026-12-07T14:17:39.000Z) https://news.google.com/rss/articles/CBMingFBVV95cUxQdjN5MWhaeVJ0cDg1N2xlWkJOUThvTHZYbWVGSUE3REpTN2ZCUnE3Rm9weG9Hd3ltcG9rdGNpQmxpZWZ6QnRXNXFPTXgzMGQwemhFd3pqNXhUOHlLY2QyVzczTHY2ejFsZDNwVHhkLURQOEtWY05QWHZNeUdZMG13bEhmWGlkYjZQcTJ2UnMyeVotM3A0cGpwWDA1X2Nsdw?oc=5
-- SoftBank-backed PRISM to raise ₹3,350 crore via IPO at ₹12-13 per share (Business Standard, 2026-12-07T14:15:48.000Z) https://www.business-standard.com/markets/ipo/softbank-backed-prism-to-raise-3-350-crore-via-ipo-at-12-13-per-share-126120701228_1.html
 - TSX futures climb as oil gains cushion impact of gold decline (Reuters, 2026-12-07T12:04:09.000Z) https://news.google.com/rss/articles/CBMiqgFBVV95cUxPaDZlaGpfQmR6OWR5cjdpbnZQN1JHcGdOZkZPdm93ckhQb1BhV2N0eTkybTlwc1NCaXo2VThHV2d6bVpvQ1pfck9OSGVNQ0JPbG9zRG1Ycl9tLUtzWVQ0b3I2dDhVMnYyMXFCUDJJczQ0Ny14VzQ4NDhWaTlRSy1QVnQyd19YRzBBQWU3Nkg2ZEpJZ1psdElsMWRtdEhDWWRpS1Y0QkNqYmpPQQ?oc=5
-- Eurozone Economy Continues Resilient Streak Despite Headwinds From Iran War (WSJ, 2026-12-07T11:38:00.000Z) https://news.google.com/rss/articles/CBMisgFBVV95cUxOSG5XNGFaX0Z2SHdiT2Z5MW0wLVZMR282NTFFSW1JVmFfSzMteE9pdXFOaFF1aktnczhJTHpIQ3ZEZ0J3WjZObVBrSGhETGw4WUFERF9xWm5tZ1g3clNPc1hlWDByTUw3UDBEa0pVUkotOS0ySWZlcWhMWUQ1QUd3X2NubXlIU1J1Y292YXFQOGpXZUlnNTkxdy04UWFzdGR6cFY1WC15YWxlUkNHRDZnYTV3?oc=5
-- China Taps Vice Premier to Replace Toppled Shanghai Chief (Bloomberg, 2026-12-07T10:40:38.000Z) https://www.bloomberg.com/news/articles/2026-12-07/china-picks-vice-premier-to-replace-shanghai-chief-under-probe
 - European Stocks Edge Lower as Nvidia Concerns and Central Bank Rate Decisions Remain in Focus: DAX, CAC, FTSE100 (Yahoo Finance, 2026-12-07T10:20:19.000Z) https://news.google.com/rss/articles/CBMiigFBVV95cUxNUWM1UHV4aGFDc1N1SWdqdjhsamZJSzhyOWNrSDdHVXlTcTM1NXRKWk1oTjBTLTlGRkNlWElLUXNRRjZCWmFnLVZjbVd2aXhzaGdTNXdNME9UTmpiT3lkTkZlcWlkVXNxdlUxRTFKeTJ5OU9haGNNRk5ISVZuM1FTRllMWlhfejVjaEE?oc=5
-- Taiwan Stocks Tumble 5% as Nvidia Reviews Chip Shipments (Bloomberg, 2026-12-07T02:14:00.000Z) https://news.google.com/rss/articles/CBMiqgFBVV95cUxORzJxSlBaaUFRdktnT0o4dXR1MXlDNk05R2FySzR5UDAxZm5SNmdRUzczUGd3aWMzSkhqQ3JWR0NFbTZ1NGJzRXUwTEVQbXhuc0FkSlZMdWpwVjdVLVVrSi1rWjRvbmRxR0hPQUdTTUcyV1VzQk9Yc3hZTmtfYVJ5cV9jU3FRdTQwQzFHcTg0Rk50cERkdkE5NENXN0o0dWVrZ0txblRlN2diUQ?oc=5
+- London’s FTSE 100 Extends Gains, on Pace for Record (WSJ, 2026-12-07T10:02:00.000Z) https://news.google.com/rss/articles/CBMiiwFBVV95cUxQYzlocHFQLWpVa0c5R05uRDMyd0c4MFJXTzNuQ2s3Nmg4cVhCaldYV3p5WUZTWFJ4aHpkYkMwZG51LWZLQWJkTlpaZFhUV3ZlSWxjS2RCdFlpdXVhcHJZT3pRZHhmU3UzLWFIX0FpX2FXazZpVlVmY3lmYWQtU051R1pHazNQX1MtWjk4?oc=5
 - Does Tesla have to dispose of its Shanghai assembly amid merger talks with SpaceX? (SCMP, 2026-12-07T00:00:16.000Z) https://www.scmp.com/business/china-evs/article/3376966/does-tesla-have-dispose-its-shanghai-assembly-amid-merger-talks-spacex
 - Can Hong Kong’s student housing boom keep growing as supply starts to build? (SCMP, 2026-12-06T23:00:17.000Z) https://www.scmp.com/business/article/3377009/can-hong-kongs-student-housing-boom-keep-growing-supply-starts-build
 
 ## Data warnings
 
-- 4 news feed(s) could not be read this time: Guardian business (HTTP 403); Google News: site:economist.com central bank inflation oil dollar (no items); Google News: Hang Seng China stocks PBOC (HTTP 429); Google News: Bovespa Brazil Mexico stocks (no items).
+- 5 news feed(s) could not be read this time: Euronews business (HTTP 406); Guardian business (HTTP 403); Google News: site:economist.com stock markets indices (no items); Google News: site:economist.com central bank inflation oil dollar (no items); Google News: Bovespa Brazil Mexico stocks (no items).
+- The written analysis is from 2026-12-08 and is being refreshed; the numbers are current.
 
 ## How to use this file
 
