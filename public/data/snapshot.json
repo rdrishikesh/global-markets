@@ -2,9 +2,9 @@
  "schemaVersion": 2,
  "generatedAt": "2026-12-09T07:41:19.449Z",
  "models": {
-  "synthesis": "claude-sonnet-5-5"
+  "synthesis": "Claude (scheduled task)"
  },
- "inputHash": "c2aaad522d06de33",
+ "inputHash": "cd30b85e18cf88e6",
  "mood": {
   "label": "Risk-off",
   "basis": [
@@ -185,14 +185,7 @@
     7222.54,
     7257.08
    ],
-   "why": {
-    "technical": "WSJ reported US stocks rose ahead of the Fed decision; the FT reported the rebound fizzled intraday as Nvidia fell further.",
-    "layman": "Shares rose before the central bank's decision, though a further drop in Nvidia held things back.",
-    "sources": [
-     1,
-     3
-    ]
-   }
+   "why": null
   },
   {
    "id": "dow",
@@ -365,13 +358,7 @@
     50420.61,
     50738.8
    ],
-   "why": {
-    "technical": "Straits Times reported Wall Street indexes advanced as tech rebounded and investors awaited the Fed decision.",
-    "layman": "Tech shares bounced back while investors waited for the interest rate decision.",
-    "sources": [
-     5
-    ]
-   }
+   "why": null
   },
   {
    "id": "nasdaq",
@@ -545,11 +532,10 @@
     24026.11
    ],
    "why": {
-    "technical": "Straits Times reported tech rebounded ahead of the Fed; WSJ described a tentative Nasdaq rebound as Tesla extended its slide.",
-    "layman": "Tech shares recovered a bit, although Tesla kept falling.",
+    "technical": "Economic Times reported Microsoft gained nearly 4% as technology stocks rebounded, on renewed software buying and an AI regulatory push.",
+    "layman": "Tech shares bounced back, led by Microsoft, which gained nearly 4%, according to Economic Times.",
     "sources": [
-     5,
-     28
+     11
     ]
    }
   },
@@ -1411,9 +1397,9 @@
    ],
    "why": {
     "technical": "Morningstar reported retailers pegged back the FTSE 100 as the US rate call loomed.",
-    "layman": "Shop chains held the London index back while traders waited for the US rate decision.",
+    "layman": "UK retail shares held the FTSE 100 back while investors waited for the US rate decision.",
     "sources": [
-     8
+     13
     ]
    }
   },
@@ -2799,7 +2785,14 @@
     60012.33,
     59354.99
    ],
-   "why": null
+   "why": {
+    "technical": "WSJ and Economic Times reported Asian stocks fell ahead of the Fed decision, with Nvidia's delayed filing weighing on sentiment.",
+    "layman": "Japanese shares fell with the rest of Asia while investors waited for the Fed and worried about Nvidia's delayed report.",
+    "sources": [
+     2,
+     10
+    ]
+   }
   },
   {
    "id": "hangseng",
@@ -3657,7 +3650,13 @@
     84406.94,
     84540.23
    ],
-   "why": null
+   "why": {
+    "technical": "Reuters reported IT led Indian shares higher, in contrast to the slide elsewhere in Asia.",
+    "layman": "Technology shares lifted Indian stocks even as most of Asia fell, according to Reuters.",
+    "sources": [
+     16
+    ]
+   }
   },
   {
    "id": "kospi",
@@ -3830,7 +3829,14 @@
     5328.41,
     5260.88
    ],
-   "why": null
+   "why": {
+    "technical": "WSJ reported Citigroup lowered its Kospi target to 7500 from 10000 on 2027 earnings uncertainty; Asian stocks also fell ahead of the Fed.",
+    "layman": "Citigroup cut its target for South Korea's main index, citing uncertainty about next year's company profits.",
+    "sources": [
+     2,
+     17
+    ]
+   }
   },
   {
    "id": "asx200",
@@ -6018,103 +6024,74 @@
   }
  ],
  "report": {
-  "generatedAt": "2026-12-08T23:20:50.263Z",
+  "generatedAt": "2026-12-09T10:36:01.106Z",
   "headline": {
-   "technical": "US indices rose ahead of the Fed decision (S&P 500 0.48%, Nasdaq 0.84%) while major European indices were flat to lower; 20-day volatility percentiles stay high.",
-   "layman": "US shares edged up while Europe mostly slipped, as everyone waits for the US central bank's interest rate decision."
+   "technical": "Asian equities fell ahead of the Fed (Nikkei 225 1d -1.10%, KOSPI 1d -1.27%) after Wall Street closed higher (S&P 500 1d 0.48%); WSJ reported a 25-basis-point Fed hike is widely anticipated.",
+   "layman": "US stocks rose a little yesterday, but Asian stocks fell today. Everyone is waiting for the US central bank's interest rate decision, and a small rise is widely expected."
   },
   "global": {
-   "title": "Markets wait on the Fed after a shaky AI trade",
+   "title": "Markets hold their breath for the Fed",
    "status": {
-    "technical": "S&P 500 1d 0.48%, 5d -1.99%; Nasdaq 1d 0.84%, 5d -3.12%; Euro Stoxx 50 1d -0.23%. VIX 21.83, down 6.15% on the day. WSJ reported US stocks rose ahead of Wednesday's Fed decision.",
-    "layman": "US shares rose a little today but are down over five days. Europe slipped. The VIX, a gauge of how nervous traders are, eased to 21.83."
+    "technical": "Bloomberg and WSJ reported Asian stocks fell ahead of the Fed: Nikkei 225 1d -1.10%, Hang Seng 1d -0.57%, KOSPI 1d -1.27%. Nasdaq Composite closed 1d 0.84% but is 5d -3.12%. VIX close 21.83. WSJ reported a 25-basis-point hike is widely anticipated.",
+    "layman": "Asian stocks fell today while investors wait for the US central bank's decision. US tech shares bounced yesterday but are still lower over the past week. A small rate rise is widely expected."
    },
    "consequence": {
-    "technical": "WSJ reported a 25-basis-point rate increase is widely anticipated, with attention on the outlook beyond it. If Fed signals differ from expectations, rate-sensitive assets could reprice.",
-    "layman": "A small rise in US interest rates is widely expected. If the central bank hints at something different about what comes next, prices could move."
+    "technical": "If the Fed's 2027 projections read hawkish, Mint notes gold could be weighed down; a dovish signal could support a recovery. Money markets price a total of 79 basis points of tightening by June, per LSEG (WSJ).",
+    "layman": "If the Fed signals more rate rises next year, assets like gold could suffer, according to Mint. If it sounds softer, they could recover. Markets are already betting on further rises."
    },
    "impact": {
-    "technical": "The FT reported modest Wall Street moves after the latest volatility in the AI trade, and that Nvidia's CEO's comeback failed to calm jittery investors. S&P 500 20-day volatility sits at percentile 91.",
-    "layman": "Companies tied to artificial intelligence have been swinging a lot, which affects anyone whose savings track big US share indexes."
+    "technical": "Currencies are reacting: WSJ reported the dollar rose ahead of the decision, Reuters reported the rand under pressure and the rupee drifting higher. The notes give little evidence on sector-level effects.",
+    "layman": "Currencies are moving before the decision: the dollar is up, the South African rand is under pressure and the Indian rupee is a little firmer. The notes say little about which company sectors are affected."
    },
    "outlook": {
-    "technical": "Base rates, not predictions: after ordinary days the S&P 500 rose next day 55% of 847 times and over 5 days 59% of 844 times (10th-90th pct -2.29% to 2.74%). A Fed day can break the pattern.",
-    "layman": "In the past, after a calm day like this, US shares rose over the next week a bit more often than not (59%). That is history, not a forecast."
+    "technical": "Base rates, not predictions: after ordinary days the S&P 500's next day rose 55% of 847 times (median 0.09%) and the next 5 days rose 59% of 844 times (median 0.38%).",
+    "layman": "These are historical odds, not forecasts. After quiet days like this, the S&P 500 rose the next day 55% of 847 times and over the following week 59% of 844 times."
    },
    "quant": [
     "sp500",
+    "nikkei",
+    "hangseng",
+    "kospi",
     "nasdaq",
-    "eurostoxx50",
     "vix"
    ],
    "sources": [
     1,
     2,
     3,
-    4
+    4,
+    5,
+    6,
+    7,
+    8
    ]
   },
   "regions": [
    {
-    "title": "Americas: US bounces, Brazil and Mexico lag",
+    "title": "Americas: tech rebound, AI worries linger",
     "status": {
-     "technical": "Dow 1d 0.63%, S&P 500 0.48%, Nasdaq 0.84%, TSX 0.36%; Russell 2000 -0.32%, Bovespa -0.68%, IPC -0.14%. Straits Times reported Wall Street advanced as tech rebounded.",
-     "layman": "The big US and Canadian indexes rose. Smaller US companies, Brazil and Mexico fell."
+     "technical": "Wall Street closed higher: S&P 500 1d 0.48%, Dow Jones Industrial Average 1d 0.63%, Nasdaq Composite 1d 0.84%. Economic Times reported Nasdaq futures fell as AI trade worries deepened, with Nvidia's delayed quarterly filing weighing on sentiment.",
+     "layman": "US stocks closed higher yesterday. Today, futures point lower because investors are worried about the AI trade, partly due to Nvidia's delayed quarterly report."
     },
     "consequence": {
-     "technical": "If the Fed delivers the anticipated hike and signals more, small caps and Nasdaq, both well below recent highs, could stay under pressure; a softer signal could help. CNBC also reported a possible government shutdown.",
-     "layman": "If the US central bank sounds tough, shares could struggle. If it sounds gentler, they could get relief. A possible government shutdown adds uncertainty."
+     "technical": "If AI worries persist, the Nasdaq Composite (20-day volatility 37.5%) looks the most exposed. Look-alike days saw the next 21 days rise 2 of 5 times (median -2.03%), a thin sample.",
+     "layman": "If AI worries last, the tech-heavy Nasdaq could stay choppy. In five similar past cases it rose over the next month only 2 times, but that is a tiny sample."
     },
     "impact": {
-     "technical": "Nasdaq drawdown from its 52-week high is -12.95% and Russell 2000 -11.47%. Bloomberg reported Mexico's president sought to calm business concerns over a Supreme Court tax ruling.",
-     "layman": "Tech and smaller US companies are still well below their highs. In Mexico, businesses are worried about a court ruling on taxes."
+     "technical": "Large-cap tech is diverging: Microsoft +3.99% (1d) while Nvidia is -17.11% (5d) and Tesla -14.08% (5d). The notes give no reason for the Tesla move.",
+     "layman": "Big tech shares are going different ways. Microsoft jumped on the day, while Nvidia has fallen sharply over the past week."
     },
     "outlook": {
-     "technical": "Base rates, not predictions: after ordinary days the S&P 500 rose over 5 days 59% of 844 times, Russell 2000 52% of 844 times and Bovespa 52% of 835 times.",
-     "layman": "History suggests close to coin-flip to slightly better odds of a rise over the next week. It is not a forecast."
+     "technical": "Base rates, not predictions: after ordinary days the Nasdaq Composite's next day rose 55% of 824 times (median 0.14%) and the next 5 days rose 59% of 821 times (median 0.62%).",
+     "layman": "Historical odds, not forecasts: after calm days like this, the Nasdaq rose the next day 55% of 824 times and over the next week 59% of 821 times."
     },
     "quant": [
-     "dow",
      "sp500",
+     "dow",
      "nasdaq",
-     "russell2000",
-     "tsx",
-     "bovespa",
-     "ipc"
+     "hw:nasdaq"
     ],
     "sources": [
-     2,
-     5,
-     6,
-     7
-    ]
-   },
-   {
-    "title": "Europe: slight dip with the US rate call looming",
-    "status": {
-     "technical": "FTSE 100 -0.23%, DAX -0.16%, CAC 40 -0.43%, Euro Stoxx 50 -0.23%. Morningstar reported retailers pegged back the FTSE 100 as the US rate call loomed. FTSE 100 drawdown from its 52-week high is only -0.23%.",
-     "layman": "European markets slipped a little. In London, shop chains held the main index back, though it is still very close to its yearly high."
-    },
-    "consequence": {
-     "technical": "If the French government's use of a budget provision leads to a lost no-confidence vote, French assets could face added political risk. WSJ reported eurozone bond yields fell on German data and fading supply.",
-     "layman": "France's government faces a confidence vote over its budget. If it lost, French markets could get bumpier."
-    },
-    "impact": {
-     "technical": "Al Jazeera reported France plans to build up to 20 new nuclear reactors amid Europe's energy crisis, with the first more than a decade away.",
-     "layman": "France wants many new nuclear power plants to rely less on oil and gas, but the first is more than ten years off."
-    },
-    "outlook": {
-     "technical": "Base rates, not predictions: after ordinary days FTSE 100 rose over 5 days 57% of 861 times, DAX 58% of 854 times and CAC 40 57% of 878 times.",
-     "layman": "In the past, these markets rose over the following week somewhat more often than they fell. That is no promise."
-    },
-    "quant": [
-     "ftse100",
-     "dax",
-     "cac40",
-     "eurostoxx50"
-    ],
-    "sources": [
-     8,
      9,
      10,
      11,
@@ -6122,240 +6099,274 @@
     ]
    },
    {
-    "title": "Asia-Pacific: Taiwan's sharp fall, Japan rate signal",
+    "title": "Europe: soft close, weak German data",
     "status": {
-     "technical": "Latest closes: TAIEX -5.07% (7 Dec), Straits Times -1.32%, Shenzhen -0.95%, Nikkei -0.54% (all 7 Dec); Nifty 50 0.87% (7 Dec); S&P/ASX 200 -0.07% (8 Dec). KOSPI 20-day volatility is 59.1%.",
-     "layman": "In the latest data, Taiwan dropped sharply, several other Asian markets fell, India rose and Australia was flat."
+     "technical": "FTSE 100 1d -0.23%, DAX 1d -0.16%, Euro Stoxx 50 1d -0.23%. Morningstar reported retailers pegged back the FTSE 100; WSJ reported German exports fell more than expected in October.",
+     "layman": "European stocks edged lower. UK retailers held back the FTSE 100, and the Wall Street Journal reported that German exports fell by more than expected in October."
     },
     "consequence": {
-     "technical": "Bloomberg reported leveraged ETF demand in Taiwan is fueling swings; if that persists, moves there could stay outsized. WSJ reported the Bank of Japan governor signalled a possible December hike.",
-     "layman": "In Taiwan, popular funds that use borrowed money to magnify moves are adding to the swings. Japan may raise interest rates this month."
+     "technical": "If the run of weak data continues, WSJ's reading is that resilience in German manufacturing is fading. Bloomberg reported an EU Commissioner saying the Hormuz energy shock slowed job creation across Europe.",
+     "layman": "If more weak figures follow, German factories may keep struggling. An EU Commissioner also said high energy costs slowed hiring across Europe."
     },
     "impact": {
-     "technical": "TAIEX 20-day volatility is at percentile 99. Mint reported higher US rates could pressure the rupee, foreign flows and Sensex and Nifty valuations, though domestic investment may provide support.",
-     "layman": "Taiwan is unusually jumpy. In India, higher US interest rates could weigh on the currency and shares."
+     "technical": "German exporters and European labour markets are most affected per the notes. Germany real GDP growth was 0.24% for 2025 (World Bank). Evidence on equity sectors is thin.",
+     "layman": "German exporters and European workers feel it most. Germany's economy grew only 0.24% in 2025. The notes say little about which shares are hit."
     },
     "outlook": {
-     "technical": "Base rates, not predictions: after falls bigger than 1 standard deviation, TAIEX rose over 5 days 60% of 150 times (10th-90th pct -3.54% to 4.96%), so the range of outcomes is wide.",
-     "layman": "After big drops in the past, Taiwan rose over the next week 60% of the time, but results varied a lot. Not a forecast."
+     "technical": "Base rates, not predictions: after ordinary days the FTSE 100's next day rose 56% of 864 times (median 0.08%) and the next 5 days rose 57% of 861 times (median 0.28%).",
+     "layman": "Historical odds, not forecasts: after calm days like this, the FTSE 100 rose the next day 56% of 864 times and over the next week 57% of 861 times."
     },
     "quant": [
-     "taiex",
-     "straitstimes",
-     "shenzhen",
-     "nikkei",
-     "nifty50",
-     "sensex",
-     "asx200",
-     "kospi"
+     "ftse100",
+     "dax",
+     "eurostoxx50",
+     "macro:wb_deu_gdp"
     ],
     "sources": [
      13,
      14,
      15
     ]
+   },
+   {
+    "title": "Asia-Pacific: broad slide, India holds up",
+    "status": {
+     "technical": "Nikkei 225 1d -1.10%, KOSPI 1d -1.27%, TAIEX 1d -0.88%. Reuters reported IT led Indian shares higher, contrasting the Asia slide; BSE Sensex 1d 0.16%. WSJ reported Asian stocks fell as markets await the Fed.",
+     "layman": "Most Asian markets fell today, with Japan, Korea and Taiwan down about 1%. India held up, helped by technology shares, according to Reuters."
+    },
+    "consequence": {
+     "technical": "If AI-sector worries persist, chip-heavy markets look exposed. Citigroup lowered its Kospi target to 7500 from 10000, citing increased uncertainty over 2027 earnings growth (WSJ).",
+     "layman": "If worries about the AI sector continue, markets with many chip makers could stay under pressure. Citigroup just cut its target for South Korea's main index."
+    },
+    "impact": {
+     "technical": "Chip-related heavyweights fell: Tokyo Electron -8.03% (1d), SK Hynix -3.23% (1d), Samsung Electronics -2.46% (1d). The notes give no company-specific reason for these moves.",
+     "layman": "Big chip-related companies fell sharply, including Tokyo Electron, SK Hynix and Samsung. The notes do not explain why each one moved."
+    },
+    "outlook": {
+     "technical": "Base rates, not predictions: after ordinary days the Nikkei 225's next day rose 53% of 821 times (median 0.08%) and the next 5 days rose 57% of 818 times (median 0.42%).",
+     "layman": "Historical odds, not forecasts: after calm days like this, Japan's Nikkei rose the next day 53% of 821 times and over the next week 57% of 818 times."
+    },
+    "quant": [
+     "nikkei",
+     "kospi",
+     "taiex",
+     "sensex",
+     "hw:nikkei",
+     "hw:kospi"
+    ],
+    "sources": [
+     1,
+     2,
+     10,
+     16,
+     17
+    ]
    }
   ],
   "drivers": [
    {
-    "title": "Fed decision and interest rates",
+    "title": "Fed decision and the rate path",
     "status": {
-     "technical": "US 10-year yield 5.00 on 8 Dec. WSJ reported Treasury yields turned higher ahead of a widely anticipated 25-basis-point increase; Bloomberg said another hike is on tap. Dollar Index 104.74.",
-     "layman": "The US government's 10-year borrowing rate is at 5.00%. Another small rate rise from the central bank is widely expected."
+     "technical": "WSJ reported Treasury yields fell ahead of an anticipated 25-basis-point hike, with money markets pricing 79 basis points of tightening by June (LSEG). US 10-year Treasury yield close 5.00. Business Standard reported Chair Kevin Warsh's signals and projections are awaited.",
+     "layman": "The US central bank is expected to raise rates by a small step. Markets are betting on more rises by June. The key question is what the bank says about 2027."
     },
     "consequence": {
-     "technical": "If the Fed signals rates stay high for longer, borrowing costs and equity valuations could stay under pressure. Reuters commentary framed the rising cost of money as a challenge for AI.",
-     "layman": "If rates stay high, borrowing stays expensive, which can weigh on shares, including AI companies."
+     "technical": "If projections signal further hikes, the FT notes markets already expect borrowing costs to stay above current levels into 2029. Reuters says Wall Street sees the Fed walking a tightrope on rates after hikes.",
+     "layman": "If the bank hints at more rises, higher borrowing costs could last. The Financial Times says markets already expect rates to stay higher for years."
     },
     "impact": {
-     "technical": "Borrowers and rate-sensitive assets are exposed. CNBC suggested high-quality bonds to cushion a rocky fourth quarter for stocks. Bloomberg reported the Fed chair has vowed to keep clear of politics.",
-     "layman": "This matters for loans and savings. The decision is also politically charged in the US."
+     "technical": "Gold is the most-cited asset: Mint says a hawkish outlook could weigh on prices and a dovish signal could support a recovery. Evidence on other assets is thin.",
+     "layman": "Gold is the asset most tied to this decision. A tough message could push it down; a softer one could help it recover."
     },
     "outlook": {
-     "technical": "Base rates, not predictions: after ordinary days the 10-year yield rose over 5 days 56% of 850 times; on look-alike days it rose 1 of 5 times (median -2.92%).",
-     "layman": "History gives no clear direction for rates over the next week."
+     "technical": "Base rates, not predictions: the US 10-year yield's next day rose 52% of 854 times after ordinary days (median 0.09%).",
+     "layman": "Historical odds, not forecasts: after calm days, the US 10-year yield rose the next day 52% of 854 times."
     },
     "quant": [
-     "us10y",
-     "dxy"
-    ],
-    "sources": [
-     2,
-     16,
-     17,
-     18
-    ]
-   },
-   {
-    "title": "AI trade wobbles: Nvidia and chip-export charges",
-    "status": {
-     "technical": "hw data: Nvidia -0.77% on the day, -17.11% over 5 days. The FT reported Nvidia fell further as a US rebound fizzled. CNBC reported a Chinese CEO was charged with conspiracy to divert Nvidia technology to China.",
-     "layman": "Nvidia, the best-known AI chip maker, is down sharply over five days. US authorities also brought charges over chips allegedly smuggled to China."
-    },
-    "consequence": {
-     "technical": "If AI capital spending is cut, Nuvama warned (per Business Standard) of risks to India and global markets next year.",
-     "layman": "If companies spend less on AI, one research firm warns markets around the world could feel it."
-    },
-    "impact": {
-     "technical": "Nasdaq 5d -3.12% with 20-day volatility 37.5%; Broadcom -8.72% over 5 days.",
-     "layman": "Tech-heavy investments have felt this most."
-    },
-    "outlook": {
-     "technical": "Base rates, not predictions: after ordinary days the Nasdaq rose over 5 days 59% of 821 times; look-alike days rose over 21 days only 2 of 5 times (median -2.03%).",
-     "layman": "Past patterns are mixed: often a bounce within a week, less clear over a month. Not a forecast."
-    },
-    "quant": [
-     "nasdaq",
-     "hw:nasdaq"
+     "us10y"
     ],
     "sources": [
      3,
      4,
+     5,
+     18,
      19,
      20
     ]
    },
    {
-    "title": "Oil, Iran war and fuel costs",
+    "title": "AI and chip sentiment",
     "status": {
-     "technical": "Brent 90.70 (1d 0.90%, 5d -4.31%), WTI 82.30. Bloomberg reported thin trading despite fresh attacks on vessels around the Persian Gulf; Reuters reported prices near a two-week low on economic worries.",
-     "layman": "Oil is around $90 a barrel and has fallen over the past five days, even with new attacks on ships in the Persian Gulf."
+     "technical": "Economic Times reported Nasdaq futures fell as AI trade worries deepened, with Nvidia's delayed quarterly filing weighing on sentiment. Nvidia -17.11% (5d), Broadcom -8.72% (5d). Microsoft +3.99% (1d) as tech rebounded.",
+     "layman": "Investors are nervous about AI shares, partly because Nvidia delayed a quarterly report. Nvidia is down sharply over five days, though Microsoft rose strongly yesterday."
     },
     "consequence": {
-     "technical": "The FT reported US diesel prices are expected to remain elevated in 2027; if so, inflation pressure could persist.",
-     "layman": "Diesel is expected to stay expensive next year, which can keep everyday prices high."
+     "technical": "If US AI spending enthusiasm cools, SCMP reports Bernstein says China's technology stocks may benefit as investors bet Beijing will ramp up AI spending. That is one firm's view.",
+     "layman": "If excitement about US AI cools, Bernstein thinks investors may look to Chinese tech instead. That is one firm's opinion."
     },
     "impact": {
-     "technical": "Fuel users are affected: the FT put fuel costs more than 25% above prewar levels. Reuters reported fresh US sanctions targeting Iranian oil transport.",
-     "layman": "Drivers and businesses that move goods pay more. The US has added sanctions on shipping Iran's oil."
+     "technical": "Chip and AI-linked names in Asia and the US are most exposed per the notes: Tokyo Electron -8.03% (1d), TSMC -8.23% (5d). The notes give no company-specific reason.",
+     "layman": "Chip companies in Asia and the US feel it most. Tokyo Electron fell sharply today and TSMC is down over the week."
     },
     "outlook": {
-     "technical": "Base rates, not predictions: after ordinary days Brent rose over 5 days 51% of 849 times (10th-90th pct -5.83% to 6.12%).",
-     "layman": "History says oil could go either way over the next week."
+     "technical": "Base rates, not predictions: the Nasdaq Composite's next 5 days rose 59% of 821 times after ordinary days (median 0.62%); look-alike days are a thin sample.",
+     "layman": "Historical odds, not forecasts: after calm days, the Nasdaq rose over the next week 59% of 821 times."
     },
     "quant": [
-     "brent",
-     "wti"
+     "nasdaq",
+     "hw:nasdaq",
+     "hw:nikkei",
+     "hw:taiex"
     ],
     "sources": [
-     21,
+     1,
+     9,
+     10,
+     11,
+     21
+    ]
+   },
+   {
+    "title": "Oil and Middle East risk",
+    "status": {
+     "technical": "Brent close 88.61, 1d -2.36%, 5d -7.05%. Investing.com reported oil little changed amid a US crude stock rise and shipping risks. WSJ reported Morgan Stanley trimmed oil forecasts on an expected surplus. CNBC reported a Houthi strike on a Riyadh tower.",
+     "layman": "Oil prices slipped today and are lower over the week. Morgan Stanley expects a surplus, but there is still conflict in the Middle East."
+    },
+    "consequence": {
+     "technical": "If the surplus Morgan Stanley expects materialises, oil could stay softer, although it says Middle East uncertainty will extend well into 2027. Bloomberg reported an EU Commissioner saying the Hormuz energy shock slowed European job creation.",
+     "layman": "If oil supply outstrips demand, prices could stay lower. But Morgan Stanley warns Middle East uncertainty will last well into next year."
+    },
+    "impact": {
+     "technical": "Reuters-linked and Economic Times reports say lower crude and yields helped the rupee, and Economic Times says elevated oil prices keep Indian bond investors cautious. Evidence beyond India and Europe is thin.",
+     "layman": "Cheaper oil helped the Indian rupee today. European workers have already felt the earlier energy shock."
+    },
+    "outlook": {
+     "technical": "Base rates, not predictions: Brent's next day rose 53% of 854 times after ordinary days (median 0.12%) and the next 5 days rose 51% of 850 times (median 0.09%).",
+     "layman": "Historical odds, not forecasts: after calm days, Brent rose the next day 53% of 854 times and over the next week 51% of 850 times."
+    },
+    "quant": [
+     "brent"
+    ],
+    "sources": [
+     15,
      22,
      23,
-     24
+     24,
+     25,
+     26
     ]
    },
    {
-    "title": "Yen past 160 and a possible BOJ hike",
+    "title": "Yen and BOJ",
     "status": {
-     "technical": "USD/JPY 160.75 (5d 0.72%). WSJ reported the yen crumbled past 160, putting markets on intervention watch, and that the BOJ governor signalled a possible December rate hike.",
-     "layman": "Japan's currency has weakened past 160 per US dollar. People are watching for officials to step in."
+     "technical": "USD/JPY close 161.29, 1d 0.60%. Investing.com reported BOJ Governor Ueda vowed to keep raising rates and focus on inflation risks. WSJ reported Bessent and Japan's Finance Minister Katayama discussed the yen outlook; Reuters wrote that the yen's quiet unraveling tests Tokyo's nerve.",
+     "layman": "The yen is weak against the dollar. Japan's central bank chief says he will keep raising rates, and the US and Japanese finance chiefs talked about the yen."
     },
     "consequence": {
-     "technical": "If authorities intervene or the BOJ hikes, the yen could move sharply. Neither is confirmed.",
-     "layman": "If Japan acts to support its currency or raises rates, the yen could jump. Nothing is decided."
+     "technical": "Bloomberg quotes Aozora Bank's CEO saying rising borrowing costs are forcing Japanese banks to be more selective about which acquisitions they fund, though dealmaking is set to extend in 2027.",
+     "layman": "Higher borrowing costs in Japan are making banks pickier about deals, though a banker expects the deal boom to continue."
     },
     "impact": {
-     "technical": "Currency traders and holders of Japanese assets are exposed; Nikkei 20-day volatility is 35.2%. The notes give limited detail on wider effects.",
-     "layman": "This mostly matters to people who trade currencies or own Japanese investments. Details are thin."
+     "technical": "Japanese M&A financing is the clearest channel in the notes; evidence on exporters is thin.",
+     "layman": "Japanese dealmakers and the banks that fund them are the clearest group affected. The notes say little else."
     },
     "outlook": {
-     "technical": "Base rates, not predictions: after ordinary days USD/JPY rose over 5 days 62% of 913 times (median 0.27%). Intervention risk is not captured by that history.",
-     "layman": "History shows the dollar often kept rising against the yen, but official action could change that."
+     "technical": "Base rates, not predictions: after days when USD/JPY's one-day rise was bigger than 1 standard deviation, the next day rose 49% of 164 times (median -0.03%).",
+     "layman": "Historical odds, not forecasts: after big one-day dollar rises against the yen, the dollar rose the next day only 49% of 164 times."
     },
     "quant": [
-     "usdjpy",
-     "nikkei"
+     "usdjpy"
     ],
     "sources": [
-     14,
-     25
+     27,
+     28,
+     29,
+     30
     ]
    },
    {
-    "title": "US government shutdown deadline",
+    "title": "China's slowing momentum",
     "status": {
-     "technical": "CNBC reported the House and Senate are on different pages with a shutdown days away; Bloomberg said it would start early Saturday. S&P 500 20-day volatility is 26.7%.",
-     "layman": "The US Congress has not agreed on funding. Without a deal, parts of the government would shut early Saturday."
+     "technical": "WSJ reported China's consumer and producer inflation slowed in November as domestic demand stayed subdued. CNBC reported a broadening slowdown with manufacturing contracting and exports missing expectations. Shanghai Composite 1d -0.12%, Shenzhen Component 1d -0.94%.",
+     "layman": "China's price growth slowed in November and demand is weak. Factories are contracting and exports missed forecasts. Chinese stocks slipped today."
     },
     "consequence": {
-     "technical": "If no stopgap passes, a shutdown would begin. The notes do not quantify any market effect.",
-     "layman": "If there is no deal, a shutdown starts. How markets would react is not clear."
+     "technical": "CNBC reports economists warn of a return to producer deflation next year. SCMP reports economists expect policy support to stay limited until after the 2027 party congress.",
+     "layman": "Economists warn prices at the factory gate could start falling again next year, and one report expects only limited government help until after 2027."
     },
     "impact": {
-     "technical": "The US government is directly affected; evidence on market impact is thin.",
-     "layman": "Government services are at risk. There is little evidence yet about what it means for investments."
+     "technical": "Chinese equities and trade partners are affected per the notes; FT notes a 'China shock 2.0' shaking global trade, and Al Jazeera reports the EU readying faster import bans. Evidence on sector effects is thin.",
+     "layman": "Chinese shares and countries that trade with China are affected. The EU is preparing faster tools to block imports if a trade war starts."
     },
     "outlook": {
-     "technical": "Base rates, not predictions: after ordinary days the S&P 500 rose next day 55% of 847 times; this history is not specific to shutdowns.",
-     "layman": "Past market patterns say little about shutdowns in particular."
+     "technical": "Base rates, not predictions: after ordinary days the Shanghai Composite's next day rose 51% of 844 times (median 0.02%).",
+     "layman": "Historical odds, not forecasts: after calm days, the Shanghai index rose the next day 51% of 844 times."
     },
     "quant": [
-     "sp500"
+     "shanghai",
+     "shenzhen"
     ],
     "sources": [
-     6,
-     26,
-     27
+     31,
+     32,
+     33,
+     34,
+     35,
+     36
     ]
    }
   ],
   "events": [
    {
-    "when": "Wednesday",
+    "when": "Tonight (US time)",
     "title": "Federal Reserve rate decision",
-    "technical": "WSJ reported a 25-basis-point increase is widely anticipated; focus is on the policy outlook beyond it.",
-    "layman": "The US central bank is widely expected to raise rates a little. What it says about the future matters most.",
+    "technical": "A 25-basis-point hike is widely anticipated (WSJ); attention is on new projections and Chair Kevin Warsh's signals for 2027 (Business Standard).",
+    "layman": "The US central bank announces its rate decision. A small rise is expected; the clues about next year matter most.",
     "sources": [
-     1,
-     2
+     3,
+     18,
+     37
     ]
    },
    {
-    "when": "Upcoming (date not given)",
-    "title": "Bank of Canada rate decision",
-    "technical": "Reuters reported the Canadian dollar steadied ahead of the decision.",
-    "layman": "Canada's central bank is due to decide on interest rates.",
+    "when": "Thursday, 2 p.m. local time",
+    "title": "Israel confidence vote on Eisenkot government",
+    "technical": "Bloomberg reported Israel's parliament will vote on Prime Minister-designate Gadi Eisenkot's newly formed government.",
+    "layman": "Israel's parliament votes on whether to back the new government led by Gadi Eisenkot.",
     "sources": [
-     29
-    ]
-   },
-   {
-    "when": "Early Saturday",
-    "title": "US government shutdown deadline",
-    "technical": "Bloomberg reported a shutdown would start early Saturday without agreement between competing House and Senate plans.",
-    "layman": "Without a funding deal, the US government would partly shut down.",
-    "sources": [
-     6,
-     26
+     38,
+     39
     ]
    }
   ],
   "companyEffects": [
    {
-    "company": "Nvidia",
+    "company": "Microsoft",
     "indices": [
+     "nasdaq",
      "sp500",
-     "nasdaq"
+     "dow"
     ],
-    "direction": "down",
-    "technical": "The FT reported the US stock rebound fizzled as Nvidia fell further amid volatility in the AI trade.",
-    "layman": "Nvidia fell again, which took the shine off the US market's bounce.",
+    "direction": "up",
+    "technical": "Economic Times reported Microsoft shares gained nearly 4% as tech rebounded, on renewed software buying, an AI regulatory push and institutional investment.",
+    "layman": "Microsoft's shares rose nearly 4% as investors bought tech again, which helped these US indices.",
     "sources": [
-     3
+     11
     ]
    },
    {
-    "company": "Tesla",
+    "company": "Nvidia",
     "indices": [
      "nasdaq",
      "sp500"
     ],
     "direction": "down",
-    "technical": "WSJ reported Tesla extended its slide after failed SpaceX talks; Mint said investors are reassessing its growth prospects and valuation.",
-    "layman": "Tesla kept falling after merger talks with SpaceX ended.",
+    "technical": "Economic Times reported Nvidia's delayed quarterly filing is causing ongoing concerns about the AI sector, weighing on sentiment and Nasdaq futures.",
+    "layman": "Nvidia's delayed quarterly report is worrying investors about AI shares, which weighs on tech-heavy US indices.",
     "sources": [
-     28,
-     30
+     1,
+     9,
+     10
     ]
    }
   ]
@@ -8174,14 +8185,22 @@
  "sources": [
   {
    "n": 1,
-   "url": "https://www.wsj.com/finance/stocks/u-s-stocks-up-ahead-of-fed-decision-d6270cb5?mod=rss_markets_main",
-   "title": "U.S. Stocks Up Ahead of Fed Decision",
-   "publisher": "WSJ",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-09/the-asia-trade-12-9-2026-video",
+   "title": "Asian Stocks Fall Ahead of Nvidia Filing, Fed Decision",
+   "publisher": "Bloomberg",
    "tier": "press",
-   "pageAge": "2026-12-08"
+   "pageAge": "2026-12-09"
   },
   {
    "n": 2,
+   "url": "https://www.wsj.com/finance/stocks/asian-stocks-fall-as-markets-await-fed-rate-decision-96a9f138?mod=rss_markets_main",
+   "title": "Asian Stocks Fall as Markets Await Fed Rate Decision",
+   "publisher": "WSJ",
+   "tier": "press",
+   "pageAge": "2026-12-09"
+  },
+  {
+   "n": 3,
    "url": "https://www.wsj.com/economy/central-banking/u-s-treasury-yields-little-changed-as-market-ponders-feds-rate-path-beyond-expected-hike-2eca4ee6?mod=rss_markets_main",
    "title": "U.S. Treasury Yields Rise Ahead of Fed Decision; Eurozone Bond Yields Fall",
    "publisher": "WSJ",
@@ -8189,47 +8208,79 @@
    "pageAge": "2026-12-08"
   },
   {
-   "n": 3,
-   "url": "https://www.ft.com/content/50dc4c18-37f0-4edd-8f92-aa1c8bceb2be?syn-25a6b1a6=1",
-   "title": "US stock rebound fizzles as Nvidia falls further",
-   "publisher": "Financial Times",
-   "tier": "press",
-   "pageAge": "2026-12-08"
-  },
-  {
    "n": 4,
-   "url": "https://www.ft.com/content/23ee2406-025d-46ac-ac42-c2b889a20a54?syn-25a6b1a6=1",
-   "title": "Market Huangst",
-   "publisher": "Financial Times",
+   "url": "https://www.wsj.com/economy/central-banking/u-s-treasury-yields-fall-ahead-of-anticipated-25-basis-point-fed-interest-rate-hike-ab2ac4f0?mod=rss_socialeconomyfeed",
+   "title": "U.S. Treasury Yields Fall Ahead of Anticipated 25-Basis-Point Fed Interest-Rate Hike",
+   "publisher": "WSJ",
    "tier": "press",
-   "pageAge": "2026-12-08"
+   "pageAge": "2026-12-09"
   },
   {
    "n": 5,
-   "url": "https://www.straitstimes.com/business/companies-markets/wall-street-indexes-advance-as-tech-rebounds-investors-await-fed-decision",
-   "title": "Wall Street indexes advance as tech rebounds, investors await Fed decision",
-   "publisher": "Straits Times",
+   "url": "https://www.livemint.com/market/commodities/gold-price-outlook-why-the-feds-2027-rate-projections-could-decide-bullions-next-move-11796797502174.html",
+   "title": "Gold price outlook: Why the Fed's 2027 rate projections could decide bullion's next move",
+   "publisher": "Mint",
    "tier": "press",
-   "pageAge": "2026-12-08"
+   "pageAge": "2026-12-09"
   },
   {
    "n": 6,
-   "url": "https://www.cnbc.com/2026/12/08/government-shutdown-congress.html",
-   "title": "Congress scrambles to avoid government shutdown looming days away",
-   "publisher": "CNBC",
+   "url": "https://www.wsj.com/finance/currencies/dollar-gains-appear-limited-ahead-of-fed-21c2e5c4?mod=rss_markets_main",
+   "title": "Dollar Rises Ahead of Fed Decision",
+   "publisher": "WSJ",
    "tier": "press",
-   "pageAge": "2026-12-08"
+   "pageAge": "2026-12-09"
   },
   {
    "n": 7,
-   "url": "https://www.bloomberg.com/news/articles/2026-12-08/sheinbaum-seeks-to-calm-business-fears-over-supreme-court-tax-ruling",
-   "title": "Sheinbaum Seeks to Calm Business Fears Over Supreme Court Tax Ruling",
-   "publisher": "Bloomberg",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPU1djcWdGQWFXOVVrcWNfVnFYYmF2dHJ2c213Rlh6dWQxNG8yZFFaLWowY3JZNTlTUXBSZVlDS2p3aXhjWjQzU1pGeWExR2VRTWdQYkRqM1I3aWdVMDFFYU5WME5URGVTdWtjb1pxdml5U1JpYUNoaDRMdlJ2N2V5U0FzaWVKS3BRRHk0bjQyWXBGV1kzdHpYaUFMNDd0dVh3bmIwUTZnLWtJeWpyUDk4QXpRSnNwdngteXpJYkhlcw?oc=5",
+   "title": "South African rand under pressure ahead of Fed, local retail sales data in focus",
+   "publisher": "Reuters",
    "tier": "press",
-   "pageAge": "2026-12-08"
+   "pageAge": "2026-12-09"
   },
   {
    "n": 8,
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNQng4UHphTzBiWHdxRlpUQ3dWdTZ3V2VHUW9peHJOUWZTUWZaU29JQ0d5NWJEQk5XS0VEY19pd1FjTUxmOURHdVowTmQxVGZXRklIb3RFejJZTVktR3liSVpSWlQ5M3lvWnlPWFdhQkpaSHdVWHVfVlRZUWVjelN5ZmJNWnNYdnJ3RHZiQ0pfTzFFcDJTZjRWOGZjQzJJMHRWUU1OVjNRcnlCUkRydm5Vd0FvQ1NSMGM?oc=5",
+   "title": "Rupee drifts higher on flow support heading into Fed outcome",
+   "publisher": "Reuters",
+   "tier": "press",
+   "pageAge": "2026-12-09"
+  },
+  {
+   "n": 9,
+   "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-nvidia-microsoft-amazon-apple-tesla-fed-rate-decision-treasury-yield-news-9th-december-2026/liveblog/136578902.cms",
+   "title": "US Stock Market Live: Nasdaq futures fall as AI trade worries deepen; Fed decision in focus",
+   "publisher": "Economic Times",
+   "tier": "press",
+   "pageAge": "2026-12-09"
+  },
+  {
+   "n": 10,
+   "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-stocks-fall-ahead-of-fed-rate-decision-nvidia-woes-weigh-on-sentiment/articleshow/136576813.cms",
+   "title": "Global Market Today: Asian stocks fall ahead of Fed rate decision; Nvidia woes weigh on sentiment",
+   "publisher": "Economic Times",
+   "tier": "press",
+   "pageAge": "2026-12-09"
+  },
+  {
+   "n": 11,
+   "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/whats-driving-microsofts-latest-stock-market-rally/slideshow/136583951.cms",
+   "title": "What's driving Microsoft's latest stock market rally?",
+   "publisher": "Economic Times",
+   "tier": "press",
+   "pageAge": "2026-12-09"
+  },
+  {
+   "n": 12,
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNdmRtN1p1MnRXNFExU05qVU16YzVIUklYOHNUUzZjbTFkdnIyUjQ0cjJlMk40ZWk1bkF2dzNya0Uta3JiMHBuZ2dnTGZqYnR2a2tmOEtJVzRtWVlTeDdveDgzVVVTVi1SRzBCZVpzeUs2TXhNSnRpWU11WlRRV1Q3NjRmQ0lMQmprTHFaWVRhNDBjTGMtWmlqWkpXRVVmY00wR0xjbEZiQkY?oc=5",
+   "title": "Asian stocks fall despite a rebound in technology shares on Wall Street",
+   "publisher": "Yahoo Finance",
+   "tier": "data",
+   "pageAge": "2026-12-09"
+  },
+  {
+   "n": 13,
    "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPYTcyT21GdlpRREVfT1Z5TFBsT0Jwd0REeFB4VlI1NUFiMzBHZnNtYmdGRkZlc2pUUWYzc0w3RTRtLUZ3Qm01amVjOVdsSUZYWUo0UWl5YmREWTNNSW9KWmFVaXNoNW11bUlXdnpaa0ZVSXc1R3hlNkpRY3pEQXZqMGlnLVZydVdHc1RLQi1UMFotNmpSbjNsS1FrdmxTODZNaDBEWklFR01ndU9EdEpPNk5qNXJMNmpQa1lTNnZzazFfVE1QVlY0LTZPRE1EVy1UQXVsZ2Nzd3MtY255Y2c?oc=5",
    "title": "LONDON MARKET CLOSE: Retailers peg back FTSE 100 as US rate call looms",
    "publisher": "Morningstar",
@@ -8237,185 +8288,216 @@
    "pageAge": "2026-12-08"
   },
   {
-   "n": 9,
-   "url": "https://www.aljazeera.com/news/2026/12/8/french-government-faces-no-confidence-vote-over-budget-provision?traffic_source=rss",
-   "title": "French government faces no-confidence vote over budget provision",
-   "publisher": "Al Jazeera",
-   "tier": "press",
-   "pageAge": "2026-12-08"
-  },
-  {
-   "n": 10,
-   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNX3lZOE1YMW9MeFZPOVp3QTU2YnE4R1JoUHBGRzU2ZnpQSEMzY084Qkw0NWNCak4tVV9ZVUg0RFYyZGQxV1NhV1dMbThFeDc4RkRIcGhpaE1fY1Y1amlTWVVjQ1NYMXQzZld5Mk5QQW9UUzhSUXJnUEFYdDRjOFFUNjZSTUg3UjhKNkhtRzVEZ3ZtVFJhZEt3dGQwOG5HdlNFN280LVhJd2hHNHJHU1VDMHJKOWJnaEpMMlF0MWhOT19ZMHRTY0lXTUdDR3RJQ0FvMWNGdGdxSlU?oc=5",
-   "title": "U.S. Treasury Yields Turn Higher; Eurozone Bond Yields Fall on German Data, Fading Supply",
-   "publisher": "WSJ",
-   "tier": "press",
-   "pageAge": "2026-12-08"
-  },
-  {
-   "n": 11,
-   "url": "https://www.aljazeera.com/news/2026/12/8/frances-macron-announces-major-nuclear-energy-expansion?traffic_source=rss",
-   "title": "France’s Macron announces major nuclear energy expansion",
-   "publisher": "Al Jazeera",
-   "tier": "press",
-   "pageAge": "2026-12-08"
-  },
-  {
-   "n": 12,
-   "url": "https://www.aljazeera.com/news/2026/12/8/why-france-is-betting-billions-on-nuclear-power-amid-europes-energy-crisis?traffic_source=rss",
-   "title": "Why France is betting billions on nuclear power amid Europe’s energy crisis",
-   "publisher": "Al Jazeera",
-   "tier": "press",
-   "pageAge": "2026-12-08"
-  },
-  {
-   "n": 13,
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNZU9QYUwwYkJQQjN2X3hLNzZiWTBkUGJHZGd1RXN0NVlDUGNrb2NDVldmSUtSNnFqc29QSGg5X3BxbEpaU0g4R3JUamY1Nzc4ZzU4YXBfRWdfNEVFS0VaeGs5YkJYNU94Q1J4ZU05NTY5Z0x5UVFtUEh4d3BXWERiWHlzM253QXdwYlFmZXZRYUg0UWVGbkRDWVhhbDRIeWF2b0gzRThBMUVOSGJEX3RJ?oc=5",
-   "title": "Taiwan Leveraged ETFs Surge on Retail Demand, Fueling Swings",
-   "publisher": "Bloomberg",
-   "tier": "press",
-   "pageAge": "2026-12-07"
-  },
-  {
    "n": 14,
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPdkNuajZBc2cyeUgxS0swNVI2NkpkRVJ5SUNUSFc1cUNuaDdhdUtERjduZjVDMHZpb3BZWXFwZnp0MmlZUnhQalR5a0w5bXJKYTJoaVJVRUhJcUxpTVAtLXVWdXdNS0RVdG40YjcwMlRkZTNmbkN4djNFSGlrc2tESy1yMzhVNEpDUFBkeDdPQ0k1d2diRzJPUi1KQ0hNNlBmY0Uw?oc=5",
-   "title": "Bank of Japan’s Governor Signals Possible December Rate Hike",
+   "url": "https://www.wsj.com/economy/trade/german-exports-decline-as-industrial-momentum-shows-signs-of-slowing-8d1a97f9?mod=rss_socialeconomyfeed",
+   "title": "German Exports Decline as Industrial Momentum Shows Signs of Slowing",
    "publisher": "WSJ",
    "tier": "press",
-   "pageAge": "2026-12-08"
+   "pageAge": "2026-12-09"
   },
   {
    "n": 15,
-   "url": "https://www.livemint.com/market/stock-market-news/how-us-fed-rate-hike-decision-will-impact-sensex-nifty-what-recent-fomc-outcomes-suggest-for-indian-stock-markets-11796718567623.html",
-   "title": "How US Fed rate hike decision will impact Sensex, Nifty? What recent FOMC outcomes suggest for Indian stock markets",
-   "publisher": "Mint",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-09/hormuz-energy-shock-hit-eu-jobs-says-eu-commissioner-video",
+   "title": "Hormuz Energy Shock Hit EU Jobs, says EU Commissioner",
+   "publisher": "Bloomberg",
    "tier": "press",
-   "pageAge": "2026-12-08"
+   "pageAge": "2026-12-09"
   },
   {
    "n": 16,
-   "url": "https://www.bloomberg.com/news/newsletters/2026-12-08/fed-faces-trump-s-wrath-with-another-interest-rate-hike-on-tap",
-   "title": "Fed Faces Trump’s Wrath With Another Interest Rate Hike on Tap",
-   "publisher": "Bloomberg",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPbV9YNjk5LUJQNVlwSEd6Q21NWkl4d3dsSDQyQW1RYV9YMng5YzVMM05tREphMWtlY3lKeFAyaXVfWjVDTF9Rd3dOMTZiVkZhNFV6dzJBQkpucmh4cFdGQ19KbE53dURqWWl2TWFLb2FHeTkxS2UyYklEd3NQVV9vd3dUUWZOaVV5dFFBY2pBWDBBNFR4bVNHdzBwanFWN0loUjFnR3RVcw?oc=5",
+   "title": "IT leads Indian shares higher contrasting Asia slide; Fed decision eyed",
+   "publisher": "Reuters",
    "tier": "press",
-   "pageAge": "2026-12-08"
+   "pageAge": "2026-12-09"
   },
   {
    "n": 17,
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdmpXOWlwN21jbFlHcVA4ckhZTlRqUktpOXBHekpGYkRrRS1VbnJLZVVWNFMtT1F5UUR3RlFEREQtSFpQVWY3QzM0ZFNYaFExVGk1bTFpV0lTeVlUSlpibGQ3M0JlNFdFSmM4OGFhZDV0c3d2bnU2MWIxZU9zU2o1UVF6bmxSN3hoS2xuYUNDdzV6YlNBOXhlV0pUMW9Ob0ZYUWYwRDY4VFM?oc=5",
-   "title": "COMMENTARY: AI meets its match. The rising cost of money",
-   "publisher": "Reuters",
+   "url": "https://www.wsj.com/finance/stocks/nikkei-falls-1-3-as-chip-metals-stocks-weigh-e6028dc9?mod=rss_markets_main",
+   "title": "Citi Lowers Kospi Target to 7500 on 2027 Earnings Uncertainty",
+   "publisher": "WSJ",
    "tier": "press",
-   "pageAge": "2026-12-08"
+   "pageAge": "2026-12-09"
   },
   {
    "n": 18,
-   "url": "https://www.cnbc.com/2026/12/08/bond-investing-treasury-yields.html",
-   "title": "Stocks are in a rocky patch as 2026 winds down. Revamp your bond holdings to boost returns",
-   "publisher": "CNBC",
+   "url": "https://www.business-standard.com/world-news/fed-poised-to-hike-rates-again-as-markets-await-signals-on-2027-outlook-126120900184_1.html",
+   "title": "Fed poised to hike rates again as markets await signals on 2027 outlook",
+   "publisher": "Business Standard",
    "tier": "press",
-   "pageAge": "2026-12-08"
+   "pageAge": "2026-12-09"
   },
   {
    "n": 19,
-   "url": "https://www.cnbc.com/2026/12/08/nvidia-china-chips-ceo-doj.html",
-   "title": "Chinese CEO charged with conspiracy to divert Nvidia tech to China",
-   "publisher": "CNBC",
+   "url": "https://www.ft.com/content/44011f93-07c1-452a-8337-cd96a34acab8?syn-25a6b1a6=1",
+   "title": "Investors bet on higher interest rates into 2029",
+   "publisher": "Financial Times",
    "tier": "press",
-   "pageAge": "2026-12-08"
+   "pageAge": "2026-12-09"
   },
   {
    "n": 20,
-   "url": "https://www.business-standard.com/markets/news/ai-capital-expenditure-cuts-may-hurt-india-global-markets-next-year-126120900012_1.html",
-   "title": "AI capital expenditure cuts may hurt India, global markets next year",
-   "publisher": "Business Standard",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNQ1pJVUVtNUNpMUhlN1ljVF9adF9nVlNVNXMtYjdBWTdOSm9FY2Y4SGFFQVJtQ0oyVExZVEM4VlBhSndsWkcwM2R0QU5lQmItQ2k4LW1Jd0dBSnI3RDVsSDB2Wjd5VXduNjc1SVp6VTBFUmxlZkd6UDNSLUYzSTVNSHJjSVdqUWNoby1XbDdYUzZwd0RyR3lna3JYQTY4cFFPbWFz?oc=5",
+   "title": "Wall Street sees the Fed walking a tightrope on rates after hikes",
+   "publisher": "Reuters",
    "tier": "press",
-   "pageAge": "2026-12-08"
+   "pageAge": "2026-12-09"
   },
   {
    "n": 21,
-   "url": "https://www.bloomberg.com/news/videos/2026-12-08/bloomberg-businessweek-daily-12-8-2026-video",
-   "title": "Oil Fluctuates on Waning Risk Appetite",
-   "publisher": "Bloomberg",
+   "url": "https://www.scmp.com/business/china-business/article/3377383/us-ai-cracks-why-foreign-investors-are-warming-chinas-tech-sector-again",
+   "title": "US AI cracks: why foreign investors are warming to China’s tech sector again",
+   "publisher": "SCMP",
    "tier": "press",
-   "pageAge": "2026-12-08"
+   "pageAge": "2026-12-09"
   },
   {
    "n": 22,
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOMmNEeHY1a2F2X2d6SWcwYVp3N1lBZk0xdDFabHBPYzI5Y1JNdlFFUEpXQXVoTmdFT3h1N1lua0hhVmNRdm5wLWhSRHdDSDRxUFdnbzlDUUM1bWM2SUVmUDVaalRzVUxxalltRlBHVmRLNWd6VG5QQ0JxREVTRFMtdUFxRllfeDhKejJaMmpPVnNmc0IwY3FMWjNPdmxGNGo3Z2tqdHo2TnZIMXkzTVFtVFdzb05Gam9GR1E?oc=5",
-   "title": "Oil prices hold near two-week low as economic worries weigh",
-   "publisher": "Reuters",
-   "tier": "press",
-   "pageAge": "2026-12-08"
+   "url": "https://www.investing.com/news/commodities-news/oil-edges-lower-as-us-crude-and-fuel-inventories-rise-5075188",
+   "title": "Oil prices little changed amid US crude stocks rise, shipping risks",
+   "publisher": "Investing.com",
+   "tier": "data",
+   "pageAge": "2026-12-09"
   },
   {
    "n": 23,
-   "url": "https://www.ft.com/content/f060f5eb-465c-4a1e-b752-f9dde645e8d2?syn-25a6b1a6=1",
-   "title": "US diesel prices expected to remain elevated in 2027 as Iran war reverberates",
-   "publisher": "Financial Times",
+   "url": "https://www.wsj.com/finance/commodities-futures/oil-flat-middle-east-flows-seem-resilient-6b2bddab?mod=rss_markets_main",
+   "title": "Morgan Stanley Trims Oil Forecasts on Expected Surplus",
+   "publisher": "WSJ",
    "tier": "press",
-   "pageAge": "2026-12-08"
+   "pageAge": "2026-12-09"
   },
   {
    "n": 24,
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQUzU1QkpLWmhfNFNMSUl3QXhOdktjNHVWX2ZqZ3BlQmFxM3VzX3FQellUTWpaalJTZFoxcE4tR1Y5M3pGVTNDYmZXbkxOLXE0RUY3cTJLZWNoVHJBYko1dnJvMlBvOVVPWWNWTDlDc2ZlS0lPRXBiQ1o0T2RuQ3JhY1lqSlMwaXBwa2tJUg?oc=5",
-   "title": "Bessent says Iran's economy is collapsing as fresh sanctions target oil transport",
-   "publisher": "Reuters",
+   "url": "https://www.cnbc.com/2026/12/09/iran-trump-war-oil-hormuz.html",
+   "title": "Houthi strike on Riyadh tower injures 13 as U.S. doubles down on Iran oil sanctions",
+   "publisher": "CNBC",
    "tier": "press",
-   "pageAge": "2026-12-08"
+   "pageAge": "2026-12-09"
   },
   {
    "n": 25,
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPMEFaZi1VMmd4ZGZ4Q1NxWG8xY3Bxc3AzTE84bVktZzQyc1h2eEd6czlpaUY2ZEN4NVZyZ08td0xrd0ZUZVlPdTZiUUh0Y0dyMV8wYndTQi1zLUNENng5TG5LRGFuaUY3SHQ1T2NjUVR6M0h1LXVrTGhDSGp4U1NsNngyZEY2UURkM21rMjdGTmtNMnNEeGszcTFvbzVpaWtndm1FVmU4RQ?oc=5",
-   "title": "Yen Crumbles Past 160, Putting Markets on Intervention Watch",
-   "publisher": "WSJ",
+   "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-rises-3-paise-to-92-61-against-us-dollar-in-early-trade/articleshow/136580725.cms",
+   "title": "Rupee rises 3 paise to 92.61 against US dollar in early trade",
+   "publisher": "Economic Times",
    "tier": "press",
-   "pageAge": "2026-12-08"
+   "pageAge": "2026-12-09"
   },
   {
    "n": 26,
-   "url": "https://www.bloomberg.com/news/videos/2026-12-08/congress-works-on-plans-to-avoid-shutdown-by-the-weekend-video",
-   "title": "Congress Works on Plans to Avoid Shutdown by the Weekend",
-   "publisher": "Bloomberg",
+   "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-bolted-in-place-as-fed-decision-looms/articleshow/136581489.cms",
+   "title": "India bonds bolted in place as Fed decision looms",
+   "publisher": "Economic Times",
    "tier": "press",
-   "pageAge": "2026-12-08"
+   "pageAge": "2026-12-09"
   },
   {
    "n": 27,
-   "url": "https://www.bloomberg.com/news/videos/2026-12-08/balance-of-power-early-edition-12-8-2026-video",
-   "title": "House GOP, Senate Lack Stopgap Deal",
-   "publisher": "Bloomberg",
-   "tier": "press",
-   "pageAge": "2026-12-08"
+   "url": "https://www.investing.com/news/economy-news/bojs-ueda-vows-to-keep-raising-rates-to-hit-2-inflation-target-5075466",
+   "title": "BOJ’s Ueda vows to keep raising rates, focus on inflation risks",
+   "publisher": "Investing.com",
+   "tier": "data",
+   "pageAge": "2026-12-09"
   },
   {
    "n": 28,
-   "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-08-2026?mod=rss_markets_main",
-   "title": "Stock Market Today: Tesla Extends Slide After Failed SpaceX Talks",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNaWtFSE0tR2F2OXY2alVJRTZvNXVOZW03N2xOYWkxd2Y5RWo4QlFOZW5YTmhxVl9hbG9yLUYyeVhFV0VoLXhYWF8zMDU1bmNBcFVBd09Tb0RDNXBpenBXLXNTdWxEM2RzYzRpZW1wckRyS0tlaG5IWV9tbk9QQnFfa0ZjcExSU01yRVN1ZzVNT1JOQWw5UlhNMC03eVZqM2oxbDd5T1dzQ2JHZk15R3drYXNjMXR5WTBPQm5SX0R6cw?oc=5",
+   "title": "Treasury’s Bessent, Japan Finance Minister Katayama Discuss Yen Outlook",
    "publisher": "WSJ",
    "tier": "press",
-   "pageAge": "2026-12-08"
+   "pageAge": "2026-12-09"
   },
   {
    "n": 29,
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSHRPck5wS000b1NZSmFiM3pzZmtiUWJyemhuVTBhTUM1VUVyeHJvTllwUk03RXVTNVUwZGxxSnZJdEVza3A0di16aFhfQVZXRldqN2tXTWxLdElsakcteDhtUW85UkUwei1pV1pHT0RISUpwQ2MxVUpneUZEeDBTVWtONFlwcVJsdFEwNUR0UFdqbHhQME9GRVhRcFpsNlZfMEFPVVVjbnFQTG1Bc2hzQzB4RTNZUTc4?oc=5",
-   "title": "Canadian dollar steadies ahead of BoC rate decision, as trade surplus narrows",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNdUw3cUdyZk9UOF9DakwtVjhNdDdKMnozdVZHc0VSNFllblRydk1pc3VQSERxdGpoNWRtbXkzd1VUekRseVJVTjZfS2Z4U1ZYTkdhSU01RTFxZnQyOFFvZXI1TjJBbDcxeHR6ZWwzZ0RoZHk0S05yb093QlBwUGR1YWtyLXNycFpHLWUzUXRxSU9Ddw?oc=5",
+   "title": "Yen's quiet unraveling set to test Tokyo's nerve",
    "publisher": "Reuters",
    "tier": "press",
-   "pageAge": "2026-12-08"
+   "pageAge": "2026-12-09"
   },
   {
    "n": 30,
-   "url": "https://www.livemint.com/market/stock-market-news/tesla-stock-extends-losing-streak-falls-another-4-3-after-spacex-deal-collapse-why-are-investors-turning-cautious-11796750193024.html",
-   "title": "Tesla stock extends losing streak, falls another 4.3% after SpaceX deal collapse; why are investors turning cautious?",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-09/japan-s-m-a-boom-has-further-to-run-aozora-bank-ceo-says",
+   "title": "Japan’s M&A Boom Has Further to Run, Aozora Bank CEO Says",
+   "publisher": "Bloomberg",
+   "tier": "press",
+   "pageAge": "2026-12-09"
+  },
+  {
+   "n": 31,
+   "url": "https://www.wsj.com/economy/chinas-inflationary-momentum-fades-as-domestic-demand-stays-subdued-4fba88d6?mod=rss_socialeconomyfeed",
+   "title": "China’s Inflationary Momentum Fades as Domestic Demand Stays Subdued",
+   "publisher": "WSJ",
+   "tier": "press",
+   "pageAge": "2026-12-09"
+  },
+  {
+   "n": 32,
+   "url": "https://www.cnbc.com/2026/12/09/china-inflation-consumer-demand-producer-prices-.html",
+   "title": "China's inflation boost is losing steam as economists warn of return to producer deflation next year",
+   "publisher": "CNBC",
+   "tier": "press",
+   "pageAge": "2026-12-09"
+  },
+  {
+   "n": 33,
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNcTVUeE81Qjk0eHAzbmI1YXppZjJMTzVIU3k3aktvT3ZaR19CQ3h2YUVvQ0JJdUpqV3RidjdWTTJuNE5Ybmk2R2ZsNko1ZEJvcWt0bW9kcVNMa1Y2NGRuaVVrc2wtUE1ZSzlxdC1ia1hqdGMwMzk3OV9OLXphRVVrdzJ5ZG1xU3ZaUXhPY01FcklUMEdrZkhQNkNmd3RNZw?oc=5",
+   "title": "China's producer price inflation eases in November amid lower oil prices, soft demand",
+   "publisher": "Reuters",
+   "tier": "press",
+   "pageAge": "2026-12-09"
+  },
+  {
+   "n": 34,
+   "url": "https://www.scmp.com/economy/policy/article/3377312/tech-over-stimulus-why-china-may-delay-pro-business-pivot-until-after-2027-party-congress",
+   "title": "Tech over stimulus: why China may delay pro-business pivot until after 2027 party congress",
+   "publisher": "SCMP",
+   "tier": "press",
+   "pageAge": "2026-12-09"
+  },
+  {
+   "n": 35,
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNalhwaV9sQURnazd6TnQ2N1lYLVlEMWlHeHFqNzBGZU9BNlcxSmo1YlZ6YWRoQzJkTUN0a2h5NjJLVzV0VlFNMkk4WWpCV0NZaDVpdVQwaW9hRlRlTW8yd096dlJBckYydDA0RWZzVWhRNTFMVU1WQTRGeFlIMGNuaHQySHY?oc=5",
+   "title": "China shock 2.0 is shaking global trade",
+   "publisher": "Financial Times",
+   "tier": "press",
+   "pageAge": "2026-12-09"
+  },
+  {
+   "n": 36,
+   "url": "https://www.aljazeera.com/news/2026/12/9/eu-set-to-unveil-kill-switch-in-case-of-trade-war-with-china?traffic_source=rss",
+   "title": "EU set to unveil ‘kill switch’ in case of trade war with China",
+   "publisher": "Al Jazeera",
+   "tier": "press",
+   "pageAge": "2026-12-09"
+  },
+  {
+   "n": 37,
+   "url": "https://www.livemint.com/market/stock-market-news/us-fed-meeting-live-updates-fomc-interest-rate-decision-today-fed-chair-kevin-warsh-dow-jones-stock-markets-latestupdate-11796791962600.html",
+   "title": "US Fed Meeting Today Live Update: FOMC rate decision tonight, check India timing, gold outlook, cues for Sensex, Nifty",
    "publisher": "Mint",
    "tier": "press",
-   "pageAge": "2026-12-08"
+   "pageAge": "2026-12-09"
+  },
+  {
+   "n": 38,
+   "url": "https://www.bloomberg.com/news/articles/2026-12-09/israel-will-hold-confidence-vote-on-eisenkot-government-thursday",
+   "title": "Israel Will Hold Confidence Vote on Eisenkot Government Thursday",
+   "publisher": "Bloomberg",
+   "tier": "press",
+   "pageAge": "2026-12-09"
+  },
+  {
+   "n": 39,
+   "url": "https://www.cnbc.com/2026/12/09/israel-eisenkot-government-policy.html",
+   "title": "Israel is one vote away from a post-Netanyahu era. Here's what could change",
+   "publisher": "CNBC",
+   "tier": "press",
+   "pageAge": "2026-12-09"
   }
  ],
  "warnings": [
-  "6 news feed(s) could not be read this time: Guardian business (HTTP 403); Google News: site:economist.com stock markets indices (no items); Google News: site:economist.com central bank inflation oil dollar (no items); Google News: Nikkei Tokyo stocks Bank of Japan yen (HTTP 429); Google News: Bovespa Brazil Mexico stocks (no items); Google News: week ahead markets calendar central bank earnings (HTTP 429).",
-  "The written analysis is from 2026-12-08 and is being refreshed; the numbers are current."
+  "6 news feed(s) could not be read this time: Guardian business (HTTP 403); Google News: site:economist.com stock markets indices (no items); Google News: site:economist.com central bank inflation oil dollar (no items); Google News: Nikkei Tokyo stocks Bank of Japan yen (HTTP 429); Google News: Bovespa Brazil Mexico stocks (no items); Google News: week ahead markets calendar central bank earnings (HTTP 429)."
  ],
  "usage": {
   "headlines": 60,

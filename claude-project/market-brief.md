@@ -117,9 +117,9 @@ Prices are Yahoo Finance daily closes; macro figures are official releases. Stat
 
 ## Written analysis already produced (each item was checked against its sources)
 
-**Headline:** US indices rose ahead of the Fed decision (S&P 500 0.48%, Nasdaq 0.84%) while major European indices were flat to lower; 20-day volatility percentiles stay high.
-- Company effect, Nvidia (down on sp500, nasdaq): The FT reported the US stock rebound fizzled as Nvidia fell further amid volatility in the AI trade.
-- Company effect, Tesla (down on nasdaq, sp500): WSJ reported Tesla extended its slide after failed SpaceX talks; Mint said investors are reassessing its growth prospects and valuation.
+**Headline:** Asian equities fell ahead of the Fed (Nikkei 225 1d -1.10%, KOSPI 1d -1.27%) after Wall Street closed higher (S&P 500 1d 0.48%); WSJ reported a 25-basis-point Fed hike is widely anticipated.
+- Company effect, Microsoft (up on nasdaq, sp500, dow): Economic Times reported Microsoft shares gained nearly 4% as tech rebounded, on renewed software buying, an AI regulatory push and institutional investment.
+- Company effect, Nvidia (down on nasdaq, sp500): Economic Times reported Nvidia's delayed quarterly filing is causing ongoing concerns about the AI sector, weighing on sentiment and Nasdaq futures.
 
 ## Headlines collected today
 
@@ -187,7 +187,6 @@ Prices are Yahoo Finance daily closes; macro figures are official releases. Stat
 ## Data warnings
 
 - 6 news feed(s) could not be read this time: Guardian business (HTTP 403); Google News: site:economist.com stock markets indices (no items); Google News: site:economist.com central bank inflation oil dollar (no items); Google News: Nikkei Tokyo stocks Bank of Japan yen (HTTP 429); Google News: Bovespa Brazil Mexico stocks (no items); Google News: week ahead markets calendar central bank earnings (HTTP 429).
-- The written analysis is from 2026-12-08 and is being refreshed; the numbers are current.
 
 ## How to use this file
 
