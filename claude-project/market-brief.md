@@ -118,9 +118,10 @@ Prices are Yahoo Finance daily closes; macro figures are official releases. Stat
 
 ## Written analysis already produced (each item was checked against its sources)
 
-**Headline:** Asian equities fell ahead of the Fed (Nikkei 225 1d -1.10%, KOSPI 1d -1.27%) after Wall Street closed higher (S&P 500 1d 0.48%); WSJ reported a 25-basis-point Fed hike is widely anticipated.
-- Company effect, Microsoft (up on nasdaq, sp500, dow): Economic Times reported Microsoft shares gained nearly 4% as tech rebounded, on renewed software buying, an AI regulatory push and institutional investment.
-- Company effect, Nvidia (down on nasdaq, sp500): Economic Times reported Nvidia's delayed quarterly filing is causing ongoing concerns about the AI sector, weighing on sentiment and Nasdaq futures.
+**Headline:** Reuters reported the Fed raised rates and sees potential for more 2027 hikes than expected; the S&P 500 still closed 7258.07 (1d 0.01%) and the US 10-year yield fell 1.34% to 4.94.
+- Company effect, Nvidia (mixed on nasdaq, sp500): Shares rose after its delayed filing (Economic Times), but the FT reported a subpoena over Megaspeed and CNBC said SEC, DOJ and Commerce are investigating.
+- Company effect, Broadcom (up on nasdaq, sp500): CNBC reported Broadcom beat on earnings and issued strong guidance as AI chip sales soared 245%.
+- Company effect, Melrose (up on ftse100): FT reported shares in the FTSE 100 aerospace firm surged more than 20% after an approach from Advent and Bain over an £8.8bn takeover.
 
 ## Headlines collected today
 
@@ -188,7 +189,8 @@ Prices are Yahoo Finance daily closes; macro figures are official releases. Stat
 ## Data warnings
 
 - 4 news feed(s) could not be read this time: Euronews business (HTTP 406); Guardian business (HTTP 403); Google News: site:economist.com central bank inflation oil dollar (no items); Google News: Bovespa Brazil Mexico stocks (no items).
-- The written analysis is from 2026-12-09 and is being refreshed; the numbers are current.
+- Dropped "Nvidia": number(s) 0.77, 17.11 not found in its cited evidence.
+- Dropped "Broadcom": number(s) 0.59, 8.72 not found in its cited evidence.
 
 ## How to use this file
 
