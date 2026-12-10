@@ -118,10 +118,10 @@ Prices are Yahoo Finance daily closes; macro figures are official releases. Stat
 
 ## Written analysis already produced (each item was checked against its sources)
 
-**Headline:** Reuters reported the Fed raised rates and sees potential for more 2027 hikes than expected; the S&P 500 still closed 7258.07 (1d 0.01%) and the US 10-year yield fell 1.34% to 4.94.
-- Company effect, Nvidia (mixed on nasdaq, sp500): Shares rose after its delayed filing (Economic Times), but the FT reported a subpoena over Megaspeed and CNBC said SEC, DOJ and Commerce are investigating.
-- Company effect, Broadcom (up on nasdaq, sp500): CNBC reported Broadcom beat on earnings and issued strong guidance as AI chip sales soared 245%.
-- Company effect, Melrose (up on ftse100): FT reported shares in the FTSE 100 aerospace firm surged more than 20% after an approach from Advent and Bain over an £8.8bn takeover.
+**Headline:** Hawkish Fed rate hike weighs on sentiment: S&P 500 closed 7258.07 (1d 0.01%) but European indices fell, Euro Stoxx 50 1d -0.52%, as WSJ and Morningstar cite AI worries and the Fed.
+- Company effect, Reliance Industries (down on nifty50, sensex): Business Standard said RIL traded 2.9% lower at ₹1,282.90, top loser among Sensex and Nifty 50 stocks.
+- Company effect, Melrose (up on ftse100): FT said shares in the FTSE 100 aerospace company surged more than 20% after an approach from Advent and Bain.
+- Company effect, NextDC (up on asx200): Yahoo Finance said Australian shares closed flat while NextDC surged.
 
 ## Headlines collected today
 
@@ -189,7 +189,6 @@ Prices are Yahoo Finance daily closes; macro figures are official releases. Stat
 ## Data warnings
 
 - 4 news feed(s) could not be read this time: Euronews business (HTTP 406); Guardian business (HTTP 403); Google News: site:economist.com central bank inflation oil dollar (no items); Google News: Bovespa Brazil Mexico stocks (no items).
-- The written analysis is from 2026-12-10 and is being refreshed; the numbers are current.
 
 ## How to use this file
 
