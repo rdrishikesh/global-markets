@@ -118,10 +118,8 @@ Prices are Yahoo Finance daily closes; macro figures are official releases. Stat
 
 ## Written analysis already produced (each item was checked against its sources)
 
-**Headline:** Hawkish Fed rate hike weighs on sentiment: S&P 500 closed 7258.07 (1d 0.01%) but European indices fell, Euro Stoxx 50 1d -0.52%, as WSJ and Morningstar cite AI worries and the Fed.
-- Company effect, Reliance Industries (down on nifty50, sensex): Business Standard said RIL traded 2.9% lower at ₹1,282.90, top loser among Sensex and Nifty 50 stocks.
-- Company effect, Melrose (up on ftse100): FT said shares in the FTSE 100 aerospace company surged more than 20% after an approach from Advent and Bain.
-- Company effect, NextDC (up on asx200): Yahoo Finance said Australian shares closed flat while NextDC surged.
+**Headline:** Reuters reported Wall St fell around 3% on AI-financing fears and expected Fed hikes: S&P 500 -2.91%, VIX 26.23; Asia followed on 2026-12-11, with KOSPI -4.68% and TAIEX -5.06%.
+- Company effect, Nvidia (down on nasdaq, sp500): Mint: Nvidia fell 5% as Nasdaq dropped 3%, amid regulatory investigations, export-control concerns and a delayed quarterly filing; it has lost nearly 48% since its October peak. CNBC: lawmakers criticised CEO Jensen Huang.
 
 ## Headlines collected today
 
@@ -189,7 +187,7 @@ Prices are Yahoo Finance daily closes; macro figures are official releases. Stat
 ## Data warnings
 
 - 6 news feed(s) could not be read this time: Euronews business (HTTP 406); Guardian business (HTTP 403); Google News: site:economist.com stock markets indices (no items); Google News: site:economist.com central bank inflation oil dollar (no items); Google News: Hang Seng China stocks PBOC (no items); Google News: Bovespa Brazil Mexico stocks (no items).
-- The written analysis is from 2026-12-10 and is being refreshed; the numbers are current.
+- Dropped "Asia-Pacific: tech rout leads KOSPI, TAIEX and Nikkei lower": number(s) 200 not found in its cited evidence.
 
 ## How to use this file
 
