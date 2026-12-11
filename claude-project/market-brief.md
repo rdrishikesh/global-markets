@@ -118,8 +118,9 @@ Prices are Yahoo Finance daily closes; macro figures are official releases. Stat
 
 ## Written analysis already produced (each item was checked against its sources)
 
-**Headline:** Reuters reported Wall St fell around 3% on AI-financing fears and expected Fed hikes: S&P 500 -2.91%, VIX 26.23; Asia followed on 2026-12-11, with KOSPI -4.68% and TAIEX -5.06%.
-- Company effect, Nvidia (down on nasdaq, sp500): Mint: Nvidia fell 5% as Nasdaq dropped 3%, amid regulatory investigations, export-control concerns and a delayed quarterly filing; it has lost nearly 48% since its October peak. CNBC: lawmakers criticised CEO Jensen Huang.
+**Headline:** AI financing worries drove a global equity selloff: S&P 500 one-day -2.91%, Nikkei 225 -3.76%, KOSPI -5.36%, TAIEX -5.31%; Nifty 50 rose 0.79% as lower crude helped.
+- Company effect, Nvidia (down on sp500, nasdaq): Yahoo Finance said Nvidia led the sell-off, wiping $1.9 trillion off Wall Street; Bloomberg said its rally of $952 Billion faded and its crisis keeps tech stocks under water.
+- Company effect, Caterpillar (down on dow): Economic Times said Caterpillar plunged 7.8% on December 10, the Dow's worst performer, after Nscale paused a data-center build amid financing delays.
 
 ## Headlines collected today
 
@@ -187,7 +188,7 @@ Prices are Yahoo Finance daily closes; macro figures are official releases. Stat
 ## Data warnings
 
 - 6 news feed(s) could not be read this time: Euronews business (HTTP 406); Guardian business (HTTP 403); Google News: site:economist.com stock markets indices (no items); Google News: site:economist.com central bank inflation oil dollar (no items); Google News: Hang Seng China stocks PBOC (no items); Google News: Bovespa Brazil Mexico stocks (no items).
-- The written analysis is from 2026-12-11 and is being refreshed; the numbers are current.
+- Dropped "Asia-Pacific: chip-heavy markets plunge, India gains": number(s) 200 not found in its cited evidence.
 
 ## How to use this file
 
