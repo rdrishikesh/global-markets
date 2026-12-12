@@ -1,15 +1,15 @@
 {
  "schemaVersion": 2,
- "generatedAt": "2026-12-11T12:02:46.737Z",
+ "generatedAt": "2026-12-12T03:32:53.350Z",
  "models": {
-  "synthesis": "Claude (scheduled task)"
+  "synthesis": "claude-sonnet-5-5"
  },
  "inputHash": "75912292368dce8e",
  "mood": {
   "label": "Risk-off",
   "basis": [
-   "2 of 25 tracked indices rose in their latest session.",
-   "VIX closed at 25.28 (-3.62% on the day).",
+   "4 of 25 tracked indices rose in their latest session.",
+   "VIX closed at 23.25 (-11.36% on the day).",
    "Rule: Risk-on = 65%+ of indices up and VIX not rising; Risk-off = 35% or fewer up, or VIX up 8%+; otherwise Mixed."
   ]
  },
@@ -23,81 +23,81 @@
    "symbol": "^GSPC",
    "about": "500 large US companies",
    "stats": {
-    "last": 7046.56982421875,
-    "prevClose": 7258.06982421875,
-    "asOf": "2026-12-10",
-    "change1d": -2.91,
-    "change5d": -4.85,
-    "change1m": -6.31,
-    "change3m": -7.97,
-    "changeYtd": 2.94,
-    "change1y": 3.01,
-    "sma50": 7521.68,
-    "sma200": 7373.26,
-    "pctVsSma50": -6.32,
-    "pctVsSma200": -4.43,
-    "rsi14": 35.55,
-    "vol20": 27.8,
+    "last": 7066.169921875,
+    "prevClose": 7046.56982421875,
+    "asOf": "2026-12-11",
+    "change1d": 0.28,
+    "change5d": -3.16,
+    "change1m": -7.26,
+    "change3m": -7.27,
+    "changeYtd": 3.22,
+    "change1y": 2.61,
+    "sma50": 7509.68,
+    "sma200": 7374.05,
+    "pctVsSma50": -5.91,
+    "pctVsSma200": -4.18,
+    "rsi14": 36.72,
+    "vol20": 27.9,
     "volPercentile": 92,
-    "drawdown": -9.88,
+    "drawdown": -9.63,
     "high52": 7818.93,
     "low52": 6343.72,
-    "zScore1d": -2.26,
+    "zScore1d": 0.21,
     "trend": "sideways",
-    "observations": 1254
+    "observations": 1255
    },
    "analog": {
-    "condition": "days when the one-day fall was bigger than 1 standard deviation of the previous 60 days",
+    "condition": "ordinary days (one-day move within 1 standard deviation of the previous 60 days)",
     "next1d": {
-     "n": 154,
-     "pctUp": 47,
-     "median": -0.07,
-     "p10": -1.16,
-     "p90": 1.16
+     "n": 848,
+     "pctUp": 55,
+     "median": 0.09,
+     "p10": -1.18,
+     "p90": 1.21
     },
     "next5d": {
-     "n": 153,
-     "pctUp": 58,
-     "median": 0.4,
-     "p10": -2.91,
-     "p90": 3.12
+     "n": 845,
+     "pctUp": 59,
+     "median": 0.37,
+     "p10": -2.3,
+     "p90": 2.71
     }
    },
    "episodes": [
     {
-     "date": "2023-02-21",
-     "move1d": -2,
-     "prior5d": -3.38,
-     "next5d": -0.68,
-     "next21d": -1.51
+     "date": "2024-08-06",
+     "move1d": 1.04,
+     "prior5d": -3.61,
+     "next5d": 3.71,
+     "next21d": 5.03
     },
     {
-     "date": "2023-10-26",
-     "move1d": -1.18,
-     "prior5d": -3.29,
-     "next5d": 4.36,
-     "next21d": 9.99
+     "date": "2025-03-12",
+     "move1d": 0.49,
+     "prior5d": -4.16,
+     "next5d": 1.36,
+     "next21d": -5.92
     },
     {
-     "date": "2024-08-07",
-     "move1d": -0.77,
-     "prior5d": -5.85,
-     "next5d": 4.92,
-     "next21d": 4.02
+     "date": "2025-03-31",
+     "move1d": 0.55,
+     "prior5d": -2.7,
+     "next5d": -9.79,
+     "next21d": -0.76
     },
     {
-     "date": "2025-03-10",
-     "move1d": -2.7,
-     "prior5d": -4.02,
-     "next5d": 1.08,
-     "next21d": -11.25
+     "date": "2025-05-09",
+     "move1d": -0.07,
+     "prior5d": -0.47,
+     "next5d": 5.27,
+     "next21d": 6.69
     },
     {
-     "date": "2025-03-28",
-     "move1d": -1.97,
-     "prior5d": -1.53,
-     "next5d": -9.08,
-     "next21d": -0.36
+     "date": "2026-11-06",
+     "move1d": 0.31,
+     "prior5d": -2.68,
+     "next5d": 2.51,
+     "next21d": -1.62
     }
    ],
    "relations": [
@@ -110,8 +110,8 @@
     },
     {
      "factorId": "copper",
-     "corr": 0.27,
-     "beta": 0.14,
+     "corr": 0.28,
+     "beta": 0.15,
      "lag": 1,
      "n": 250
     },
@@ -124,7 +124,6 @@
     }
    ],
    "series": [
-    7637.76,
     7650.5,
     7764.7,
     7764.64,
@@ -183,7 +182,8 @@
     7222.54,
     7257.08,
     7258.07,
-    7046.57
+    7046.57,
+    7066.17
    ],
    "why": {
     "technical": "Yahoo Finance said Nvidia led the sell-off, wiping $1.9 trillion off Wall Street; US futures fell as AI financing concerns deepened.",
@@ -203,81 +203,81 @@
    "symbol": "^DJI",
    "about": "30 large US blue-chip companies",
    "stats": {
-    "last": 49148.58984375,
-    "prevClose": 50735.171875,
-    "asOf": "2026-12-10",
-    "change1d": -3.13,
-    "change5d": -3.93,
-    "change1m": -5.9,
-    "change3m": -6.51,
-    "changeYtd": 2.26,
-    "change1y": 3.34,
-    "sma50": 51401.15,
-    "sma200": 50833.2,
-    "pctVsSma50": -4.38,
-    "pctVsSma200": -3.31,
-    "rsi14": 36.6,
+    "last": 48993.87890625,
+    "prevClose": 49148.58984375,
+    "asOf": "2026-12-11",
+    "change1d": -0.31,
+    "change5d": -3.48,
+    "change1m": -6.65,
+    "change3m": -6.54,
+    "changeYtd": 1.94,
+    "change1y": 1.95,
+    "sma50": 51362.49,
+    "sma200": 50830.67,
+    "pctVsSma50": -4.61,
+    "pctVsSma200": -3.61,
+    "rsi14": 35.73,
     "vol20": 21.7,
     "volPercentile": 91,
-    "drawdown": -9.57,
+    "drawdown": -9.85,
     "high52": 54349.12,
     "low52": 45166.64,
-    "zScore1d": -2.93,
+    "zScore1d": -0.28,
     "trend": "sideways",
-    "observations": 1254
+    "observations": 1255
    },
    "analog": {
-    "condition": "days when the one-day fall was bigger than 1 standard deviation of the previous 60 days",
+    "condition": "ordinary days (one-day move within 1 standard deviation of the previous 60 days)",
     "next1d": {
-     "n": 161,
-     "pctUp": 56,
-     "median": 0.08,
-     "p10": -1.11,
-     "p90": 1.24
+     "n": 855,
+     "pctUp": 52,
+     "median": 0.04,
+     "p10": -1.02,
+     "p90": 1.06
     },
     "next5d": {
-     "n": 161,
-     "pctUp": 55,
-     "median": 0.29,
-     "p10": -2.35,
-     "p90": 2.79
+     "n": 852,
+     "pctUp": 56,
+     "median": 0.28,
+     "p10": -2.08,
+     "p90": 2.42
     }
    },
    "episodes": [
     {
-     "date": "2022-12-15",
-     "move1d": -2.25,
-     "prior5d": -1.71,
-     "next5d": -0.53,
-     "next21d": 0.29
+     "date": "2022-12-19",
+     "move1d": -0.49,
+     "prior5d": -3.67,
+     "next5d": 1.48,
+     "next21d": 1.89
     },
     {
-     "date": "2023-03-09",
-     "move1d": -1.66,
-     "prior5d": -2.27,
-     "next5d": -0.03,
-     "next21d": 4.13
+     "date": "2023-01-19",
+     "move1d": -0.76,
+     "prior5d": -2.73,
+     "next5d": 2.74,
+     "next21d": 2.37
     },
     {
-     "date": "2024-08-05",
-     "move1d": -2.6,
-     "prior5d": -4.53,
+     "date": "2023-03-15",
+     "move1d": -0.87,
+     "prior5d": -2.82,
+     "next5d": 0.49,
+     "next21d": 6.31
+    },
+    {
+     "date": "2025-03-12",
+     "move1d": -0.2,
+     "prior5d": -3.85,
+     "next5d": 1.48,
+     "next21d": -4.25
+    },
+    {
+     "date": "2025-05-23",
+     "move1d": -0.61,
+     "prior5d": -2.47,
      "next5d": 1.69,
-     "next21d": 5.87
-    },
-    {
-     "date": "2025-03-10",
-     "move1d": -2.08,
-     "prior5d": -2.96,
-     "next5d": -0.17,
-     "next21d": -10.18
-    },
-    {
-     "date": "2025-04-03",
-     "move1d": -3.98,
-     "prior5d": -4.15,
-     "next5d": -2.35,
-     "next21d": 1.66
+     "next21d": 3.32
     }
    ],
    "relations": [
@@ -297,14 +297,13 @@
     },
     {
      "factorId": "us10y",
-     "corr": -0.24,
-     "beta": -0.22,
+     "corr": -0.23,
+     "beta": -0.21,
      "lag": 0,
      "n": 250
     }
    ],
    "series": [
-    51778.04,
     51682.64,
     52048.83,
     51863.69,
@@ -363,7 +362,8 @@
     50420.61,
     50738.8,
     50735.17,
-    49148.59
+    49148.59,
+    48993.88
    ],
    "why": {
     "technical": "Economic Times said Caterpillar plunged 7.8% on December 10 after Nscale paused a West Virginia data-center build amid financing delays; Straits Times said the Dow fell 3.14%.",
@@ -383,81 +383,81 @@
    "symbol": "^IXIC",
    "about": "US technology-heavy stock market",
    "stats": {
-    "last": 23334.33984375,
-    "prevClose": 24063.380859375,
-    "asOf": "2026-12-10",
-    "change1d": -3.03,
-    "change5d": -5.81,
-    "change1m": -6.91,
-    "change3m": -11.39,
-    "changeYtd": 0.4,
-    "change1y": -1.03,
-    "sma50": 25450.23,
-    "sma200": 25240.41,
-    "pctVsSma50": -8.31,
-    "pctVsSma200": -7.55,
-    "rsi14": 38.25,
-    "vol20": 38.1,
-    "volPercentile": 94,
-    "drawdown": -15.45,
+    "last": 23587.9609375,
+    "prevClose": 23334.33984375,
+    "asOf": "2026-12-11",
+    "change1d": 1.09,
+    "change5d": -2.48,
+    "change1m": -7.38,
+    "change3m": -9.92,
+    "changeYtd": 1.49,
+    "change1y": -0.28,
+    "sma50": 25384.56,
+    "sma200": 25243.96,
+    "pctVsSma50": -7.08,
+    "pctVsSma200": -6.56,
+    "rsi14": 41.19,
+    "vol20": 38.5,
+    "volPercentile": 95,
+    "drawdown": -14.54,
     "high52": 27599.79,
     "low52": 20794.64,
-    "zScore1d": -1.67,
+    "zScore1d": 0.59,
     "trend": "sideways",
-    "observations": 1254
+    "observations": 1255
    },
    "analog": {
-    "condition": "days when the one-day fall was bigger than 1 standard deviation of the previous 60 days",
+    "condition": "ordinary days (one-day move within 1 standard deviation of the previous 60 days)",
     "next1d": {
-     "n": 171,
-     "pctUp": 50,
-     "median": 0,
-     "p10": -1.63,
-     "p90": 1.63
+     "n": 825,
+     "pctUp": 55,
+     "median": 0.14,
+     "p10": -1.65,
+     "p90": 1.73
     },
     "next5d": {
-     "n": 170,
-     "pctUp": 55,
-     "median": 0.37,
-     "p10": -3.89,
-     "p90": 4.47
+     "n": 822,
+     "pctUp": 59,
+     "median": 0.61,
+     "p10": -3.2,
+     "p90": 3.75
     }
    },
    "episodes": [
     {
-     "date": "2023-02-21",
-     "move1d": -2.5,
-     "prior5d": -3.36,
-     "next5d": -0.32,
-     "next21d": 1.55
+     "date": "2023-02-14",
+     "move1d": 0.57,
+     "prior5d": -1.27,
+     "next5d": -3.79,
+     "next21d": -2.03
     },
     {
-     "date": "2024-08-07",
-     "move1d": -1.05,
-     "prior5d": -7.98,
-     "next5d": 6.15,
-     "next21d": 3.06
+     "date": "2024-08-09",
+     "move1d": 0.51,
+     "prior5d": -0.18,
+     "next5d": 5.29,
+     "next21d": 1.68
     },
     {
-     "date": "2024-09-06",
-     "move1d": -2.55,
-     "prior5d": -4.71,
-     "next5d": 5.95,
-     "next21d": 7.39
+     "date": "2025-03-19",
+     "move1d": 1.41,
+     "prior5d": 0.58,
+     "next5d": 0.84,
+     "next21d": -8.25
     },
     {
-     "date": "2025-03-13",
-     "move1d": -1.96,
-     "prior5d": -4.24,
-     "next5d": 2.25,
-     "next21d": -3.34
+     "date": "2025-04-02",
+     "move1d": 0.87,
+     "prior5d": -1.66,
+     "next5d": -2.7,
+     "next21d": 2.14
     },
     {
-     "date": "2025-03-28",
-     "move1d": -2.7,
-     "prior5d": -2.59,
-     "next5d": -10.02,
-     "next21d": 0.8
+     "date": "2026-11-06",
+     "move1d": 1.09,
+     "prior5d": -3.37,
+     "next5d": 2.27,
+     "next21d": -2.25
     }
    ],
    "relations": [
@@ -470,21 +470,20 @@
     },
     {
      "factorId": "copper",
-     "corr": 0.27,
+     "corr": 0.28,
      "beta": 0.21,
      "lag": 1,
      "n": 250
     },
     {
-     "factorId": "dxy",
+     "factorId": "brent",
      "corr": -0.21,
-     "beta": -0.86,
+     "beta": -0.08,
      "lag": 1,
      "n": 250
     }
    ],
    "series": [
-    26418.3,
     26522.54,
     27122.09,
     27244.28,
@@ -543,7 +542,8 @@
     23826.04,
     24026.11,
     24063.38,
-    23334.34
+    23334.34,
+    23587.96
    ],
    "why": {
     "technical": "Bloomberg said Nasdaq 100 futures dropped 1.2% as concerns over financing the AI buildout drove a tech rout.",
@@ -563,81 +563,81 @@
    "symbol": "^RUT",
    "about": "2,000 smaller US companies",
    "stats": {
-    "last": 2653.030029296875,
-    "prevClose": 2734.860107421875,
-    "asOf": "2026-12-10",
-    "change1d": -2.99,
-    "change5d": -4.52,
-    "change1m": -5.97,
-    "change3m": -8.64,
-    "changeYtd": 6.89,
-    "change1y": 5.02,
-    "sma50": 2767.98,
-    "sma200": 2818.04,
-    "pctVsSma50": -4.15,
-    "pctVsSma200": -5.86,
-    "rsi14": 38.8,
-    "vol20": 24.9,
-    "volPercentile": 75,
-    "drawdown": -13.54,
+    "last": 2646.1591796875,
+    "prevClose": 2653.030029296875,
+    "asOf": "2026-12-11",
+    "change1d": -0.26,
+    "change5d": -4.57,
+    "change1m": -7.03,
+    "change3m": -8.51,
+    "changeYtd": 6.62,
+    "change1y": 3.38,
+    "sma50": 2764.77,
+    "sma200": 2817.89,
+    "pctVsSma50": -4.29,
+    "pctVsSma200": -6.09,
+    "rsi14": 38.16,
+    "vol20": 24.4,
+    "volPercentile": 73,
+    "drawdown": -13.76,
     "high52": 3068.42,
     "low52": 2414.01,
-    "zScore1d": -2.3,
+    "zScore1d": -0.19,
     "trend": "down",
-    "observations": 1254
+    "observations": 1255
    },
    "analog": {
-    "condition": "days when the one-day fall was bigger than 1 standard deviation of the previous 60 days",
+    "condition": "ordinary days (one-day move within 1 standard deviation of the previous 60 days)",
     "next1d": {
-     "n": 171,
-     "pctUp": 55,
-     "median": 0.22,
-     "p10": -1.5,
-     "p90": 1.73
+     "n": 848,
+     "pctUp": 51,
+     "median": 0.03,
+     "p10": -1.61,
+     "p90": 1.65
     },
     "next5d": {
-     "n": 170,
-     "pctUp": 56,
-     "median": 0.41,
-     "p10": -3.7,
-     "p90": 3.91
+     "n": 846,
+     "pctUp": 52,
+     "median": 0.18,
+     "p10": -3.17,
+     "p90": 3.98
     }
    },
    "episodes": [
     {
-     "date": "2023-02-21",
-     "move1d": -2.99,
-     "prior5d": -2.73,
-     "next5d": 0.46,
-     "next21d": -8.52
+     "date": "2023-02-24",
+     "move1d": -0.92,
+     "prior5d": -2.66,
+     "next5d": 2,
+     "next21d": -7.24
     },
     {
-     "date": "2023-03-09",
-     "move1d": -2.81,
-     "prior5d": -4,
-     "next5d": -3.03,
-     "next21d": -2.96
+     "date": "2025-01-13",
+     "move1d": 0.24,
+     "prior5d": -3.27,
+     "next5d": 5.63,
+     "next21d": 2.8
     },
     {
-     "date": "2023-10-18",
-     "move1d": -2.11,
-     "prior5d": -2.51,
-     "next5d": -4.48,
-     "next21d": 2.6
+     "date": "2025-03-12",
+     "move1d": 0.14,
+     "prior5d": -3.54,
+     "next5d": 2.74,
+     "next21d": -9.63
     },
     {
-     "date": "2025-03-03",
-     "move1d": -2.81,
-     "prior5d": -3.49,
-     "next5d": -3.96,
-     "next21d": -4.28
+     "date": "2025-03-31",
+     "move1d": -0.56,
+     "prior5d": -4.62,
+     "next5d": -10.03,
+     "next21d": -2.38
     },
     {
-     "date": "2026-03-06",
-     "move1d": -2.33,
-     "prior5d": -4.07,
-     "next5d": -1.79,
-     "next21d": 0.78
+     "date": "2025-05-23",
+     "move1d": -0.28,
+     "prior5d": -3.47,
+     "next5d": 1.49,
+     "next21d": 4.72
     }
    ],
    "relations": [
@@ -649,22 +649,21 @@
      "n": 250
     },
     {
-     "factorId": "us10y",
-     "corr": -0.26,
-     "beta": -0.32,
-     "lag": 0,
+     "factorId": "brent",
+     "corr": -0.27,
+     "beta": -0.09,
+     "lag": 1,
      "n": 250
     },
     {
-     "factorId": "brent",
-     "corr": -0.26,
-     "beta": -0.09,
-     "lag": 1,
+     "factorId": "us10y",
+     "corr": -0.25,
+     "beta": -0.31,
+     "lag": 0,
      "n": 250
     }
    ],
    "series": [
-    2874.63,
     2860.4,
     2875.36,
     2889.92,
@@ -723,7 +722,8 @@
     2725.26,
     2716.49,
     2734.86,
-    2653.03
+    2653.03,
+    2646.16
    ],
    "why": null
   },
@@ -736,81 +736,81 @@
    "symbol": "^GSPTSE",
    "about": "Canadian stocks, heavy in banks and energy",
    "stats": {
-    "last": 34845.69921875,
-    "prevClose": 35679.19921875,
-    "asOf": "2026-12-10",
-    "change1d": -2.34,
-    "change5d": -1.76,
-    "change1m": -4.3,
-    "change3m": -2.39,
-    "changeYtd": 9.88,
-    "change1y": 11.53,
-    "sma50": 35482.56,
-    "sma200": 34904.42,
-    "pctVsSma50": -1.79,
-    "pctVsSma200": -0.17,
-    "rsi14": 45.52,
+    "last": 34711.96875,
+    "prevClose": 34845.69921875,
+    "asOf": "2026-12-11",
+    "change1d": -0.38,
+    "change5d": -2.11,
+    "change1m": -3.94,
+    "change3m": -2.77,
+    "changeYtd": 9.46,
+    "change1y": 10.23,
+    "sma50": 35473.71,
+    "sma200": 34905.47,
+    "pctVsSma50": -2.15,
+    "pctVsSma200": -0.55,
+    "rsi14": 44.1,
     "vol20": 20.7,
     "volPercentile": 94,
-    "drawdown": -5.71,
+    "drawdown": -6.08,
     "high52": 36957.6,
     "low52": 31250,
-    "zScore1d": -2.21,
+    "zScore1d": -0.35,
     "trend": "sideways",
     "observations": 1255
    },
    "analog": {
-    "condition": "days when the one-day fall was bigger than 1 standard deviation of the previous 60 days",
+    "condition": "ordinary days (one-day move within 1 standard deviation of the previous 60 days)",
     "next1d": {
-     "n": 176,
-     "pctUp": 53,
-     "median": 0.07,
-     "p10": -1.43,
-     "p90": 1.13
+     "n": 835,
+     "pctUp": 57,
+     "median": 0.11,
+     "p10": -0.9,
+     "p90": 0.96
     },
     "next5d": {
-     "n": 176,
-     "pctUp": 55,
-     "median": 0.37,
-     "p10": -2.63,
-     "p90": 2.92
+     "n": 832,
+     "pctUp": 62,
+     "median": 0.4,
+     "p10": -1.88,
+     "p90": 2.39
     }
    },
    "episodes": [
     {
-     "date": "2023-10-18",
-     "move1d": -1.23,
-     "prior5d": -1.08,
-     "next5d": -2.58,
-     "next21d": 3.1
+     "date": "2023-09-29",
+     "move1d": -0.25,
+     "prior5d": -1.21,
+     "next5d": -1.51,
+     "next21d": -3.42
     },
     {
-     "date": "2025-03-10",
-     "move1d": -1.53,
-     "prior5d": -2.48,
-     "next5d": 1.66,
-     "next21d": -7.69
+     "date": "2023-10-19",
+     "move1d": -0.52,
+     "prior5d": -0.78,
+     "next5d": -2.45,
+     "next21d": 4.27
     },
     {
-     "date": "2025-03-28",
-     "move1d": -1.6,
-     "prior5d": -0.84,
-     "next5d": -6.32,
-     "next21d": 0.47
+     "date": "2025-03-13",
+     "move1d": -0.9,
+     "prior5d": -1.55,
+     "next5d": 3.54,
+     "next21d": -2.54
     },
     {
-     "date": "2026-03-18",
-     "move1d": -1.87,
-     "prior5d": -2.44,
-     "next5d": 0.22,
-     "next21d": 6.29
+     "date": "2026-03-12",
+     "move1d": -0.84,
+     "prior5d": -2.29,
+     "next5d": -3,
+     "next21d": 3.16
     },
     {
-     "date": "2026-11-05",
-     "move1d": -2.03,
-     "prior5d": -1.78,
-     "next5d": 1.49,
-     "next21d": -0.41
+     "date": "2026-03-30",
+     "move1d": -0.08,
+     "prior5d": 0.16,
+     "next5d": 4.08,
+     "next21d": 4.33
     }
    ],
    "relations": [
@@ -819,7 +819,7 @@
      "corr": -0.63,
      "beta": -0.06,
      "lag": 0,
-     "n": 247
+     "n": 245
     },
     {
      "factorId": "gold",
@@ -830,14 +830,13 @@
     },
     {
      "factorId": "copper",
-     "corr": 0.27,
+     "corr": 0.26,
      "beta": 0.14,
      "lag": 0,
      "n": 212
     }
    ],
    "series": [
-    35874.3,
     35806.7,
     36009.4,
     36335.6,
@@ -896,7 +895,8 @@
     35298.1,
     35425.1,
     35679.2,
-    34845.7
+    34845.7,
+    34711.97
    ],
    "why": null
   },
@@ -909,60 +909,60 @@
    "symbol": "^BVSP",
    "about": "Brazilian stocks, heavy in commodities and banks",
    "stats": {
-    "last": 165566,
-    "prevClose": 168112,
-    "asOf": "2026-12-10",
-    "change1d": -1.51,
-    "change5d": -3.01,
-    "change1m": -3.37,
-    "change3m": -10.81,
-    "changeYtd": 2.76,
-    "change1y": 2.36,
-    "sma50": 181610.04,
-    "sma200": 180051.83,
-    "pctVsSma50": -8.83,
-    "pctVsSma200": -8.05,
-    "rsi14": 37.19,
+    "last": 165174,
+    "prevClose": 165566,
+    "asOf": "2026-12-11",
+    "change1d": -0.24,
+    "change5d": -3,
+    "change1m": -4,
+    "change3m": -12.27,
+    "changeYtd": 2.51,
+    "change1y": 0.44,
+    "sma50": 181236.96,
+    "sma200": 179920.26,
+    "pctVsSma50": -8.86,
+    "pctVsSma200": -8.2,
+    "rsi14": 36.67,
     "vol20": 27.6,
     "volPercentile": 94,
-    "drawdown": -20.81,
+    "drawdown": -20.99,
     "high52": 209067,
     "low52": 157327,
-    "zScore1d": -0.62,
+    "zScore1d": -0.1,
     "trend": "sideways",
     "observations": 1248
    },
    "analog": {
     "condition": "ordinary days (one-day move within 1 standard deviation of the previous 60 days)",
     "next1d": {
-     "n": 840,
+     "n": 841,
      "pctUp": 50,
      "median": 0,
      "p10": -1.23,
-     "p90": 1.41
+     "p90": 1.4
     },
     "next5d": {
-     "n": 836,
+     "n": 837,
      "pctUp": 52,
      "median": 0.15,
-     "p10": -2.97,
-     "p90": 3.38
+     "p10": -2.99,
+     "p90": 3.37
     }
    },
    "episodes": [
     {
-     "date": "2022-12-16",
-     "move1d": -0.88,
-     "prior5d": -4.52,
-     "next5d": 6.68,
-     "next21d": 8.38
+     "date": "2022-12-15",
+     "move1d": -0.06,
+     "prior5d": -3.27,
+     "next5d": 3.45,
+     "next21d": 5.28
     },
     {
-     "date": "2023-01-03",
-     "move1d": -2.08,
-     "prior5d": -4.2,
-     "next5d": 6.48,
-     "next21d": 7.81
+     "date": "2023-01-04",
+     "move1d": 1.12,
+     "prior5d": -2.78,
+     "next5d": 6.1,
+     "next21d": 4.37
     },
     {
      "date": "2023-04-06",
@@ -972,11 +972,11 @@
      "next21d": 6.57
     },
     {
-     "date": "2023-04-26",
-     "move1d": -0.88,
-     "prior5d": -3.63,
-     "next5d": -0.13,
-     "next21d": 8.4
+     "date": "2023-05-03",
+     "move1d": -0.13,
+     "prior5d": -1.38,
+     "next5d": 5.55,
+     "next21d": 8.61
     },
     {
      "date": "2026-08-17",
@@ -989,14 +989,13 @@
    "relations": [
     {
      "factorId": "vix",
-     "corr": -0.22,
-     "beta": -0.04,
+     "corr": -0.21,
+     "beta": -0.03,
      "lag": 0,
-     "n": 247
+     "n": 245
     }
    ],
    "series": [
-    186503,
     185548,
     185992,
     185229,
@@ -1055,7 +1054,8 @@
     168867,
     167726,
     168112,
-    165566
+    165566,
+    165174
    ],
    "why": null
   },
@@ -1068,81 +1068,81 @@
    "symbol": "^MXX",
    "about": "Mexican large companies",
    "stats": {
-    "last": 69502.21875,
-    "prevClose": 71062.25,
-    "asOf": "2026-12-10",
-    "change1d": -2.2,
-    "change5d": -3.11,
-    "change1m": -3.33,
-    "change3m": 7.23,
-    "changeYtd": 8.08,
-    "change1y": 9.4,
-    "sma50": 69289.18,
-    "sma200": 67644.7,
-    "pctVsSma50": 0.31,
-    "pctVsSma200": 2.75,
-    "rsi14": 43.56,
-    "vol20": 18.9,
+    "last": 69131.9296875,
+    "prevClose": 69502.21875,
+    "asOf": "2026-12-11",
+    "change1d": -0.53,
+    "change5d": -3.39,
+    "change1m": -3.99,
+    "change3m": 7.84,
+    "changeYtd": 7.5,
+    "change1y": 8.54,
+    "sma50": 69387.53,
+    "sma200": 67634.64,
+    "pctVsSma50": -0.37,
+    "pctVsSma200": 2.21,
+    "rsi14": 41.44,
+    "vol20": 19,
     "volPercentile": 87,
-    "drawdown": -3.57,
+    "drawdown": -4.09,
     "high52": 72078.39,
     "low52": 62528.06,
-    "zScore1d": -2.44,
-    "trend": "up",
+    "zScore1d": -0.56,
+    "trend": "sideways",
     "observations": 1258
    },
    "analog": {
-    "condition": "days when the one-day fall was bigger than 1 standard deviation of the previous 60 days",
+    "condition": "ordinary days (one-day move within 1 standard deviation of the previous 60 days)",
     "next1d": {
-     "n": 165,
-     "pctUp": 50,
-     "median": -0.01,
-     "p10": -1.13,
-     "p90": 1.39
+     "n": 846,
+     "pctUp": 49,
+     "median": -0.02,
+     "p10": -1.16,
+     "p90": 1.13
     },
     "next5d": {
-     "n": 165,
-     "pctUp": 50,
-     "median": -0.06,
-     "p10": -2.65,
-     "p90": 2.97
+     "n": 843,
+     "pctUp": 48,
+     "median": -0.05,
+     "p10": -2.75,
+     "p90": 2.78
     }
    },
    "episodes": [
     {
-     "date": "2023-02-02",
-     "move1d": -2.08,
-     "prior5d": -2.34,
-     "next5d": -2.59,
-     "next21d": 0.09
+     "date": "2024-01-04",
+     "move1d": -0.57,
+     "prior5d": -3.73,
+     "next5d": 0.06,
+     "next21d": 5.09
     },
     {
-     "date": "2024-01-03",
-     "move1d": -2.2,
-     "prior5d": -3.5,
-     "next5d": -0.73,
-     "next21d": 3.77
+     "date": "2025-11-20",
+     "move1d": -0.66,
+     "prior5d": -2.4,
+     "next5d": 1.66,
+     "next21d": 5.04
     },
     {
-     "date": "2026-03-03",
-     "move1d": -3.04,
-     "prior5d": -3.52,
-     "next5d": -1.52,
-     "next21d": 0.8
+     "date": "2026-05-04",
+     "move1d": -0.85,
+     "prior5d": -2.81,
+     "next5d": 4.4,
+     "next21d": 2.39
     },
     {
-     "date": "2026-04-27",
-     "move1d": -1.79,
-     "prior5d": -2.98,
-     "next5d": 0.88,
-     "next21d": 2.98
+     "date": "2026-05-19",
+     "move1d": 0.22,
+     "prior5d": -2.11,
+     "next5d": 0.94,
+     "next21d": -0.37
     },
     {
-     "date": "2026-05-15",
-     "move1d": -1.78,
-     "prior5d": -2.69,
-     "next5d": 0.53,
-     "next21d": 0.34
+     "date": "2026-06-23",
+     "move1d": -0.41,
+     "prior5d": -2.39,
+     "next5d": 0.18,
+     "next21d": 0.68
     }
    ],
    "relations": [
@@ -1151,25 +1151,24 @@
      "corr": -0.33,
      "beta": -0.04,
      "lag": 0,
-     "n": 246
+     "n": 243
     },
     {
      "factorId": "brent",
-     "corr": -0.28,
+     "corr": -0.29,
      "beta": -0.09,
      "lag": 1,
      "n": 250
     },
     {
      "factorId": "gold",
-     "corr": 0.28,
+     "corr": 0.27,
      "beta": 0.16,
      "lag": 0,
      "n": 213
     }
    ],
    "series": [
-    63507.11,
     63873.32,
     63375.93,
     63536.96,
@@ -1228,7 +1227,8 @@
     70972.5,
     70871.57,
     71062.25,
-    69502.22
+    69502.22,
+    69131.93
    ],
    "why": null
   },
@@ -1241,26 +1241,26 @@
    "symbol": "^FTSE",
    "about": "100 large UK companies, global earners",
    "stats": {
-    "last": 10773.9599609375,
+    "last": 10790.900390625,
     "prevClose": 10877.2998046875,
     "asOf": "2026-12-11",
-    "change1d": -0.95,
-    "change5d": -1.84,
-    "change1m": -0.82,
-    "change3m": 1.09,
-    "changeYtd": 8.48,
-    "change1y": 11.66,
-    "sma50": 10716.06,
-    "sma200": 10572.13,
-    "pctVsSma50": 0.54,
-    "pctVsSma200": 1.91,
-    "rsi14": 50,
-    "vol20": 14.9,
-    "volPercentile": 82,
-    "drawdown": -1.86,
+    "change1d": -0.79,
+    "change5d": -1.69,
+    "change1m": -0.66,
+    "change3m": 1.25,
+    "changeYtd": 8.65,
+    "change1y": 11.83,
+    "sma50": 10716.4,
+    "sma200": 10572.22,
+    "pctVsSma50": 0.7,
+    "pctVsSma200": 2.07,
+    "rsi14": 50.89,
+    "vol20": 14.8,
+    "volPercentile": 81,
+    "drawdown": -1.71,
     "high52": 10978.2,
     "low52": 9684.8,
-    "zScore1d": -1.2,
+    "zScore1d": -1,
     "trend": "up",
     "observations": 1262
    },
@@ -1283,18 +1283,18 @@
    },
    "episodes": [
     {
-     "date": "2023-01-19",
-     "move1d": -1.07,
-     "prior5d": -0.6,
-     "next5d": 0.18,
-     "next21d": 3.32
-    },
-    {
      "date": "2024-08-08",
      "move1d": -0.27,
      "prior5d": -1.67,
      "next5d": 2.48,
      "next21d": 1.54
+    },
+    {
+     "date": "2024-08-22",
+     "move1d": 0.06,
+     "prior5d": -0.71,
+     "next5d": 1.07,
+     "next21d": -0.34
     },
     {
      "date": "2026-04-21",
@@ -1321,10 +1321,10 @@
    "relations": [
     {
      "factorId": "vix",
-     "corr": -0.33,
+     "corr": -0.32,
      "beta": -0.03,
      "lag": 0,
-     "n": 246
+     "n": 244
     },
     {
      "factorId": "brent",
@@ -1335,10 +1335,10 @@
     },
     {
      "factorId": "us10y",
-     "corr": -0.22,
+     "corr": -0.21,
      "beta": -0.17,
      "lag": 0,
-     "n": 243
+     "n": 244
     }
    ],
    "series": [
@@ -1401,7 +1401,7 @@
     10951.7,
     10978.2,
     10877.3,
-    10773.96
+    10790.9
    ],
    "why": {
     "technical": "Morningstar said London stocks tumbled as the UK economy stalled in October.",
@@ -1420,26 +1420,26 @@
    "symbol": "^GDAXI",
    "about": "40 large German companies, export and industry heavy",
    "stats": {
-    "last": 25201.060546875,
+    "last": 25315.599609375,
     "prevClose": 25605.05078125,
     "asOf": "2026-12-11",
-    "change1d": -1.58,
-    "change5d": -2.76,
-    "change1m": -5.87,
-    "change3m": -0.79,
-    "changeYtd": 2.9,
-    "change1y": 4.19,
-    "sma50": 25646.43,
-    "sma200": 25038.74,
-    "pctVsSma50": -1.74,
-    "pctVsSma200": 0.65,
-    "rsi14": 42.82,
-    "vol20": 20.7,
-    "volPercentile": 80,
-    "drawdown": -5.87,
+    "change1d": -1.13,
+    "change5d": -2.32,
+    "change1m": -5.44,
+    "change3m": -0.34,
+    "changeYtd": 3.37,
+    "change1y": 4.67,
+    "sma50": 25648.72,
+    "sma200": 25039.32,
+    "pctVsSma50": -1.3,
+    "pctVsSma200": 1.1,
+    "rsi14": 44.29,
+    "vol20": 20.4,
+    "volPercentile": 79,
+    "drawdown": -5.44,
     "high52": 26771.88,
     "low52": 22300.75,
-    "zScore1d": -1.46,
+    "zScore1d": -1.05,
     "trend": "sideways",
     "observations": 1275
    },
@@ -1449,7 +1449,7 @@
      "n": 159,
      "pctUp": 53,
      "median": 0.11,
-     "p10": -1.6,
+     "p10": -1.57,
      "p90": 1.56
     },
     "next5d": {
@@ -1469,11 +1469,11 @@
      "next21d": 7.63
     },
     {
-     "date": "2025-03-31",
-     "move1d": -1.33,
-     "prior5d": -3.02,
-     "next5d": -10.71,
-     "next21d": 4.17
+     "date": "2025-04-02",
+     "move1d": -0.66,
+     "prior5d": -1.96,
+     "next5d": -12.15,
+     "next21d": 3.84
     },
     {
      "date": "2026-03-11",
@@ -1483,11 +1483,11 @@
      "next21d": 0.43
     },
     {
-     "date": "2026-05-15",
-     "move1d": -2.07,
-     "prior5d": -1.59,
-     "next5d": 3.92,
-     "next21d": 3.94
+     "date": "2026-05-12",
+     "move1d": -1.62,
+     "prior5d": -1.83,
+     "next5d": 1.86,
+     "next21d": 1
     },
     {
      "date": "2026-06-10",
@@ -1500,10 +1500,10 @@
    "relations": [
     {
      "factorId": "vix",
-     "corr": -0.43,
+     "corr": -0.42,
      "beta": -0.05,
      "lag": 0,
-     "n": 246
+     "n": 243
     },
     {
      "factorId": "brent",
@@ -1515,7 +1515,7 @@
     {
      "factorId": "usdinr",
      "corr": -0.3,
-     "beta": -0.68,
+     "beta": -0.69,
      "lag": 0,
      "n": 222
     }
@@ -1580,7 +1580,7 @@
     25758.99,
     25975.26,
     25605.05,
-    25201.06
+    25315.6
    ],
    "why": {
     "technical": "Yahoo Finance said AI financing concerns pressured the technology sector, pushing European stocks to near two-week lows.",
@@ -1599,81 +1599,81 @@
    "symbol": "^FCHI",
    "about": "40 large French companies, luxury heavy",
    "stats": {
-    "last": 8168.5,
+    "last": 8230.2900390625,
     "prevClose": 8260.8095703125,
     "asOf": "2026-12-11",
-    "change1d": -1.12,
-    "change5d": -2.14,
-    "change1m": -2.31,
-    "change3m": 0.97,
-    "changeYtd": 0.23,
-    "change1y": 0.77,
-    "sma50": 8066.64,
-    "sma200": 8189.19,
-    "pctVsSma50": 1.26,
-    "pctVsSma200": -0.25,
-    "rsi14": 48.22,
-    "vol20": 16.6,
-    "volPercentile": 72,
-    "drawdown": -6.39,
+    "change1d": -0.37,
+    "change5d": -1.4,
+    "change1m": -1.57,
+    "change3m": 1.73,
+    "changeYtd": 0.99,
+    "change1y": 1.53,
+    "sma50": 8067.87,
+    "sma200": 8189.49,
+    "pctVsSma50": 2.01,
+    "pctVsSma200": 0.5,
+    "rsi14": 51.91,
+    "vol20": 16.2,
+    "volPercentile": 71,
+    "drawdown": -5.68,
     "high52": 8726.03,
     "low52": 7665.62,
-    "zScore1d": -1.26,
+    "zScore1d": -0.42,
     "trend": "sideways",
     "observations": 1281
    },
    "analog": {
-    "condition": "days when the one-day fall was bigger than 1 standard deviation of the previous 60 days",
+    "condition": "ordinary days (one-day move within 1 standard deviation of the previous 60 days)",
     "next1d": {
-     "n": 158,
-     "pctUp": 48,
-     "median": -0.05,
-     "p10": -1.61,
-     "p90": 1.21
+     "n": 882,
+     "pctUp": 53,
+     "median": 0.06,
+     "p10": -1.03,
+     "p90": 1.16
     },
     "next5d": {
-     "n": 157,
-     "pctUp": 50,
-     "median": -0.01,
-     "p10": -2.45,
-     "p90": 2.85
+     "n": 879,
+     "pctUp": 57,
+     "median": 0.29,
+     "p10": -2.24,
+     "p90": 2.58
     }
    },
    "episodes": [
     {
-     "date": "2023-05-31",
-     "move1d": -1.54,
-     "prior5d": -2.13,
-     "next5d": 1.47,
-     "next21d": 3.02
+     "date": "2023-06-05",
+     "move1d": -0.96,
+     "prior5d": -1.41,
+     "next5d": 0.69,
+     "next21d": 2.35
     },
     {
-     "date": "2024-06-27",
-     "move1d": -1.03,
-     "prior5d": -1.83,
-     "next5d": 2.19,
-     "next21d": -0.17
+     "date": "2023-06-21",
+     "move1d": -0.46,
+     "prior5d": -0.92,
+     "next5d": 0.35,
+     "next21d": 1.71
     },
     {
-     "date": "2025-03-31",
-     "move1d": -1.58,
-     "prior5d": -2.89,
-     "next5d": -11.08,
-     "next21d": -0.26
+     "date": "2023-08-18",
+     "move1d": -0.38,
+     "prior5d": -2.4,
+     "next5d": 0.91,
+     "next21d": 1.56
     },
     {
-     "date": "2025-05-23",
-     "move1d": -1.65,
-     "prior5d": -1.93,
-     "next5d": 0.23,
-     "next21d": -2.54
+     "date": "2025-05-28",
+     "move1d": -0.49,
+     "prior5d": -1.55,
+     "next5d": 0.21,
+     "next21d": -2.96
     },
     {
-     "date": "2026-05-15",
-     "move1d": -1.6,
-     "prior5d": -1.97,
-     "next5d": 2.05,
-     "next21d": 5.43
+     "date": "2026-06-01",
+     "move1d": -0.45,
+     "prior5d": -1.35,
+     "next5d": 0.65,
+     "next21d": 3.16
     }
    ],
    "relations": [
@@ -1689,7 +1689,7 @@
      "corr": -0.38,
      "beta": -0.04,
      "lag": 0,
-     "n": 246
+     "n": 243
     },
     {
      "factorId": "copper",
@@ -1759,7 +1759,7 @@
     8310.46,
     8375.78,
     8260.81,
-    8168.5
+    8230.29
    ],
    "why": null
   },
@@ -1772,44 +1772,44 @@
    "symbol": "^STOXX50E",
    "about": "50 blue-chip companies across the euro area",
    "stats": {
-    "last": 6029.22998046875,
+    "last": 6075.43017578125,
     "prevClose": 6120.9599609375,
     "asOf": "2026-12-11",
-    "change1d": -1.5,
-    "change5d": -2.78,
-    "change1m": -5.78,
-    "change3m": -3.32,
-    "changeYtd": 4.02,
-    "change1y": 5.44,
-    "sma50": 6171.21,
-    "sma200": 6132.2,
-    "pctVsSma50": -2.3,
-    "pctVsSma200": -1.68,
-    "rsi14": 41.71,
-    "vol20": 21.5,
-    "volPercentile": 81,
-    "drawdown": -7.97,
+    "change1d": -0.74,
+    "change5d": -2.03,
+    "change1m": -5.06,
+    "change3m": -2.58,
+    "changeYtd": 4.82,
+    "change1y": 6.25,
+    "sma50": 6172.14,
+    "sma200": 6132.43,
+    "pctVsSma50": -1.57,
+    "pctVsSma200": -0.93,
+    "rsi14": 44.24,
+    "vol20": 21.1,
+    "volPercentile": 80,
+    "drawdown": -7.26,
     "high52": 6551.22,
     "low52": 5501.28,
-    "zScore1d": -1.39,
+    "zScore1d": -0.69,
     "trend": "sideways",
     "observations": 1257
    },
    "analog": {
-    "condition": "days when the one-day fall was bigger than 1 standard deviation of the previous 60 days",
+    "condition": "ordinary days (one-day move within 1 standard deviation of the previous 60 days)",
     "next1d": {
-     "n": 159,
-     "pctUp": 52,
-     "median": 0.13,
-     "p10": -1.49,
-     "p90": 1.67
+     "n": 848,
+     "pctUp": 53,
+     "median": 0.06,
+     "p10": -1.06,
+     "p90": 1.19
     },
     "next5d": {
-     "n": 158,
-     "pctUp": 56,
-     "median": 0.25,
-     "p10": -2.56,
-     "p90": 3.55
+     "n": 845,
+     "pctUp": 57,
+     "median": 0.39,
+     "p10": -2.26,
+     "p90": 2.87
     }
    },
    "episodes": [
@@ -1821,32 +1821,32 @@
      "next21d": 8.08
     },
     {
-     "date": "2023-08-17",
-     "move1d": -1.32,
-     "prior5d": -3.56,
-     "next5d": 0.1,
-     "next21d": 1.59
+     "date": "2023-08-18",
+     "move1d": -0.35,
+     "prior5d": -2.51,
+     "next5d": 0.55,
+     "next21d": 0.78
     },
     {
-     "date": "2025-03-31",
-     "move1d": -1.56,
-     "prior5d": -3.09,
-     "next5d": -11.28,
-     "next21d": 0.7
+     "date": "2026-03-18",
+     "move1d": -0.56,
+     "prior5d": -1,
+     "next5d": -1.53,
+     "next21d": 4.28
     },
     {
-     "date": "2026-03-19",
-     "move1d": -2.14,
-     "prior5d": -2.35,
-     "next5d": -0.85,
-     "next21d": 5.64
+     "date": "2026-04-29",
+     "move1d": -0.34,
+     "prior5d": -1.52,
+     "next5d": 2.68,
+     "next21d": 5.01
     },
     {
-     "date": "2026-05-04",
-     "move1d": -2,
-     "prior5d": -2.04,
-     "next5d": 2.29,
-     "next21d": 5.89
+     "date": "2026-05-15",
+     "move1d": -0.57,
+     "prior5d": -2.43,
+     "next5d": 3.29,
+     "next21d": 7.37
     }
    ],
    "relations": [
@@ -1855,7 +1855,7 @@
      "corr": -0.48,
      "beta": -0.05,
      "lag": 0,
-     "n": 246
+     "n": 244
     },
     {
      "factorId": "brent",
@@ -1932,7 +1932,7 @@
     6173.87,
     6210.3,
     6120.96,
-    6029.23
+    6075.43
    ],
    "why": {
     "technical": "Reuters said energy and banks led the selloff to a two-week low; Bloomberg said AI fears drove the biggest fall in three weeks.",
@@ -1952,26 +1952,26 @@
    "symbol": "^IBEX",
    "about": "Spanish large companies, banks heavy",
    "stats": {
-    "last": 19035,
+    "last": 19042.400390625,
     "prevClose": 19242.69921875,
     "asOf": "2026-12-11",
-    "change1d": -1.08,
-    "change5d": -2.22,
-    "change1m": -4.66,
-    "change3m": -2.66,
-    "changeYtd": 9.98,
-    "change1y": 12.49,
-    "sma50": 19283.54,
-    "sma200": 18900.05,
-    "pctVsSma50": -1.29,
-    "pctVsSma200": 0.71,
-    "rsi14": 42.93,
+    "change1d": -1.04,
+    "change5d": -2.18,
+    "change1m": -4.62,
+    "change3m": -2.63,
+    "changeYtd": 10.02,
+    "change1y": 12.53,
+    "sma50": 19283.69,
+    "sma200": 18900.09,
+    "pctVsSma50": -1.25,
+    "pctVsSma200": 0.75,
+    "rsi14": 43.06,
     "vol20": 18.8,
     "volPercentile": 81,
-    "drawdown": -5.83,
+    "drawdown": -5.79,
     "high52": 20213.6,
     "low52": 16714,
-    "zScore1d": -0.95,
+    "zScore1d": -0.92,
     "trend": "sideways",
     "observations": 1279
    },
@@ -2032,7 +2032,7 @@
    "relations": [
     {
      "factorId": "brent",
-     "corr": -0.45,
+     "corr": -0.46,
      "beta": -0.14,
      "lag": 1,
      "n": 250
@@ -2042,7 +2042,7 @@
      "corr": -0.38,
      "beta": -0.04,
      "lag": 0,
-     "n": 246
+     "n": 243
     },
     {
      "factorId": "copper",
@@ -2112,7 +2112,7 @@
     19399.8,
     19467.2,
     19242.7,
-    19035
+    19042.4
    ],
    "why": null
   },
@@ -2125,44 +2125,44 @@
    "symbol": "FTSEMIB.MI",
    "about": "Italian large companies, banks and energy",
    "stats": {
-    "last": 48968.359375,
+    "last": 49236,
     "prevClose": 49788,
     "asOf": "2026-12-11",
-    "change1d": -1.65,
-    "change5d": -1.85,
-    "change1m": -5.48,
-    "change3m": -5.02,
-    "changeYtd": 8.95,
-    "change1y": 12.53,
-    "sma50": 49898.61,
-    "sma200": 50013.23,
-    "pctVsSma50": -1.86,
-    "pctVsSma200": -2.09,
-    "rsi14": 43.54,
-    "vol20": 21.4,
-    "volPercentile": 81,
-    "drawdown": -8.84,
+    "change1d": -1.11,
+    "change5d": -1.32,
+    "change1m": -4.97,
+    "change3m": -4.5,
+    "changeYtd": 9.55,
+    "change1y": 13.15,
+    "sma50": 49903.96,
+    "sma200": 50014.57,
+    "pctVsSma50": -1.34,
+    "pctVsSma200": -1.56,
+    "rsi14": 45.23,
+    "vol20": 21,
+    "volPercentile": 80,
+    "drawdown": -8.34,
     "high52": 53717,
     "low52": 42841,
-    "zScore1d": -1.35,
+    "zScore1d": -0.91,
     "trend": "down",
     "observations": 1271
    },
    "analog": {
-    "condition": "days when the one-day fall was bigger than 1 standard deviation of the previous 60 days",
+    "condition": "ordinary days (one-day move within 1 standard deviation of the previous 60 days)",
     "next1d": {
-     "n": 145,
-     "pctUp": 54,
-     "median": 0.12,
-     "p10": -1.64,
-     "p90": 1.58
+     "n": 857,
+     "pctUp": 56,
+     "median": 0.1,
+     "p10": -1.14,
+     "p90": 1.3
     },
     "next5d": {
-     "n": 144,
-     "pctUp": 54,
-     "median": 0.38,
-     "p10": -2.72,
-     "p90": 3.83
+     "n": 855,
+     "pctUp": 59,
+     "median": 0.51,
+     "p10": -2.52,
+     "p90": 3.17
     }
    },
    "episodes": [
@@ -2174,13 +2174,6 @@
      "next21d": 7.21
     },
     {
-     "date": "2023-10-03",
-     "move1d": -1.32,
-     "prior5d": -2.2,
-     "next5d": 3.04,
-     "next21d": 1.83
-    },
-    {
      "date": "2024-06-27",
      "move1d": -1.06,
      "prior5d": -1.45,
@@ -2188,11 +2181,18 @@
      "next21d": 1.88
     },
     {
-     "date": "2026-03-20",
-     "move1d": -1.97,
-     "prior5d": -3.33,
-     "next5d": 1.26,
-     "next21d": 11.54
+     "date": "2026-03-12",
+     "move1d": -0.71,
+     "prior5d": -0.34,
+     "next5d": -1.7,
+     "next21d": 8.37
+    },
+    {
+     "date": "2026-03-26",
+     "move1d": -0.71,
+     "prior5d": 0,
+     "next5d": 4.4,
+     "next21d": 9.93
     },
     {
      "date": "2026-10-08",
@@ -2208,7 +2208,7 @@
      "corr": -0.45,
      "beta": -0.05,
      "lag": 0,
-     "n": 246
+     "n": 243
     },
     {
      "factorId": "brent",
@@ -2285,7 +2285,7 @@
     49765,
     50453,
     49788,
-    48968.36
+    49236
    ],
    "why": null
   },
@@ -2298,26 +2298,26 @@
    "symbol": "^SSMI",
    "about": "Swiss large companies, defensive sectors",
    "stats": {
-    "last": 14817.08984375,
+    "last": 14868.7802734375,
     "prevClose": 14918.2197265625,
     "asOf": "2026-12-11",
-    "change1d": -0.68,
-    "change5d": -2.36,
-    "change1m": -2.19,
-    "change3m": 7.3,
-    "changeYtd": 11.68,
-    "change1y": 14.58,
-    "sma50": 14666.84,
-    "sma200": 13941.37,
-    "pctVsSma50": 1.02,
-    "pctVsSma200": 6.28,
-    "rsi14": 46.66,
-    "vol20": 12.7,
-    "volPercentile": 67,
-    "drawdown": -2.47,
+    "change1d": -0.33,
+    "change5d": -2.02,
+    "change1m": -1.85,
+    "change3m": 7.68,
+    "changeYtd": 12.07,
+    "change1y": 14.98,
+    "sma50": 14667.87,
+    "sma200": 13941.63,
+    "pctVsSma50": 1.37,
+    "pctVsSma200": 6.65,
+    "rsi14": 48.71,
+    "vol20": 12.6,
+    "volPercentile": 66,
+    "drawdown": -2.13,
     "high52": 15192.58,
     "low52": 12320.99,
-    "zScore1d": -0.87,
+    "zScore1d": -0.43,
     "trend": "up",
     "observations": 1256
    },
@@ -2340,11 +2340,11 @@
    },
    "episodes": [
     {
-     "date": "2023-05-31",
-     "move1d": -0.57,
-     "prior5d": -2.32,
-     "next5d": 1.16,
-     "next21d": -0.42
+     "date": "2023-06-09",
+     "move1d": -0.48,
+     "prior5d": -1.65,
+     "next5d": 1.17,
+     "next21d": -2.95
     },
     {
      "date": "2024-02-06",
@@ -2354,25 +2354,25 @@
      "next21d": 2.94
     },
     {
-     "date": "2024-04-30",
-     "move1d": -0.63,
-     "prior5d": -1.82,
-     "next5d": 3.03,
-     "next21d": 6.63
+     "date": "2024-06-14",
+     "move1d": -0.42,
+     "prior5d": -1.72,
+     "next5d": -0.26,
+     "next21d": 1.95
     },
     {
-     "date": "2024-11-04",
-     "move1d": -0.59,
-     "prior5d": -2.79,
-     "next5d": 0.05,
-     "next21d": -0.53
+     "date": "2025-03-13",
+     "move1d": -0.25,
+     "prior5d": -1.48,
+     "next5d": 2.03,
+     "next21d": -12.44
     },
     {
-     "date": "2025-03-27",
-     "move1d": -0.67,
-     "prior5d": -1.75,
-     "next5d": -4.57,
-     "next21d": -6.22
+     "date": "2025-03-28",
+     "move1d": -0.21,
+     "prior5d": -1.8,
+     "next5d": -9.28,
+     "next21d": -5.63
     }
    ],
    "relations": [
@@ -2385,17 +2385,17 @@
     },
     {
      "factorId": "vix",
-     "corr": -0.31,
-     "beta": -0.03,
+     "corr": -0.3,
+     "beta": -0.02,
      "lag": 0,
-     "n": 246
+     "n": 244
     },
     {
      "factorId": "us10y",
      "corr": -0.28,
      "beta": -0.22,
      "lag": 0,
-     "n": 243
+     "n": 244
     }
    ],
    "series": [
@@ -2458,7 +2458,7 @@
     15129.49,
     15129.19,
     14918.22,
-    14817.09
+    14868.78
    ],
    "why": null
   },
@@ -2471,60 +2471,67 @@
    "symbol": "^AEX",
    "about": "Dutch large companies, chips and consumer",
    "stats": {
-    "last": 1094.280029296875,
+    "last": 1101.969970703125,
     "prevClose": 1108.780029296875,
     "asOf": "2026-12-11",
-    "change1d": -1.31,
-    "change5d": -2.16,
-    "change1m": -4.02,
-    "change3m": -0.15,
-    "changeYtd": 15.03,
-    "change1y": 17.02,
-    "sma50": 1120.57,
-    "sma200": 1073.29,
-    "pctVsSma50": -2.35,
-    "pctVsSma200": 1.96,
-    "rsi14": 42.57,
-    "vol20": 19.3,
-    "volPercentile": 84,
-    "drawdown": -4.44,
+    "change1d": -0.61,
+    "change5d": -1.47,
+    "change1m": -3.35,
+    "change3m": 0.56,
+    "changeYtd": 15.84,
+    "change1y": 17.84,
+    "sma50": 1120.72,
+    "sma200": 1073.33,
+    "pctVsSma50": -1.67,
+    "pctVsSma200": 2.67,
+    "rsi14": 45.49,
+    "vol20": 18.9,
+    "volPercentile": 82,
+    "drawdown": -3.77,
     "high52": 1145.14,
     "low52": 929.6,
-    "zScore1d": -1.49,
+    "zScore1d": -0.7,
     "trend": "sideways",
     "observations": 1281
    },
    "analog": {
-    "condition": "days when the one-day fall was bigger than 1 standard deviation of the previous 60 days",
+    "condition": "ordinary days (one-day move within 1 standard deviation of the previous 60 days)",
     "next1d": {
-     "n": 156,
-     "pctUp": 52,
-     "median": 0.05,
-     "p10": -1.54,
-     "p90": 1.24
+     "n": 878,
+     "pctUp": 55,
+     "median": 0.09,
+     "p10": -0.92,
+     "p90": 1.06
     },
     "next5d": {
-     "n": 155,
-     "pctUp": 59,
-     "median": 0.53,
-     "p10": -2.87,
-     "p90": 2.91
+     "n": 875,
+     "pctUp": 57,
+     "median": 0.25,
+     "p10": -1.99,
+     "p90": 2.55
     }
    },
    "episodes": [
     {
-     "date": "2023-01-19",
-     "move1d": -1.79,
-     "prior5d": -0.84,
-     "next5d": 1.57,
-     "next21d": 3.99
+     "date": "2023-01-25",
+     "move1d": -0.68,
+     "prior5d": -1.04,
+     "next5d": 0.86,
+     "next21d": 1.94
     },
     {
-     "date": "2023-03-17",
-     "move1d": -0.64,
-     "prior5d": -2.77,
-     "next5d": 1.3,
-     "next21d": 5.23
+     "date": "2023-03-28",
+     "move1d": -0.29,
+     "prior5d": -0.32,
+     "next5d": 3.35,
+     "next21d": 3.36
+    },
+    {
+     "date": "2024-08-26",
+     "move1d": -0.12,
+     "prior5d": -0.15,
+     "next5d": 1.45,
+     "next21d": -0.04
     },
     {
      "date": "2026-03-05",
@@ -2532,13 +2539,6 @@
      "prior5d": -2.63,
      "next5d": 0.51,
      "next21d": -2.37
-    },
-    {
-     "date": "2026-03-19",
-     "move1d": -2.24,
-     "prior5d": -2.3,
-     "next5d": -0.7,
-     "next21d": 4.24
     },
     {
      "date": "2026-05-04",
@@ -2554,7 +2554,7 @@
      "corr": -0.45,
      "beta": -0.04,
      "lag": 0,
-     "n": 246
+     "n": 243
     },
     {
      "factorId": "copper",
@@ -2631,7 +2631,7 @@
     1122.37,
     1121.46,
     1108.78,
-    1094.28
+    1101.97
    ],
    "why": null
   },
@@ -2911,7 +2911,7 @@
     },
     {
      "factorId": "vix",
-     "corr": -0.22,
+     "corr": -0.21,
      "beta": -0.03,
      "lag": 1,
      "n": 250
@@ -3084,7 +3084,7 @@
     },
     {
      "factorId": "vix",
-     "corr": -0.23,
+     "corr": -0.21,
      "beta": -0.02,
      "lag": 1,
      "n": 250
@@ -3163,7 +3163,7 @@
    "symbol": "399001.SZ",
    "about": "500 Shenzhen stocks, tech and growth heavy",
    "stats": {
-    "last": 10684.357421875,
+    "last": 10684.3603515625,
     "prevClose": 10795.099609375,
     "asOf": "2026-12-11",
     "change1d": -1.03,
@@ -3252,13 +3252,6 @@
      "factorId": "gold",
      "corr": 0.23,
      "beta": 0.22,
-     "lag": 1,
-     "n": 250
-    },
-    {
-     "factorId": "vix",
-     "corr": -0.21,
-     "beta": -0.04,
      "lag": 1,
      "n": 250
     }
@@ -3423,8 +3416,8 @@
     },
     {
      "factorId": "usdinr",
-     "corr": -0.29,
-     "beta": -0.62,
+     "corr": -0.28,
+     "beta": -0.61,
      "lag": 0,
      "n": 223
     },
@@ -3604,7 +3597,7 @@
     {
      "factorId": "usdinr",
      "corr": -0.29,
-     "beta": -0.64,
+     "beta": -0.63,
      "lag": 0,
      "n": 223
     },
@@ -3955,7 +3948,7 @@
    "relations": [
     {
      "factorId": "vix",
-     "corr": -0.42,
+     "corr": -0.41,
      "beta": -0.04,
      "lag": 1,
      "n": 250
@@ -4142,10 +4135,10 @@
     },
     {
      "factorId": "us10y",
-     "corr": 0.22,
-     "beta": 0.45,
+     "corr": 0.23,
+     "beta": 0.47,
      "lag": 0,
-     "n": 244
+     "n": 245
     }
    ],
    "series": [
@@ -4308,7 +4301,7 @@
    "relations": [
     {
      "factorId": "vix",
-     "corr": -0.44,
+     "corr": -0.43,
      "beta": -0.04,
      "lag": 1,
      "n": 250
@@ -4319,6 +4312,13 @@
      "beta": 0.11,
      "lag": 1,
      "n": 250
+    },
+    {
+     "factorId": "usdinr",
+     "corr": -0.2,
+     "beta": -0.34,
+     "lag": 0,
+     "n": 222
     }
    ],
    "series": [
@@ -4395,53 +4395,60 @@
    "unit": "pts",
    "about": "Expected 30-day swings in the S&P 500; the \"fear gauge\"",
    "stats": {
-    "last": 25.280000686645508,
+    "last": 23.25,
     "prevClose": 26.229999542236328,
     "asOf": "2026-12-11",
-    "change1d": -3.62,
-    "change5d": 16.66,
-    "change1m": 35.19,
-    "change3m": 46.98,
-    "changeYtd": 69.1,
-    "change1y": 53.21,
-    "sma50": 20.67,
-    "sma200": 18.91,
-    "pctVsSma50": 22.3,
-    "pctVsSma200": 33.66,
-    "rsi14": 54.49,
-    "vol20": 217.5,
+    "change1d": -11.36,
+    "change5d": 7.29,
+    "change1m": 32.93,
+    "change3m": 35.96,
+    "changeYtd": 55.52,
+    "change1y": 47.43,
+    "sma50": 20.4,
+    "sma200": 18.93,
+    "pctVsSma50": 13.97,
+    "pctVsSma200": 22.79,
+    "rsi14": 51.43,
+    "vol20": 224.7,
     "volPercentile": 94,
-    "drawdown": -29.56,
+    "drawdown": -35.22,
     "high52": 35.89,
     "low52": 13.47,
-    "zScore1d": -0.27,
+    "zScore1d": -0.82,
     "trend": "up",
-    "observations": 1258
+    "observations": 1255
    },
    "analog": {
     "condition": "ordinary days (one-day move within 1 standard deviation of the previous 60 days)",
     "next1d": {
-     "n": 895,
+     "n": 890,
      "pctUp": 45,
-     "median": -0.56,
-     "p10": -6.45,
-     "p90": 8.89
+     "median": -0.55,
+     "p10": -6.43,
+     "p90": 8.9
     },
     "next5d": {
-     "n": 892,
+     "n": 887,
      "pctUp": 49,
      "median": -0.16,
-     "p10": -13.41,
-     "p90": 18.88
+     "p10": -13.35,
+     "p90": 18.8
     }
    },
    "episodes": [
     {
-     "date": "2025-03-11",
-     "move1d": -3.37,
-     "prior5d": 14.5,
-     "next5d": -19.39,
-     "next21d": 24.89
+     "date": "2024-09-05",
+     "move1d": -6.66,
+     "prior5d": 16.31,
+     "next5d": -14.22,
+     "next21d": -3.47
+    },
+    {
+     "date": "2025-04-22",
+     "move1d": -9.61,
+     "prior5d": -1.04,
+     "next5d": -20.94,
+     "next21d": -31.73
     },
     {
      "date": "2026-03-30",
@@ -4451,11 +4458,11 @@
      "next21d": -38.55
     },
     {
-     "date": "2026-06-09",
-     "move1d": 5.02,
-     "prior5d": 26,
-     "next5d": -17.41,
-     "next21d": -24.36
+     "date": "2026-06-08",
+     "move1d": -12.04,
+     "prior5d": 17.88,
+     "next5d": -14.38,
+     "next21d": -16.28
     },
     {
      "date": "2026-06-24",
@@ -4463,17 +4470,11 @@
      "prior5d": 13.53,
      "next5d": -10.95,
      "next21d": -0.27
-    },
-    {
-     "date": "2026-11-03",
-     "move1d": -1.51,
-     "prior5d": 18.89,
-     "next5d": -6.58,
-     "next21d": -11.76
     }
    ],
    "relations": [],
    "series": [
+    14.81,
     14.87,
     14.21,
     15.18,
@@ -4522,7 +4523,6 @@
     26.62,
     26.36,
     28.29,
-    26.8,
     23.81,
     21.96,
     19.26,
@@ -4533,7 +4533,7 @@
     21.83,
     20.73,
     26.23,
-    25.28
+    23.25
    ],
    "why": null
   },
@@ -4547,26 +4547,26 @@
    "unit": "%",
    "about": "Benchmark borrowing cost; drives valuations everywhere",
    "stats": {
-    "last": 4.928999900817871,
-    "prevClose": 4.936999797821045,
-    "asOf": "2026-12-10",
-    "change1d": -0.16,
-    "change5d": -2.9,
-    "change1m": -1.08,
-    "change3m": -0.92,
-    "changeYtd": 18.4,
-    "change1y": 17.75,
-    "sma50": 5.05,
+    "last": 4.883000373840332,
+    "prevClose": 4.928999900817871,
+    "asOf": "2026-12-11",
+    "change1d": -0.93,
+    "change5d": -2.77,
+    "change1m": -2.3,
+    "change3m": -1.57,
+    "changeYtd": 17.3,
+    "change1y": 17.27,
+    "sma50": 5.04,
     "sma200": 4.66,
-    "pctVsSma50": -2.35,
-    "pctVsSma200": 5.78,
-    "rsi14": 43.77,
-    "vol20": 19.7,
-    "volPercentile": 39,
-    "drawdown": -7.19,
+    "pctVsSma50": -3.13,
+    "pctVsSma200": 4.7,
+    "rsi14": 40.27,
+    "vol20": 18.2,
+    "volPercentile": 31,
+    "drawdown": -8.06,
     "high52": 5.31,
     "low52": 3.96,
-    "zScore1d": -0.14,
+    "zScore1d": -0.79,
     "trend": "sideways",
     "observations": 1255
    },
@@ -4582,12 +4582,19 @@
     "next5d": {
      "n": 852,
      "pctUp": 56,
-     "median": 0.46,
+     "median": 0.45,
      "p10": -3.8,
-     "p90": 5.03
+     "p90": 5.02
     }
    },
    "episodes": [
+    {
+     "date": "2025-01-30",
+     "move1d": -0.94,
+     "prior5d": -2.72,
+     "next5d": -1.6,
+     "next21d": -7.36
+    },
     {
      "date": "2025-02-20",
      "move1d": -0.77,
@@ -4596,37 +4603,29 @@
      "next21d": -5.51
     },
     {
-     "date": "2025-05-30",
-     "move1d": -0.18,
-     "prior5d": -3.01,
-     "next5d": 2.13,
-     "next21d": -3.74
+     "date": "2025-06-23",
+     "move1d": -1.26,
+     "prior5d": -2.35,
+     "next5d": -2.08,
+     "next21d": 1.57
     },
     {
-     "date": "2026-04-02",
-     "move1d": -0.14,
-     "prior5d": -2.33,
-     "next5d": 0.09,
-     "next21d": 3.08
+     "date": "2026-04-14",
+     "move1d": -0.95,
+     "prior5d": -2,
+     "next5d": 0.85,
+     "next21d": 5.29
     },
     {
-     "date": "2026-05-29",
-     "move1d": -0.04,
-     "prior5d": -2.9,
-     "next5d": 1.86,
-     "next21d": -0.79
-    },
-    {
-     "date": "2026-10-26",
-     "move1d": -0.04,
-     "prior5d": -2.92,
-     "next5d": -1.85,
-     "next21d": -1.64
+     "date": "2026-11-02",
+     "move1d": -0.71,
+     "prior5d": -1.85,
+     "next5d": -0.61,
+     "next21d": 3.72
     }
    ],
    "relations": [],
    "series": [
-    4.947,
     4.998,
     4.963,
     4.968,
@@ -4685,7 +4684,8 @@
     5.004,
     5.004,
     4.937,
-    4.929
+    4.929,
+    4.883
    ],
    "why": null
   },
@@ -4699,81 +4699,81 @@
    "unit": "pts",
    "about": "Dollar against a basket of major currencies",
    "stats": {
-    "last": 105.12699890136719,
+    "last": 105.49299621582031,
     "prevClose": 105.66999816894531,
     "asOf": "2026-12-11",
-    "change1d": -0.51,
-    "change5d": 0.22,
-    "change1m": 2.15,
-    "change3m": 5.7,
-    "changeYtd": 6.97,
-    "change1y": 6.41,
-    "sma50": 102.97,
-    "sma200": 100.51,
-    "pctVsSma50": 2.1,
-    "pctVsSma200": 4.59,
-    "rsi14": 64.15,
-    "vol20": 5.4,
-    "volPercentile": 33,
-    "drawdown": -0.51,
+    "change1d": -0.17,
+    "change5d": 0.57,
+    "change1m": 2.51,
+    "change3m": 6.07,
+    "changeYtd": 7.34,
+    "change1y": 6.79,
+    "sma50": 102.98,
+    "sma200": 100.52,
+    "pctVsSma50": 2.44,
+    "pctVsSma200": 4.95,
+    "rsi14": 69.92,
+    "vol20": 5.1,
+    "volPercentile": 24,
+    "drawdown": -0.17,
     "high52": 105.67,
     "low52": 96.22,
-    "zScore1d": -1.61,
+    "zScore1d": -0.52,
     "trend": "up",
     "observations": 1257
    },
    "analog": {
-    "condition": "days when the one-day fall was bigger than 1 standard deviation of the previous 60 days",
+    "condition": "ordinary days (one-day move within 1 standard deviation of the previous 60 days)",
     "next1d": {
-     "n": 179,
-     "pctUp": 53,
-     "median": 0.04,
-     "p10": -0.58,
-     "p90": 0.56
+     "n": 827,
+     "pctUp": 51,
+     "median": 0.01,
+     "p10": -0.53,
+     "p90": 0.51
     },
     "next5d": {
-     "n": 179,
-     "pctUp": 52,
-     "median": 0.05,
-     "p10": -1.18,
-     "p90": 1.3
+     "n": 824,
+     "pctUp": 51,
+     "median": 0.03,
+     "p10": -1.09,
+     "p90": 1.09
     }
    },
    "episodes": [
     {
-     "date": "2024-04-02",
-     "move1d": -0.54,
-     "prior5d": -0.04,
-     "next5d": 0.96,
-     "next21d": 1.01
+     "date": "2024-04-01",
+     "move1d": -0.19,
+     "prior5d": 0.57,
+     "next5d": -0.64,
+     "next21d": 0.9
     },
     {
-     "date": "2024-04-30",
-     "move1d": -0.43,
-     "prior5d": -0.09,
-     "next5d": -0.2,
-     "next21d": -1.03
+     "date": "2024-06-26",
+     "move1d": -0.13,
+     "prior5d": 0.3,
+     "next5d": -0.97,
+     "next21d": -1.27
     },
     {
-     "date": "2024-06-11",
-     "move1d": -0.55,
-     "prior5d": 0.36,
-     "next5d": 0.9,
-     "next21d": -0.44
+     "date": "2026-05-19",
+     "move1d": -0.19,
+     "prior5d": 0.64,
+     "next5d": -0.09,
+     "next21d": 1.93
     },
     {
-     "date": "2026-10-14",
-     "move1d": -0.54,
-     "prior5d": -0.14,
-     "next5d": -0.38,
-     "next21d": 1.38
+     "date": "2026-06-25",
+     "move1d": -0.07,
+     "prior5d": 0.51,
+     "next5d": -0.5,
+     "next21d": 0.02
     },
     {
-     "date": "2026-11-09",
-     "move1d": -0.64,
-     "prior5d": -0.1,
-     "next5d": 1.87,
-     "next21d": 2.95
+     "date": "2026-10-27",
+     "move1d": -0.13,
+     "prior5d": 0.4,
+     "next5d": -0.67,
+     "next21d": 1.78
     }
    ],
    "relations": [],
@@ -4837,7 +4837,7 @@
     104.74,
     104.65,
     105.67,
-    105.13
+    105.49
    ],
    "why": null
   },
@@ -4851,26 +4851,26 @@
    "unit": "USD",
    "about": "Dollars per euro",
    "stats": {
-    "last": 1.0827198028564453,
+    "last": 1.0761945247650146,
     "prevClose": 1.0892059803009033,
     "asOf": "2026-12-11",
-    "change1d": -0.6,
-    "change5d": 0.13,
-    "change1m": -2.42,
-    "change3m": -6.25,
-    "changeYtd": -7.83,
-    "change1y": -7.52,
+    "change1d": -1.19,
+    "change5d": -0.47,
+    "change1m": -3,
+    "change3m": -6.81,
+    "changeYtd": -8.39,
+    "change1y": -8.08,
     "sma50": 1.11,
     "sma200": 1.14,
-    "pctVsSma50": -2.31,
-    "pctVsSma200": -5.36,
-    "rsi14": 32.21,
-    "vol20": 4.7,
-    "volPercentile": 18,
-    "drawdown": -9.91,
+    "pctVsSma50": -2.89,
+    "pctVsSma200": -5.93,
+    "rsi14": 27.88,
+    "vol20": 5.9,
+    "volPercentile": 34,
+    "drawdown": -10.45,
     "high52": 1.2,
     "low52": 1.08,
-    "zScore1d": -1.98,
+    "zScore1d": -3.98,
     "trend": "down",
     "observations": 1300
    },
@@ -4893,32 +4893,32 @@
    },
    "episodes": [
     {
-     "date": "2023-10-12",
-     "move1d": -0.82,
-     "prior5d": -0.09,
-     "next5d": 0.47,
-     "next21d": 1.46
+     "date": "2023-01-04",
+     "move1d": -1.23,
+     "prior5d": -0.85,
+     "next5d": 1.82,
+     "next21d": 4.42
     },
     {
-     "date": "2025-01-02",
-     "move1d": -0.52,
-     "prior5d": -0.49,
-     "next5d": -0.36,
-     "next21d": 0.44
+     "date": "2024-12-19",
+     "move1d": -1.38,
+     "prior5d": -1.49,
+     "next5d": 0.48,
+     "next21d": -0.7
     },
     {
-     "date": "2025-01-20",
-     "move1d": -0.24,
-     "prior5d": 0.32,
-     "next5d": 1.85,
-     "next21d": 2.02
+     "date": "2025-01-03",
+     "move1d": -0.81,
+     "prior5d": -1.26,
+     "next5d": 0.29,
+     "next21d": -0.2
     },
     {
-     "date": "2026-10-12",
-     "move1d": -0.4,
-     "prior5d": -0.51,
-     "next5d": 0.5,
-     "next21d": 0.08
+     "date": "2025-02-03",
+     "move1d": -1.44,
+     "prior5d": -2.1,
+     "next5d": 0.62,
+     "next21d": 2.32
     },
     {
      "date": "2026-11-09",
@@ -4989,7 +4989,7 @@
     1.0871,
     1.0866,
     1.0892,
-    1.0827
+    1.0762
    ],
    "why": null
   },
@@ -5004,35 +5004,35 @@
    "about": "Rupees per dollar",
    "stats": {
     "last": 92.41999816894531,
-    "prevClose": 92.49759674072266,
-    "asOf": "2026-12-11",
-    "change1d": -0.08,
-    "change5d": 0.18,
-    "change1m": -1.36,
-    "change3m": -3.56,
+    "prevClose": 92.74600219726562,
+    "asOf": "2026-12-12",
+    "change1d": -0.35,
+    "change5d": -0.59,
+    "change1m": -1.72,
+    "change3m": -3.72,
     "changeYtd": 2.95,
-    "change1y": 3.18,
-    "sma50": 94.2,
-    "sma200": 94.74,
-    "pctVsSma50": -1.89,
-    "pctVsSma200": -2.45,
-    "rsi14": 40.4,
-    "vol20": 7.2,
-    "volPercentile": 87,
+    "change1y": 3.14,
+    "sma50": 94.13,
+    "sma200": 94.75,
+    "pctVsSma50": -1.82,
+    "pctVsSma200": -2.46,
+    "rsi14": 41.16,
+    "vol20": 7.3,
+    "volPercentile": 88,
     "drawdown": -4.6,
     "high52": 96.88,
     "low52": 89.51,
-    "zScore1d": -0.23,
+    "zScore1d": -0.95,
     "trend": "down",
-    "observations": 1300
+    "observations": 1301
    },
    "analog": {
     "condition": "ordinary days (one-day move within 1 standard deviation of the previous 60 days)",
     "next1d": {
-     "n": 953,
+     "n": 954,
      "pctUp": 53,
      "median": 0.01,
-     "p10": -0.29,
+     "p10": -0.3,
      "p90": 0.33
     },
     "next5d": {
@@ -5045,25 +5045,18 @@
    },
    "episodes": [
     {
-     "date": "2024-01-02",
-     "move1d": -0.06,
-     "prior5d": 0.04,
-     "next5d": -0.18,
-     "next21d": -0.11
+     "date": "2024-01-15",
+     "move1d": -0.25,
+     "prior5d": -0.38,
+     "next5d": 0.3,
+     "next21d": 0.14
     },
     {
-     "date": "2024-01-16",
-     "move1d": -0.02,
-     "prior5d": -0.23,
-     "next5d": 0.28,
-     "next21d": 0.26
-    },
-    {
-     "date": "2025-05-07",
-     "move1d": 0.03,
-     "prior5d": 0.34,
-     "next5d": 0.79,
-     "next21d": 1.25
+     "date": "2025-05-05",
+     "move1d": -0.36,
+     "prior5d": -1.1,
+     "next5d": 0.88,
+     "next21d": 1.77
     },
     {
      "date": "2025-05-26",
@@ -5073,16 +5066,22 @@
      "next21d": 0.88
     },
     {
-     "date": "2026-06-28",
-     "move1d": -0.04,
-     "prior5d": 0.03,
-     "next5d": 0.91,
-     "next21d": 1.5
+     "date": "2026-10-21",
+     "move1d": -0.43,
+     "prior5d": -0.88,
+     "next5d": 0.95,
+     "next21d": -1.08
+    },
+    {
+     "date": "2026-11-12",
+     "move1d": -0.24,
+     "prior5d": -0.86,
+     "next5d": -0.25,
+     "next21d": -1.02
     }
    ],
    "relations": [],
    "series": [
-    96.01,
     95.71,
     95.69,
     95.74,
@@ -5141,6 +5140,7 @@
     92.73,
     92.54,
     92.5,
+    92.75,
     92.42
    ],
    "why": null
@@ -5155,26 +5155,26 @@
    "unit": "JPY",
    "about": "Yen per dollar",
    "stats": {
-    "last": 161.20799255371094,
+    "last": 161.55999755859375,
     "prevClose": 161.093994140625,
     "asOf": "2026-12-11",
-    "change1d": 0.07,
-    "change5d": 0.17,
-    "change1m": 0.92,
-    "change3m": 4.42,
-    "changeYtd": 3.07,
-    "change1y": 2.24,
-    "sma50": 158.84,
+    "change1d": 0.29,
+    "change5d": 0.39,
+    "change1m": 1.14,
+    "change3m": 4.65,
+    "changeYtd": 3.29,
+    "change1y": 2.46,
+    "sma50": 158.85,
     "sma200": 159.18,
-    "pctVsSma50": 1.49,
-    "pctVsSma200": 1.27,
-    "rsi14": 66.99,
-    "vol20": 3.8,
-    "volPercentile": 2,
-    "drawdown": -1.62,
+    "pctVsSma50": 1.71,
+    "pctVsSma200": 1.49,
+    "rsi14": 69.33,
+    "vol20": 3.9,
+    "volPercentile": 3,
+    "drawdown": -1.41,
     "high52": 163.86,
     "low52": 152.45,
-    "zScore1d": 0.23,
+    "zScore1d": 0.92,
     "trend": "sideways",
     "observations": 1300
    },
@@ -5197,38 +5197,38 @@
    },
    "episodes": [
     {
-     "date": "2024-04-22",
-     "move1d": 0.11,
-     "prior5d": 0.39,
-     "next5d": 0.97,
-     "next21d": 0.93
+     "date": "2023-09-24",
+     "move1d": 0.54,
+     "prior5d": 0.38,
+     "next5d": 0.75,
+     "next21d": 0.9
     },
     {
-     "date": "2026-04-28",
-     "move1d": 0.12,
-     "prior5d": 0.11,
-     "next5d": -1.18,
-     "next21d": 0.01
+     "date": "2024-04-24",
+     "move1d": 0.33,
+     "prior5d": 0.59,
+     "next5d": 0.29,
+     "next21d": 1.1
     },
     {
-     "date": "2026-05-31",
-     "move1d": 0.05,
-     "prior5d": 0.26,
-     "next5d": 0.61,
+     "date": "2026-04-29",
+     "move1d": 0.4,
+     "prior5d": 0.44,
+     "next5d": -2.29,
+     "next21d": -0.57
+    },
+    {
+     "date": "2026-06-02",
+     "move1d": 0.21,
+     "prior5d": 0.46,
+     "next5d": 0.26,
      "next21d": 1.61
     },
     {
-     "date": "2026-07-05",
-     "move1d": 0,
-     "prior5d": -0.21,
-     "next5d": 0.26,
-     "next21d": -2.43
-    },
-    {
-     "date": "2026-07-19",
-     "move1d": 0.08,
-     "prior5d": 0.39,
-     "next5d": 0.68,
+     "date": "2026-07-13",
+     "move1d": 0.34,
+     "prior5d": 0.21,
+     "next5d": 0.04,
      "next21d": -1.95
     }
    ],
@@ -5293,7 +5293,7 @@
     160.33,
     160.73,
     161.09,
-    161.21
+    161.56
    ],
    "why": null
   },
@@ -5307,26 +5307,26 @@
    "unit": "USD/bbl",
    "about": "International oil benchmark",
    "stats": {
-    "last": 83.31999969482422,
+    "last": 82.73999786376953,
     "prevClose": 90.18000030517578,
     "asOf": "2026-12-11",
-    "change1d": -7.61,
-    "change5d": -9.07,
-    "change1m": -10.18,
-    "change3m": -21.16,
-    "changeYtd": 36.93,
-    "change1y": 33.93,
-    "sma50": 99.93,
-    "sma200": 96.15,
-    "pctVsSma50": -16.62,
-    "pctVsSma200": -13.34,
-    "rsi14": 29.32,
-    "vol20": 38.2,
-    "volPercentile": 66,
-    "drawdown": -29.6,
+    "change1d": -8.25,
+    "change5d": -9.7,
+    "change1m": -10.8,
+    "change3m": -21.71,
+    "changeYtd": 35.97,
+    "change1y": 33,
+    "sma50": 99.91,
+    "sma200": 96.14,
+    "pctVsSma50": -17.19,
+    "pctVsSma200": -13.94,
+    "rsi14": 28.72,
+    "vol20": 39.8,
+    "volPercentile": 69,
+    "drawdown": -30.09,
     "high52": 118.35,
     "low52": 58.92,
-    "zScore1d": -2.76,
+    "zScore1d": -2.99,
     "trend": "sideways",
     "observations": 1257
    },
@@ -5356,11 +5356,11 @@
      "next21d": 2.7
     },
     {
-     "date": "2023-04-25",
-     "move1d": -3.81,
-     "prior5d": -6.53,
-     "next5d": -6.9,
-     "next21d": -1.84
+     "date": "2023-03-14",
+     "move1d": -4.85,
+     "prior5d": -10.85,
+     "next5d": 4.07,
+     "next21d": 17.13
     },
     {
      "date": "2024-09-09",
@@ -5370,11 +5370,11 @@
      "next21d": 10.68
     },
     {
-     "date": "2025-04-09",
-     "move1d": -3.28,
-     "prior5d": -9.71,
-     "next5d": 7.31,
-     "next21d": 2.57
+     "date": "2025-04-03",
+     "move1d": -6.5,
+     "prior5d": -10.93,
+     "next5d": -1.25,
+     "next21d": -5.23
     },
     {
      "date": "2025-06-23",
@@ -5445,7 +5445,7 @@
     90.75,
     89.7,
     90.18,
-    83.32
+    82.74
    ],
    "why": null
   },
@@ -5459,26 +5459,26 @@
    "unit": "USD/bbl",
    "about": "US oil benchmark",
    "stats": {
-    "last": 77.19999694824219,
+    "last": 76.94999694824219,
     "prevClose": 81.91000366210938,
     "asOf": "2026-12-11",
-    "change1d": -5.75,
-    "change5d": -7.16,
-    "change1m": -10.78,
-    "change3m": -23.86,
-    "changeYtd": 34.45,
-    "change1y": 32.06,
+    "change1d": -6.06,
+    "change5d": -7.46,
+    "change1m": -11.07,
+    "change3m": -24.1,
+    "changeYtd": 34.01,
+    "change1y": 31.63,
     "sma50": 90.36,
     "sma200": 89.55,
-    "pctVsSma50": -14.57,
-    "pctVsSma200": -13.8,
-    "rsi14": 32.56,
-    "vol20": 39.3,
-    "volPercentile": 64,
-    "drawdown": -31.65,
+    "pctVsSma50": -14.84,
+    "pctVsSma200": -14.07,
+    "rsi14": 32.24,
+    "vol20": 39.9,
+    "volPercentile": 66,
+    "drawdown": -31.87,
     "high52": 112.95,
     "low52": 55.27,
-    "zScore1d": -2.14,
+    "zScore1d": -2.26,
     "trend": "sideways",
     "observations": 1256
    },
@@ -5501,6 +5501,13 @@
    },
    "episodes": [
     {
+     "date": "2023-01-04",
+     "move1d": -5.32,
+     "prior5d": -8.41,
+     "next5d": 6.27,
+     "next21d": 0.76
+    },
+    {
      "date": "2023-12-12",
      "move1d": -3.8,
      "prior5d": -5.13,
@@ -5513,13 +5520,6 @@
      "prior5d": -6.53,
      "next5d": 8.27,
      "next21d": 11.39
-    },
-    {
-     "date": "2024-09-25",
-     "move1d": -2.9,
-     "prior5d": -5.95,
-     "next5d": 8.93,
-     "next21d": 6.07
     },
     {
      "date": "2025-04-09",
@@ -5597,7 +5597,7 @@
     82.29,
     82.01,
     81.91,
-    77.2
+    76.95
    ],
    "why": null
   },
@@ -5611,26 +5611,26 @@
    "unit": "USD/oz",
    "about": "Classic safe-haven asset",
    "stats": {
-    "last": 3762.199951171875,
+    "last": 3753.39990234375,
     "prevClose": 3745.800048828125,
     "asOf": "2026-12-11",
-    "change1d": 0.44,
-    "change5d": -0.56,
-    "change1m": -5.96,
-    "change3m": -13.55,
-    "changeYtd": -13.34,
-    "change1y": -10.95,
-    "sma50": 3940.38,
-    "sma200": 4348.72,
-    "pctVsSma50": -4.52,
-    "pctVsSma200": -13.49,
-    "rsi14": 46.47,
-    "vol20": 31.9,
+    "change1d": 0.2,
+    "change5d": -0.79,
+    "change1m": -6.18,
+    "change3m": -13.75,
+    "changeYtd": -13.54,
+    "change1y": -11.16,
+    "sma50": 3940.2,
+    "sma200": 4348.68,
+    "pctVsSma50": -4.74,
+    "pctVsSma200": -13.69,
+    "rsi14": 45.75,
+    "vol20": 31.8,
     "volPercentile": 93,
-    "drawdown": -29.26,
+    "drawdown": -29.43,
     "high52": 5318.4,
     "low52": 3515.4,
-    "zScore1d": 0.27,
+    "zScore1d": 0.13,
     "trend": "down",
     "observations": 1257
    },
@@ -5660,18 +5660,18 @@
      "next21d": 1.53
     },
     {
-     "date": "2026-07-16",
-     "move1d": 0.67,
-     "prior5d": -2.31,
-     "next5d": 1.29,
-     "next21d": 11.32
+     "date": "2026-07-14",
+     "move1d": -0.44,
+     "prior5d": -0.75,
+     "next5d": 2.47,
+     "next21d": 9.1
     },
     {
-     "date": "2026-07-30",
-     "move1d": 0.17,
-     "prior5d": 0.89,
-     "next5d": 7.13,
-     "next21d": 9.12
+     "date": "2026-07-28",
+     "move1d": -0.06,
+     "prior5d": -2.78,
+     "next5d": 6.66,
+     "next21d": 15.55
     },
     {
      "date": "2026-09-30",
@@ -5685,7 +5685,7 @@
      "move1d": -0.74,
      "prior5d": -1.78,
      "next5d": -6.46,
-     "next21d": -5.96
+     "next21d": -6.18
     }
    ],
    "relations": [],
@@ -5749,7 +5749,7 @@
     3797.1,
     3801.8,
     3745.8,
-    3762.2
+    3753.4
    ],
    "why": null
   },
@@ -5763,26 +5763,26 @@
    "unit": "USD/lb",
    "about": "Industrial metal; a read on global growth",
    "stats": {
-    "last": 5.554999828338623,
+    "last": 5.488500118255615,
     "prevClose": 5.474999904632568,
     "asOf": "2026-12-11",
-    "change1d": 1.46,
-    "change5d": -0.41,
-    "change1m": -11.47,
-    "change3m": -12.24,
-    "changeYtd": -1.33,
-    "change1y": 5.3,
+    "change1d": 0.25,
+    "change5d": -1.6,
+    "change1m": -12.53,
+    "change3m": -13.29,
+    "changeYtd": -2.51,
+    "change1y": 4.04,
     "sma50": 6.13,
     "sma200": 6.2,
-    "pctVsSma50": -9.39,
-    "pctVsSma200": -10.41,
-    "rsi14": 41.1,
-    "vol20": 35.2,
-    "volPercentile": 89,
-    "drawdown": -18.35,
+    "pctVsSma50": -10.46,
+    "pctVsSma200": -11.48,
+    "rsi14": 37.72,
+    "vol20": 34.5,
+    "volPercentile": 88,
+    "drawdown": -19.33,
     "high52": 6.8,
     "low52": 5.28,
-    "zScore1d": 0.88,
+    "zScore1d": 0.15,
     "trend": "down",
     "observations": 1257
    },
@@ -5805,39 +5805,39 @@
    },
    "episodes": [
     {
-     "date": "2023-03-01",
-     "move1d": 1.72,
-     "prior5d": -0.82,
-     "next5d": -3.04,
-     "next21d": -1.86
+     "date": "2023-03-16",
+     "move1d": 0.72,
+     "prior5d": -3.26,
+     "next5d": 4.8,
+     "next21d": 4.5
     },
     {
-     "date": "2023-03-20",
-     "move1d": 1.08,
-     "prior5d": 0.2,
-     "next5d": 2.33,
-     "next21d": 0.09
+     "date": "2023-05-29",
+     "move1d": -0.42,
+     "prior5d": -0.44,
+     "next5d": 2.98,
+     "next21d": 0.53
     },
     {
-     "date": "2024-11-18",
-     "move1d": 1.41,
-     "prior5d": -2.45,
-     "next5d": -0.4,
-     "next21d": -0.19
+     "date": "2024-11-29",
+     "move1d": 0.33,
+     "prior5d": -0.79,
+     "next5d": 1.42,
+     "next21d": -2.32
     },
     {
-     "date": "2024-12-03",
-     "move1d": 1.73,
-     "prior5d": 1.33,
-     "next5d": 1.87,
-     "next21d": -2.57
+     "date": "2025-10-15",
+     "move1d": -0.28,
+     "prior5d": -2.32,
+     "next5d": 2.5,
+     "next21d": 1.85
     },
     {
-     "date": "2025-10-21",
-     "move1d": 0.63,
-     "prior5d": -0.22,
-     "next5d": 5.49,
-     "next21d": -0.03
+     "date": "2025-11-06",
+     "move1d": -0.35,
+     "prior5d": -2.61,
+     "next5d": 2.87,
+     "next21d": 8.47
     }
    ],
    "relations": [],
@@ -5901,7 +5901,7 @@
     5.5025,
     5.5785,
     5.475,
-    5.555
+    5.4885
    ],
    "why": null
   },
@@ -5915,44 +5915,44 @@
    "unit": "USD",
    "about": "Risk-appetite gauge",
    "stats": {
-    "last": 46861.98828125,
+    "last": 47402.25,
     "prevClose": 46876.62890625,
-    "asOf": "2026-12-11",
-    "change1d": -0.03,
-    "change5d": 0.98,
-    "change1m": -20.3,
-    "change3m": -43.23,
-    "changeYtd": -46.45,
-    "change1y": -29.98,
-    "sma50": 65662.22,
-    "sma200": 69976.7,
-    "pctVsSma50": -28.63,
-    "pctVsSma200": -33.03,
-    "rsi14": 30.16,
-    "vol20": 79.9,
+    "asOf": "2026-12-12",
+    "change1d": 1.12,
+    "change5d": 2.14,
+    "change1m": -19.38,
+    "change3m": -42.57,
+    "changeYtd": -45.83,
+    "change1y": -29.18,
+    "sma50": 65673.03,
+    "sma200": 69979.41,
+    "pctVsSma50": -27.82,
+    "pctVsSma200": -32.26,
+    "rsi14": 31.59,
+    "vol20": 80.2,
     "volPercentile": 99,
-    "drawdown": -45.89,
+    "drawdown": -45.26,
     "high52": 86602.91,
     "low52": 43018.34,
-    "zScore1d": -0.01,
+    "zScore1d": 0.33,
     "trend": "down",
-    "observations": 1827
+    "observations": 1826
    },
    "analog": {
     "condition": "ordinary days (one-day move within 1 standard deviation of the previous 60 days)",
     "next1d": {
-     "n": 1343,
+     "n": 1342,
      "pctUp": 49,
      "median": -0.03,
-     "p10": -2.64,
-     "p90": 2.77
+     "p10": -2.63,
+     "p90": 2.78
     },
     "next5d": {
-     "n": 1341,
+     "n": 1340,
      "pctUp": 51,
-     "median": 0.12,
+     "median": 0.11,
      "p10": -6.22,
-     "p90": 7.36
+     "p90": 7.37
     }
    },
    "episodes": [
@@ -5964,18 +5964,18 @@
      "next21d": -0.58
     },
     {
-     "date": "2022-11-19",
-     "move1d": 0.08,
-     "prior5d": 0.56,
-     "next5d": -0.64,
-     "next21d": 2.5
+     "date": "2022-11-18",
+     "move1d": 0.06,
+     "prior5d": 2.11,
+     "next5d": -0.52,
+     "next21d": 2.61
     },
     {
-     "date": "2024-08-20",
-     "move1d": -0.81,
-     "prior5d": 2.52,
-     "next5d": 9.02,
-     "next21d": -2.31
+     "date": "2022-11-28",
+     "move1d": -1.38,
+     "prior5d": -2.37,
+     "next5d": 4.26,
+     "next21d": 1.37
     },
     {
      "date": "2025-03-21",
@@ -6053,7 +6053,7 @@
     47297.52,
     50420.13,
     46876.63,
-    46861.99
+    47402.25
    ],
    "why": null
   }
@@ -6859,9 +6859,9 @@
     "sp500",
     "nasdaq"
    ],
-   "asOf": "2026-12-10",
-   "change1d": -3.08,
-   "change5d": -1.56
+   "asOf": "2026-12-11",
+   "change1d": -0.81,
+   "change5d": -2.09
   },
   {
    "symbol": "MSFT",
@@ -6871,9 +6871,9 @@
     "nasdaq",
     "dow"
    ],
-   "asOf": "2026-12-10",
-   "change1d": -3.56,
-   "change5d": -5.46
+   "asOf": "2026-12-11",
+   "change1d": -0.38,
+   "change5d": -2.24
   },
   {
    "symbol": "NVDA",
@@ -6882,9 +6882,9 @@
     "sp500",
     "nasdaq"
    ],
-   "asOf": "2026-12-10",
-   "change1d": -5.46,
-   "change5d": -16.6
+   "asOf": "2026-12-11",
+   "change1d": 1.56,
+   "change5d": -8.13
   },
   {
    "symbol": "AMZN",
@@ -6893,9 +6893,9 @@
     "sp500",
     "nasdaq"
    ],
-   "asOf": "2026-12-10",
-   "change1d": -2.97,
-   "change5d": -3.44
+   "asOf": "2026-12-11",
+   "change1d": 1,
+   "change5d": -0.84
   },
   {
    "symbol": "GOOGL",
@@ -6904,9 +6904,9 @@
     "sp500",
     "nasdaq"
    ],
-   "asOf": "2026-12-10",
-   "change1d": -3.74,
-   "change5d": -6.76
+   "asOf": "2026-12-11",
+   "change1d": -1.15,
+   "change5d": -5.8
   },
   {
    "symbol": "META",
@@ -6915,9 +6915,9 @@
     "sp500",
     "nasdaq"
    ],
-   "asOf": "2026-12-10",
-   "change1d": -0.28,
-   "change5d": 3.48
+   "asOf": "2026-12-11",
+   "change1d": 5.85,
+   "change5d": 9.85
   },
   {
    "symbol": "AVGO",
@@ -6926,9 +6926,9 @@
     "sp500",
     "nasdaq"
    ],
-   "asOf": "2026-12-10",
-   "change1d": 1.99,
-   "change5d": -6.23
+   "asOf": "2026-12-11",
+   "change1d": 8.72,
+   "change5d": 10.6
   },
   {
    "symbol": "TSLA",
@@ -6937,9 +6937,9 @@
     "sp500",
     "nasdaq"
    ],
-   "asOf": "2026-12-10",
-   "change1d": -0.33,
-   "change5d": -18.1
+   "asOf": "2026-12-11",
+   "change1d": 0.37,
+   "change5d": -14.97
   },
   {
    "symbol": "BRK-B",
@@ -6947,9 +6947,9 @@
    "indices": [
     "sp500"
    ],
-   "asOf": "2026-12-10",
-   "change1d": -1.39,
-   "change5d": -1.9
+   "asOf": "2026-12-11",
+   "change1d": -0.5,
+   "change5d": -3.65
   },
   {
    "symbol": "JPM",
@@ -6958,9 +6958,9 @@
     "sp500",
     "dow"
    ],
-   "asOf": "2026-12-10",
-   "change1d": -3.04,
-   "change5d": -5.52
+   "asOf": "2026-12-11",
+   "change1d": -0.09,
+   "change5d": -4.7
   },
   {
    "symbol": "GS",
@@ -6968,9 +6968,9 @@
    "indices": [
     "dow"
    ],
-   "asOf": "2026-12-10",
-   "change1d": -3.13,
-   "change5d": -6.16
+   "asOf": "2026-12-11",
+   "change1d": 0.24,
+   "change5d": -3.29
   },
   {
    "symbol": "UNH",
@@ -6978,9 +6978,9 @@
    "indices": [
     "dow"
    ],
-   "asOf": "2026-12-10",
-   "change1d": -3.8,
-   "change5d": -4.67
+   "asOf": "2026-12-11",
+   "change1d": -1.25,
+   "change5d": -5.65
   },
   {
    "symbol": "HD",
@@ -6988,9 +6988,9 @@
    "indices": [
     "dow"
    ],
-   "asOf": "2026-12-10",
-   "change1d": -1.56,
-   "change5d": -2.74
+   "asOf": "2026-12-11",
+   "change1d": 0.25,
+   "change5d": -3.02
   },
   {
    "symbol": "CAT",
@@ -6998,9 +6998,9 @@
    "indices": [
     "dow"
    ],
-   "asOf": "2026-12-10",
-   "change1d": -7.77,
-   "change5d": -11.06
+   "asOf": "2026-12-11",
+   "change1d": -0.04,
+   "change5d": -9.62
   },
   {
    "symbol": "RY.TO",
@@ -7008,9 +7008,9 @@
    "indices": [
     "tsx"
    ],
-   "asOf": "2026-12-10",
-   "change1d": -2.4,
-   "change5d": -2.3
+   "asOf": "2026-12-11",
+   "change1d": 0.37,
+   "change5d": -2.64
   },
   {
    "symbol": "SHOP.TO",
@@ -7018,9 +7018,9 @@
    "indices": [
     "tsx"
    ],
-   "asOf": "2026-12-10",
-   "change1d": -4.18,
-   "change5d": 4.93
+   "asOf": "2026-12-11",
+   "change1d": 9.74,
+   "change5d": 14.81
   },
   {
    "symbol": "VALE3.SA",
@@ -7058,9 +7058,9 @@
    "indices": [
     "ftse100"
    ],
-   "asOf": "2026-12-11",
-   "change1d": -3.77,
-   "change5d": -3.25
+   "asOf": "2026-12-10",
+   "change1d": -1.11,
+   "change5d": 0.33
   },
   {
    "symbol": "AZN.L",
@@ -7068,9 +7068,9 @@
    "indices": [
     "ftse100"
    ],
-   "asOf": "2026-12-11",
-   "change1d": -0.21,
-   "change5d": -2.08
+   "asOf": "2026-12-10",
+   "change1d": -1.13,
+   "change5d": -0.39
   },
   {
    "symbol": "HSBA.L",
@@ -7078,9 +7078,9 @@
    "indices": [
     "ftse100"
    ],
-   "asOf": "2026-12-11",
-   "change1d": -2.27,
-   "change5d": -4.8
+   "asOf": "2026-12-10",
+   "change1d": -0.67,
+   "change5d": -3.64
   },
   {
    "symbol": "ULVR.L",
@@ -7088,9 +7088,9 @@
    "indices": [
     "ftse100"
    ],
-   "asOf": "2026-12-11",
-   "change1d": 0.44,
-   "change5d": -0.8
+   "asOf": "2026-12-10",
+   "change1d": -0.65,
+   "change5d": 0.2
   },
   {
    "symbol": "BP.L",
@@ -7098,9 +7098,9 @@
    "indices": [
     "ftse100"
    ],
-   "asOf": "2026-12-11",
-   "change1d": -4.21,
-   "change5d": -3.6
+   "asOf": "2026-12-10",
+   "change1d": -0.85,
+   "change5d": 0.11
   },
   {
    "symbol": "SAP.DE",
@@ -7109,9 +7109,9 @@
     "dax",
     "eurostoxx50"
    ],
-   "asOf": "2026-12-11",
-   "change1d": -1.98,
-   "change5d": -4.27
+   "asOf": "2026-12-10",
+   "change1d": -3.43,
+   "change5d": 0.31
   },
   {
    "symbol": "SIE.DE",
@@ -7120,9 +7120,9 @@
     "dax",
     "eurostoxx50"
    ],
-   "asOf": "2026-12-11",
-   "change1d": -3.16,
-   "change5d": -3.88
+   "asOf": "2026-12-10",
+   "change1d": -0.47,
+   "change5d": -1.28
   },
   {
    "symbol": "ALV.DE",
@@ -7131,9 +7131,9 @@
     "dax",
     "eurostoxx50"
    ],
-   "asOf": "2026-12-11",
-   "change1d": -2.34,
-   "change5d": -3.4
+   "asOf": "2026-12-10",
+   "change1d": -2.08,
+   "change5d": -0.39
   },
   {
    "symbol": "DTE.DE",
@@ -7142,9 +7142,9 @@
     "dax",
     "eurostoxx50"
    ],
-   "asOf": "2026-12-11",
-   "change1d": 0.19,
-   "change5d": -1.97
+   "asOf": "2026-12-10",
+   "change1d": -0.48,
+   "change5d": -0.96
   },
   {
    "symbol": "MC.PA",
@@ -7153,9 +7153,9 @@
     "cac40",
     "eurostoxx50"
    ],
-   "asOf": "2026-12-11",
-   "change1d": -0.21,
-   "change5d": -2.71
+   "asOf": "2026-12-10",
+   "change1d": -2.31,
+   "change5d": -3.03
   },
   {
    "symbol": "TTE.PA",
@@ -7164,9 +7164,9 @@
     "cac40",
     "eurostoxx50"
    ],
-   "asOf": "2026-12-11",
-   "change1d": -3.7,
-   "change5d": -4.63
+   "asOf": "2026-12-10",
+   "change1d": -1.38,
+   "change5d": -1.42
   },
   {
    "symbol": "SAN.PA",
@@ -7175,9 +7175,9 @@
     "cac40",
     "eurostoxx50"
    ],
-   "asOf": "2026-12-11",
-   "change1d": -0.11,
-   "change5d": -2.45
+   "asOf": "2026-12-10",
+   "change1d": -1.61,
+   "change5d": -3.13
   },
   {
    "symbol": "AIR.PA",
@@ -7186,9 +7186,9 @@
     "cac40",
     "eurostoxx50"
    ],
-   "asOf": "2026-12-11",
-   "change1d": -0.62,
-   "change5d": -0.47
+   "asOf": "2026-12-10",
+   "change1d": -0.27,
+   "change5d": -0.84
   },
   {
    "symbol": "ASML.AS",
@@ -7197,9 +7197,9 @@
     "aex",
     "eurostoxx50"
    ],
-   "asOf": "2026-12-11",
-   "change1d": -1.15,
-   "change5d": -5.15
+   "asOf": "2026-12-10",
+   "change1d": -1.25,
+   "change5d": -6.24
   },
   {
    "symbol": "SAN.MC",
@@ -7208,8 +7208,8 @@
     "ibex35"
    ],
    "asOf": "2026-12-11",
-   "change1d": -2.39,
-   "change5d": -3.25
+   "change1d": -1.97,
+   "change5d": -2.84
   },
   {
    "symbol": "IBE.MC",
@@ -7218,8 +7218,8 @@
     "ibex35"
    ],
    "asOf": "2026-12-11",
-   "change1d": 0.17,
-   "change5d": -2.77
+   "change1d": -0.43,
+   "change5d": -3.36
   },
   {
    "symbol": "ITX.MC",
@@ -7227,9 +7227,9 @@
    "indices": [
     "ibex35"
    ],
-   "asOf": "2026-12-11",
-   "change1d": -0.58,
-   "change5d": -2.11
+   "asOf": "2026-12-10",
+   "change1d": -1.74,
+   "change5d": -1.54
   },
   {
    "symbol": "ENEL.MI",
@@ -7237,9 +7237,9 @@
    "indices": [
     "ftsemib"
    ],
-   "asOf": "2026-12-11",
-   "change1d": -0.96,
-   "change5d": -0.62
+   "asOf": "2026-12-10",
+   "change1d": -0.56,
+   "change5d": 1.08
   },
   {
    "symbol": "ISP.MI",
@@ -7247,9 +7247,9 @@
    "indices": [
     "ftsemib"
    ],
-   "asOf": "2026-12-11",
-   "change1d": -2.11,
-   "change5d": -2.56
+   "asOf": "2026-12-10",
+   "change1d": -2.07,
+   "change5d": -1.32
   },
   {
    "symbol": "UCG.MI",
@@ -7257,9 +7257,9 @@
    "indices": [
     "ftsemib"
    ],
-   "asOf": "2026-12-11",
-   "change1d": -3,
-   "change5d": -1.26
+   "asOf": "2026-12-10",
+   "change1d": -1.97,
+   "change5d": 1.23
   },
   {
    "symbol": "NESN.SW",
@@ -7268,8 +7268,8 @@
     "smi"
    ],
    "asOf": "2026-12-11",
-   "change1d": 0.63,
-   "change5d": -1.62
+   "change1d": 1.09,
+   "change5d": -1.17
   },
   {
    "symbol": "NOVN.SW",
@@ -7278,8 +7278,8 @@
     "smi"
    ],
    "asOf": "2026-12-11",
-   "change1d": -0.86,
-   "change5d": -1.52
+   "change1d": -0.66,
+   "change5d": -1.32
   },
   {
    "symbol": "9983.T",
@@ -7428,9 +7428,9 @@
     "nifty50",
     "sensex"
    ],
-   "asOf": "2026-12-11",
-   "change1d": 0.46,
-   "change5d": -4.24
+   "asOf": "2026-12-10",
+   "change1d": -3.48,
+   "change5d": -4.26
   },
   {
    "symbol": "HDFCBANK.NS",
@@ -7439,9 +7439,9 @@
     "nifty50",
     "sensex"
    ],
-   "asOf": "2026-12-11",
-   "change1d": 1.6,
-   "change5d": 0.64
+   "asOf": "2026-12-10",
+   "change1d": -1.44,
+   "change5d": -0.93
   },
   {
    "symbol": "ICICIBANK.NS",
@@ -7450,9 +7450,9 @@
     "nifty50",
     "sensex"
    ],
-   "asOf": "2026-12-11",
-   "change1d": 0.84,
-   "change5d": 0.66
+   "asOf": "2026-12-10",
+   "change1d": -0.32,
+   "change5d": 1.03
   },
   {
    "symbol": "INFY.NS",
@@ -7461,9 +7461,9 @@
     "nifty50",
     "sensex"
    ],
-   "asOf": "2026-12-11",
-   "change1d": -1.95,
-   "change5d": 2.79
+   "asOf": "2026-12-10",
+   "change1d": -1.98,
+   "change5d": 6.62
   },
   {
    "symbol": "TCS.NS",
@@ -7472,9 +7472,9 @@
     "nifty50",
     "sensex"
    ],
-   "asOf": "2026-12-11",
-   "change1d": -0.88,
-   "change5d": 3.95
+   "asOf": "2026-12-10",
+   "change1d": -0.85,
+   "change5d": 6.8
   },
   {
    "symbol": "BHARTIARTL.NS",
@@ -7483,9 +7483,9 @@
     "nifty50",
     "sensex"
    ],
-   "asOf": "2026-12-11",
-   "change1d": 1.2,
-   "change5d": -1.22
+   "asOf": "2026-12-10",
+   "change1d": -1.52,
+   "change5d": -2.62
   },
   {
    "symbol": "ITC.NS",
@@ -7494,9 +7494,9 @@
     "nifty50",
     "sensex"
    ],
-   "asOf": "2026-12-11",
-   "change1d": 1.46,
-   "change5d": 1.11
+   "asOf": "2026-12-10",
+   "change1d": 0.2,
+   "change5d": 0.7
   },
   {
    "symbol": "LT.NS",
@@ -7505,9 +7505,9 @@
     "nifty50",
     "sensex"
    ],
-   "asOf": "2026-12-11",
-   "change1d": 1.23,
-   "change5d": 1.28
+   "asOf": "2026-12-10",
+   "change1d": -0.59,
+   "change5d": -0.41
   },
   {
    "symbol": "SBIN.NS",
@@ -7516,9 +7516,9 @@
     "nifty50",
     "sensex"
    ],
-   "asOf": "2026-12-11",
-   "change1d": 0.93,
-   "change5d": 1.25
+   "asOf": "2026-12-10",
+   "change1d": -0.18,
+   "change5d": 1.3
   },
   {
    "symbol": "005930.KS",
@@ -7613,100 +7613,370 @@
  ],
  "headlines": [
   {
-   "title": "What are your top investment tips for 2027?",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNWVNnSzNPWWl1X1Z0V0ZoX296Nl9taWVsVk5ScTRKLTJWSUZzWlFxb1B5WnJUTmNvVU5JaTFuSWZYU3lkTm54Uk1xSXZqZVJZRWlyaGtyWXV1VmpPSVdZRmMxVmRaYW9Db1R5Xy1BSl9RSkhQZkhNQWZmR1BfdDhmblktRDU?oc=5",
-   "publisher": "Financial Times",
+   "title": "How Lego Trounced the Rest of the Toy Industry",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPRzUwRURaeWF2T0xMcVFSUHhHRm5MQ01nZ0pLSVlfOFd5d0wzWUlHNU11eE1ZV0QyTTRKRV8xZkpSQl9NcVJoNjNFTXFMX3BDWGh6QU01bTY5a2FHWFNMaHdIQkpDdV9yclVhMkFtZGVNZUFKaDlka0E1Yk1EWmRvZjZvYWt5WlZrb2VEbW9COGVrMTJiRUE?oc=5",
+   "publisher": "WSJ",
    "tier": "press",
-   "published": "2026-12-11T12:00:02.000Z",
+   "published": "2026-12-12T03:25:09.000Z",
    "about": []
   },
   {
-   "title": "Trump’s Tariffs Undermine US Standing in the Global South",
-   "url": "https://www.bloomberg.com/news/newsletters/2026-12-11/trump-s-tariffs-undermine-us-standing-in-the-global-south",
+   "title": "Print Edition | Wall Street Journal",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1VMC04aF9sbUFIbllxbFdDVThKWUNzVUx0NHJjM25BNmpQOXFWMnMtcjdLbGtfUWEwaGRJeTh0VDV5NHVGakZaZElydUJaUDRsOXFKSk1UNGtZQ09ZbjFQaWJR?oc=5",
+   "publisher": "WSJ",
+   "tier": "press",
+   "published": "2026-12-12T03:22:59.000Z",
+   "about": [
+    "sp500"
+   ]
+  },
+  {
+   "title": "Wall Street’s ‘Less Hire, More Fire’ AI Strategy",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPbmh6MEZqcEVzX1p3MGFoVjdpX1c4YXNkZWhoekdNRmtDMWFFQ1prZGRpX2JKWHZGUkxQQTdJSXJlNk9yaUVSTUNhOW4ybzRma1F2VEgyai1MaXhVZ3d3dFRCUjlmUU91Qm5RRm1CWG5NOWZxN2JiMTJZOWxpZVNQWVVNU1dQMjNNUlRGT3g4N2ZMVC1KQnk2VDhyb09jZkRlZXVyS1VmR2pSVXB2b2o0M1l2VVFBTVJz?oc=5",
    "publisher": "Bloomberg",
    "tier": "press",
-   "published": "2026-12-11T12:00:01.000Z",
-   "about": []
+   "published": "2026-12-12T03:20:07.000Z",
+   "about": [
+    "sp500"
+   ]
   },
   {
-   "title": "Last-mile delivery companies gain ground as retailers diversify carriers",
-   "url": "https://www.cnbc.com/2026/12/11/why-retailers-are-turning-to-more-last-mile-delivery-companies.html",
-   "publisher": "CNBC",
-   "tier": "press",
-   "published": "2026-12-11T12:00:01.000Z",
-   "about": []
-  },
-  {
-   "title": "IBM Offers Investors a Business Case for Quantum Computing",
-   "url": "https://www.wsj.com/cio-journal/ibm-offers-investors-a-business-case-for-quantum-computing-6202f9ee?mod=rss_markets_main",
-   "publisher": "WSJ",
-   "tier": "press",
-   "published": "2026-12-11T12:00:00.000Z",
-   "about": []
-  },
-  {
-   "title": "Bill Gates says cyberattacks will be ‘happening every week’ as AI proliferates",
-   "url": "https://www.cnbc.com/2026/12/11/bill-gates-cyberattacks-warning.html",
-   "publisher": "CNBC",
-   "tier": "press",
-   "published": "2026-12-11T11:57:02.000Z",
-   "about": []
-  },
-  {
-   "title": "Stock Market Selloff Seems Set to Continue",
-   "url": "https://www.wsj.com/finance/stocks/nasdaq-futures-down-as-stock-market-selloff-set-to-continue-4929e23b?mod=rss_markets_main",
-   "publisher": "WSJ",
-   "tier": "press",
-   "published": "2026-12-11T11:51:00.000Z",
-   "about": []
-  },
-  {
-   "title": "Morning Bid: Don’t fight the Fed",
-   "url": "https://www.investing.com/news/commodities-news/morning-bid-dont-fight-the-fed-5081731",
+   "title": "Investing.com’s stocks to watch in the week ahead: December 14–18, 2026",
+   "url": "https://www.investing.com/news/stock-market-news/investingcoms-stocks-to-watch-in-the-week-ahead-december-1418-2026-5083158",
    "publisher": "Investing.com",
    "tier": "data",
-   "published": "2026-12-11T11:49:21.000Z",
+   "published": "2026-12-12T03:04:15.000Z",
    "about": []
   },
   {
-   "title": "US Senate poised to pass spending bill to avert government shutdown",
+   "title": "OpenAI delays unveiling of first consumer hardware device to 2027 - Fortune",
+   "url": "https://www.investing.com/news/company-news/openai-delays-unveiling-of-first-consumer-hardware-device-to-2027--fortune-5083157",
+   "publisher": "Investing.com",
+   "tier": "data",
+   "published": "2026-12-12T03:01:04.000Z",
+   "about": []
+  },
+  {
+   "title": "Tech firm snaps up Hong Kong offices at discount amid high Kowloon Bay vacancy",
+   "url": "https://www.scmp.com/business/article/3377744/tech-firm-snaps-hong-kong-offices-discount-amid-high-kowloon-bay-vacancy",
+   "publisher": "SCMP",
+   "tier": "press",
+   "published": "2026-12-12T03:00:10.000Z",
+   "about": [
+    "hangseng"
+   ]
+  },
+  {
+   "title": "Europe Is On the Brink of War. Nobody Wants To Admit It.",
+   "url": "https://www.wsj.com/world/europe/russia-shadow-war-europe-ukraine-4889acdf?mod=rss_worldnews",
+   "publisher": "WSJ",
+   "tier": "press",
+   "published": "2026-12-12T03:00:00.000Z",
+   "about": []
+  },
+  {
+   "title": "See How the Gulf’s Shimmering Skyscrapers Became a Big Point of Vulnerability",
+   "url": "https://www.wsj.com/world/middle-east/see-how-the-gulfs-shimmering-skyscrapers-became-a-big-point-of-vulnerability-6150a4cf?mod=rss_worldnews",
+   "publisher": "WSJ",
+   "tier": "press",
+   "published": "2026-12-12T03:00:00.000Z",
+   "about": []
+  },
+  {
+   "title": "Gold Dipped After Fed Decision",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOc1VLQ1k2bHo1bU53ck4xU0tLYmZqMFpiNlRQM1BGMWVjcjlyNG1Tcm02cVhJRHNHYTlrUjV4Z2tDMTZCc1lQTFZJckg4SWhULWNfM3Fqc0trMjNaX2dDQzFzYWI1bWJUTVZEeWIyWlNtTU9JUlhYc3g5R0R4anNrNmMxOE1qN1FsQTlxemp3?oc=5",
+   "publisher": "WSJ",
+   "tier": "press",
+   "published": "2026-12-12T02:53:09.000Z",
+   "about": []
+  },
+  {
+   "title": "Public Policy Holding Company officer sells $37,860 in stock",
+   "url": "https://www.investing.com/news/insider-trading-news/public-policy-holding-company-officer-sells-37860-in-stock-93CH-5083141",
+   "publisher": "Investing.com",
+   "tier": "data",
+   "published": "2026-12-12T02:46:12.000Z",
+   "about": []
+  },
+  {
+   "title": "public policy holding company CEO sells $184,182 in stock",
+   "url": "https://www.investing.com/news/insider-trading-news/public-policy-holding-company-ceo-sells-184182-in-stock-93CH-5083140",
+   "publisher": "Investing.com",
+   "tier": "data",
+   "published": "2026-12-12T02:46:03.000Z",
+   "about": []
+  },
+  {
+   "title": "Paysign executive sells $81,827 in common stock",
+   "url": "https://www.investing.com/news/insider-trading-news/paysign-executive-sells-81827-in-common-stock-93CH-5083139",
+   "publisher": "Investing.com",
+   "tier": "data",
+   "published": "2026-12-12T02:45:46.000Z",
+   "about": []
+  },
+  {
+   "title": "U.A.E. Combines Dubai, Abu Dhabi Stock Indices in New Benchmark",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPcnMtVk02QjBmWHMtQno5NHl4ajNneHJGdF9YZlE4RXhHMTBwTlJ4UWFzb19raFhXU24xdXFJTDh3NHJjbC10RGFMY1pTa2J1TnRveXgwV3Q2dThHeE9DODh0OUplMUV5dTRaTjItZy1JOWdiT3RGUVJnSWhPQlRma0xWU0V6SFpQZUFxZnVJQllnVFY2YWQxSzNYMDRjS05mSldrckthSGE?oc=5",
+   "publisher": "WSJ",
+   "tier": "press",
+   "published": "2026-12-12T02:45:09.000Z",
+   "about": []
+  },
+  {
+   "title": "US Senate passes bill to avert government shutdown, sending it to Trump",
    "url": "https://www.investing.com/news/economy-news/us-senate-poised-to-pass-spending-bill-to-avert-government-shutdown-5081632",
    "publisher": "Investing.com",
    "tier": "data",
-   "published": "2026-12-11T11:48:50.000Z",
+   "published": "2026-12-12T02:36:56.000Z",
    "about": []
   },
   {
-   "title": "Early AI usage lifts productivity, poorer nations lagging, OECD says",
-   "url": "https://www.investing.com/news/economy-news/early-ai-usage-lifts-productivity-poorer-nations-lagging-oecd-says-5081672",
+   "title": "US judge blocks Trump rule ending housing aid for mixed immigration status families",
+   "url": "https://www.investing.com/news/economy-news/us-judge-blocks-trump-rule-ending-housing-aid-for-mixed-immigration-status-families-5083028",
    "publisher": "Investing.com",
    "tier": "data",
-   "published": "2026-12-11T11:48:39.000Z",
+   "published": "2026-12-12T02:36:24.000Z",
    "about": []
   },
   {
-   "title": "COMMENTARY: Don't fight the Fed",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPWng4TDcxX2M5SVUzYU5aYnZvXzdfaW9wbXY2NUpZbUFIdlJlWlFQMXlSTWI0aERvLUJncnNTaVN2a19pODJKSElNV19vLVBiZ0hxZjh1UEUyeHYxV1RadnZPeF9WQ1lPc3pPZGhlejFHcVhMbHdkVFpyMExXUUJyQVBOOUN1TkEzSi1KS184cm8ySGU5UHNj?oc=5",
+   "title": "StubHub director and officer Mark Streams sells $642,171 in stock",
+   "url": "https://www.investing.com/news/insider-trading-news/stubhub-director-and-officer-mark-streams-sells-642171-in-stock-93CH-5083130",
+   "publisher": "Investing.com",
+   "tier": "data",
+   "published": "2026-12-12T02:30:50.000Z",
+   "about": []
+  },
+  {
+   "title": "US Senate averts shutdown by passing short-term funding bill",
+   "url": "https://www.ft.com/content/279cd337-c20c-4e8b-ba73-6fc95491b07c?syn-25a6b1a6=1",
+   "publisher": "Financial Times",
+   "tier": "press",
+   "published": "2026-12-12T02:26:58.000Z",
+   "about": []
+  },
+  {
+   "title": "Nasdaq, S&P 500 end higher with pause in tech selling, decline in oil",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRzJiWG9BSUExTUhDVHpHZDVkR05DYmk1TEppdVV4X01yb0FFMDVZSkQ0ME9kUGduUzZZX0o3dF80RUZTWmhMUGJOMTlabWJFM1kzQk9NTm9QN1NJb3kwVld4M0RudXd1X3ZnaXRFWnVfRmh0MjlIdGNzSlREWnRJWEl1RjIwUi1MYVlBQ0dOaXlpX3YzbEJpcTBJNzBOX3BCSUNEbUEwY0NuM053UG1R?oc=5",
    "publisher": "Reuters",
    "tier": "press",
-   "published": "2026-12-11T11:48:31.000Z",
-   "about": []
+   "published": "2026-12-12T01:16:40.000Z",
+   "about": [
+    "sp500",
+    "nasdaq"
+   ]
   },
   {
-   "title": "MIAX announces leadership changes at Dorman Trading FCM",
-   "url": "https://www.investing.com/news/company-news/miax-announces-leadership-changes-at-dorman-trading-fcm-93CH-5081726",
-   "publisher": "Investing.com",
-   "tier": "data",
-   "published": "2026-12-11T11:48:30.000Z",
-   "about": []
+   "title": "India's Modi Arrives in Toronto to Seek Canada Trade Deal",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-11/india-s-modi-arrives-in-toronto-to-seek-canada-deals-video",
+   "publisher": "Bloomberg",
+   "tier": "press",
+   "published": "2026-12-11T21:06:16.000Z",
+   "about": [
+    "tsx"
+   ]
   },
   {
-   "title": "Meet the key US swing voters of 2028: Blue-collar millennials",
-   "url": "https://www.investing.com/news/economy-news/meet-the-key-us-swing-voters-of-2028-bluecollarmillennials-5081617",
-   "publisher": "Investing.com",
+   "title": "Stellantis Scraps Sale of Canada Plant After Striking Deal With Government",
+   "url": "https://www.wsj.com/world/americas/stellantis-scraps-sale-of-canada-plant-after-reaching-deal-with-government-7d5796ba?mod=rss_worldnews",
+   "publisher": "WSJ",
+   "tier": "press",
+   "published": "2026-12-11T19:26:00.000Z",
+   "about": [
+    "tsx"
+   ]
+  },
+  {
+   "title": "Rival buyers circle Melrose as investors hit out at £8.8bn deal",
+   "url": "https://www.ft.com/content/3b0c6efa-1eb4-4539-90a7-a3e40ffcb67e?syn-25a6b1a6=1",
+   "publisher": "Financial Times",
+   "tier": "press",
+   "published": "2026-12-11T18:46:49.000Z",
+   "about": [
+    "ftse100"
+   ]
+  },
+  {
+   "title": "Bessent’s market interventions fade as investors bet against ‘the house’",
+   "url": "https://www.ft.com/content/067c9b3f-f836-4c78-aaa9-69535b3f3ada?syn-25a6b1a6=1",
+   "publisher": "Financial Times",
+   "tier": "press",
+   "published": "2026-12-11T18:20:58.000Z",
+   "about": [
+    "nikkei"
+   ]
+  },
+  {
+   "title": "Brazil's Congress advances Lula's fiscal package with spending, tax measures",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNb040MEl5ZzhHLV9fT1NzLV80aExuRi0wZEZocnpXYkQ0dHdzRFN5eUc0ZlItY1drX1hoeXJwcU5INnVGb285b3lqdGk5ZVNTLXFXRzJ6N011MXpmZUVYenhabGxmZVhRMnZPWkVKRmI2cGpvOTAtdldfd2luYm5pZnFJbHFzRW5kS0VGcl9mSndKemljSDdHZ0hfdWRFQXhvVE12Q0VEYk8tR2FhWWdHeGRvbWsxOGxRVVZmSzdRY01EZ1N2?oc=5",
+   "publisher": "Reuters",
+   "tier": "press",
+   "published": "2026-12-11T17:51:09.000Z",
+   "about": [
+    "bovespa"
+   ]
+  },
+  {
+   "title": "Eurozone Retail Sales Rise Despite Cost-of-Living Concerns",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPa0NfYUtLWlVha0otUHJac0paNGpTbDZiZVhRdGdKYm5MeTIzNWRIdkh5TUkzSzh4ZjNDcXUtdVhNbkZQTlAtWGpPSmRQcy1fdXB6V243MTY2emlTZXB1N1hmcTVGNldYUlhUcjBkQW45by1BRHhKRFNaMjhBU2hib1ExUTV5V0c2YlhZVzAwclNJc2RfUEM2bTNqVUFxLUtUQ3V2OUhB?oc=5",
+   "publisher": "WSJ",
+   "tier": "press",
+   "published": "2026-12-11T17:46:56.000Z",
+   "about": [
+    "eurostoxx50"
+   ]
+  },
+  {
+   "title": "Europe's STOXX 600 ends at two-week low as energy and banks weigh; rate outlook in focus",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNdl9MNEk4YTREZ3lyQUlWZnlrYTAzLVg1M1JXU0VXNk1yN1FUcE0tT1pLLUFCUGhnQmVucVhDNlJqWDBXbTVPQk9HRlRkajMtQzRkeVhDSWg2cWJFTUFlSjRpYmlvdThOcW9TTjJkUmJ0RE5famxOYTFQWGZMdHZ4eGJXcUpJS1VkTlV0S0tvZV9PaThBUG9ZOE9aMi1TTUlDQWxEaWJmNlNtdDRVTEQ5eFJtYmlVcUNXYzVTaGxR?oc=5",
+   "publisher": "Reuters",
+   "tier": "press",
+   "published": "2026-12-11T17:22:27.000Z",
+   "about": [
+    "eurostoxx50"
+   ]
+  },
+  {
+   "title": "Caught Between Trump and China, Japan Sets Big Uplift in Defense Spending",
+   "url": "https://www.wsj.com/world/asia/caught-between-trump-and-china-japan-to-boost-defense-spending-c2fc09c6?mod=rss_worldnews",
+   "publisher": "WSJ",
+   "tier": "press",
+   "published": "2026-12-11T16:59:00.000Z",
+   "about": [
+    "nikkei"
+   ]
+  },
+  {
+   "title": "Sanae Takaichi to lift Japan’s defence spending to $411bn over five years",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5TU2UxVUgtZ2FLckNPRXo3aE9qZUZMaEZVMVpsMHNfM0Joc3hZYnJWUV9Ra1g1bVZhaFgyZTQ0bVFjZlZGaXVodVExdmM0ZVlhNGhhQndrV1BSdzgyQVoyY2VVT0JnNXgtV0JVR25ySnc?oc=5",
+   "publisher": "Financial Times",
+   "tier": "press",
+   "published": "2026-12-11T16:58:04.000Z",
+   "about": [
+    "nikkei"
+   ]
+  },
+  {
+   "title": "European Stocks Fall Most in Three Weeks on Mounting AI Fears",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNaVZSaWM3TUlZWUVUOVVVeTlNeUtkNXFPbzI5TFlNRmE2UTNHcTZPMjR6UE1QTWN5Q3hrODk1cERYTkRRUlFNd0NhQm52VnRSdmNya2NvdGpOcVYyOHA2NWtCOVR6QTkzTzB3ZEVLMHVnRlcwcEdkUS1iTERua2VkUUlZdWpOZzRsTjJKb1Y4eFkwWVVZWVFIUFVCRjJFRXAzend0dllHNUtDbnVvYU9qNkpn?oc=5",
+   "publisher": "Bloomberg",
+   "tier": "press",
+   "published": "2026-12-11T16:50:10.000Z",
+   "about": [
+    "eurostoxx50"
+   ]
+  },
+  {
+   "title": "Brazil backs ‘big tech tax’, inflaming US tensions",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQdGlvUW5Rd2ZXVThvQTJQMzRwTGdONFZOXzNZLVptTGllSFA5T2dWVDBLSTA0a1NuMlJqX01oMzNsTlo4emw2V1doWWNCRmFoR1RvNUZPV1FweThwb3hLek9mbEV0NTB0VnFEQ3dCazlXU0F5Z3Y5cEN5MUY2WVhpQ3otMTQ?oc=5",
+   "publisher": "Financial Times",
+   "tier": "press",
+   "published": "2026-12-11T15:15:22.000Z",
+   "about": [
+    "bovespa"
+   ]
+  },
+  {
+   "title": "Nifty fails to hold 26,000 again, but analysts still see a record high if 25,475 holds",
+   "url": "https://www.livemint.com/market/nifty-50-support-resistance-levels-axis-direct-outlook-11796984608519.html",
+   "publisher": "Mint",
+   "tier": "press",
+   "published": "2026-12-11T15:09:56.000Z",
+   "about": [
+    "nifty50"
+   ]
+  },
+  {
+   "title": "Nifty prediction for Monday, next week: Breakout above 26,000 or consolidation? Support, resistance, RSI",
+   "url": "https://www.livemint.com/market/stock-market-news/nifty-prediction-for-monday-next-week-breakout-above-26-000-or-consolidation-support-resistance-rsi-11797000278487.html",
+   "publisher": "Mint",
+   "tier": "press",
+   "published": "2026-12-11T14:54:03.000Z",
+   "about": [
+    "nifty50"
+   ]
+  },
+  {
+   "title": "US Stock Market Today: Wall Street In Green As Dow, Nasdaq Rise On AI Trade Recovery",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPcVQ4bXp3ZmJvbVBEUWVFVThSZXFJUWIzaGtQYmtkSHhFWUxQZlFlOUZiM1FhQ0loTlYydjZzYWZ5ZjlPRzRtZ1l3U1MtYWFGT0lMRlNHT0J0N0dsdS1PamxBeWRGc3kwdkhNSEFqa2NSVzV0MEM1dHFtS3hnM3dlenhQUldGTWFtNGRqZllWM2d2eTQycXBQVVYwTUFzajkxOXRXQ28wamVoZF9uRnJRdlMyV2pWTFcycy1sMHlHMXN4ZUNS0gHMAUFVX3lxTE1RLW1DZ1kwVVNQN3V4YlJtZ0hEZGY1U09QRnQ0TmczX1JpUGllYmlmYjZya09hNnpfZjN5dVA0bkxZMkpGZVRiWXNKbWw1NXR6WlVXeWZhYzgxWUpMYnhxeGptUEoyNVBySF9ieDlKUHhFUFRDdk1qQjYtb2V0a2lGX3djWUV5bk9vXzljeHhvUnBraHEwSm00U3hGellDdjVaWEZzQmlweXY5SWZ3M2ZRQVNVcmRKWmlGeGtOM1NPNU5sMXBXa0dVaFFDZw?oc=5",
+   "publisher": "NDTV Profit",
+   "tier": "press",
+   "published": "2026-12-11T14:42:38.000Z",
+   "about": [
+    "sp500",
+    "nasdaq"
+   ]
+  },
+  {
+   "title": "Pulse of the Street: Nifty defies global sell-off to gain 1% this week but struggles to cross 26,000",
+   "url": "https://www.livemint.com/market/stock-market-news/pulse-of-the-street-nifty-global-selloff-it-stocks-ai-spending-sticky-inflation-fresh-listings-range-bound-11796992685615.html",
+   "publisher": "Mint",
+   "tier": "press",
+   "published": "2026-12-11T14:28:24.000Z",
+   "about": [
+    "nifty50"
+   ]
+  },
+  {
+   "title": "US Stock Futures Point to Flat Open Following Wall Street Sell-Off as Rate and AI Financing Concerns Persist: Dow Jones, S&P, Nasdaq, Wall Street",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPbnZBeDk4OS1nd2JpR3A3cTJ1WGNtcHUwVml0ZWRockZnNkp4WXFJdm9GMTRCTV9SZ2xLcGhQZXBnbVl4V1F1djFjbWU2YktsMFNiUzQ5YXFQRk1rYm16TVByVkRIV3dLZzJKcjJLN2o3dlJKandGUWRfNG1IWUNsbnVmOHJUWlVJa2xYRlduNV9DcGZyY1lZ?oc=5",
+   "publisher": "Yahoo Finance",
    "tier": "data",
-   "published": "2026-12-11T11:48:26.000Z",
-   "about": []
+   "published": "2026-12-11T14:16:50.000Z",
+   "about": [
+    "sp500",
+    "dow",
+    "nasdaq"
+   ]
+  },
+  {
+   "title": "Lula Weighs Tougher Approach to Trump Over Stalled Trade Talks",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-11/lula-weighs-tougher-approach-to-trump-over-stalled-trade-talks",
+   "publisher": "Bloomberg",
+   "tier": "press",
+   "published": "2026-12-11T13:59:17.000Z",
+   "about": [
+    "bovespa"
+   ]
+  },
+  {
+   "title": "Banks under pressure: Why are DBS, UOB and OCBC shares sliding?",
+   "url": "https://www.straitstimes.com/business/banks-under-pressure-why-are-dbs-uob-and-ocbc-shares-sliding",
+   "publisher": "Straits Times",
+   "tier": "press",
+   "published": "2026-12-11T13:20:00.000Z",
+   "about": [
+    "straitstimes"
+   ]
+  },
+  {
+   "title": "Nvidia chip smuggling probe puts Megaspeed in spotlight. 5 things to know about the Singapore firm",
+   "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/nvidia-chip-smuggling-probe-puts-megaspeed-in-spotlight-5-things-to-know-about-the-singapore-firm/slideshow/136655665.cms",
+   "publisher": "Economic Times",
+   "tier": "press",
+   "published": "2026-12-11T12:28:27.000Z",
+   "about": [
+    "straitstimes"
+   ]
+  },
+  {
+   "title": "Eicher Motors among 5 stocks hitting 52-week highs and rallying up to 9% in a month",
+   "url": "https://economictimes.indiatimes.com/markets/stocks/news/eicher-motors-among-5-stocks-hitting-52-week-highs-and-rallying-up-to-9-in-a-month/slideshow/136655365.cms",
+   "publisher": "Economic Times",
+   "tier": "press",
+   "published": "2026-12-11T12:20:43.000Z",
+   "about": [
+    "sensex"
+   ]
+  },
+  {
+   "title": "Temasek’s Mapletree is said to have filed for Singapore IPO",
+   "url": "https://www.straitstimes.com/business/temaseks-mapletree-is-said-to-have-filed-for-singapore-ipo",
+   "publisher": "Straits Times",
+   "tier": "press",
+   "published": "2026-12-11T12:14:00.000Z",
+   "about": [
+    "straitstimes"
+   ]
   },
   {
    "title": "Hong Kong IPOs set to remain steady in 2027 as investors explore beyond AI sector: UBS",
@@ -7729,23 +7999,13 @@
    ]
   },
   {
-   "title": "European shares hit two-week low as energy and banks lead selloff",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNdl9MNEk4YTREZ3lyQUlWZnlrYTAzLVg1M1JXU0VXNk1yN1FUcE0tT1pLLUFCUGhnQmVucVhDNlJqWDBXbTVPQk9HRlRkajMtQzRkeVhDSWg2cWJFTUFlSjRpYmlvdThOcW9TTjJkUmJ0RE5famxOYTFQWGZMdHZ4eGJXcUpJS1VkTlV0S0tvZV9PaThBUG9ZOE9aMi1TTUlDQWxEaWJmNlNtdDRVTEQ5eFJtYmlVcUNXYzVTaGxR?oc=5",
-   "publisher": "Reuters",
-   "tier": "press",
-   "published": "2026-12-11T11:04:24.000Z",
+   "title": "Australia shares lower at close of trade; S&P/ASX 200 down 2.44%",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPLWpNUGJVeDFEYkl6Z2F1NlBpLTZYTTFxaTRxWTZZaEpCX1p3RFgwbGI1RjBJcWMwSUUzdEgyZ05EQkhQVUhscmh5UTl2QTl2NkZJTTNWUlpuYS1LeExGVHFqVWZyRV9xTGhZYXVrNUpoV0xscFU4eFQwTTFmczA1Nlk5eGE0RDB2RldiMERJT0paaXdiRFIxNW1FZ3BpVXp3bFdXejducm04TldLZHJrUlJWZGZ6UQ?oc=5",
+   "publisher": "Investing.com",
+   "tier": "data",
+   "published": "2026-12-11T11:18:35.000Z",
    "about": [
-    "eurostoxx50"
-   ]
-  },
-  {
-   "title": "Carney, Modi Forge Canada-India Trade, Defense Deals After Diplomatic Reset",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-11/carney-modi-forge-canada-india-trade-defense-deals-after-diplomatic-reset",
-   "publisher": "Bloomberg",
-   "tier": "press",
-   "published": "2026-12-11T11:00:00.000Z",
-   "about": [
-    "tsx"
+    "asx200"
    ]
   },
   {
@@ -7756,46 +8016,6 @@
    "published": "2026-12-11T10:48:20.000Z",
    "about": [
     "shanghai"
-   ]
-  },
-  {
-   "title": "Tech Rout Rolls On as Selling Sweeps Across Assets",
-   "url": "https://www.bloomberg.com/news/videos/2026-12-11/the-opening-trade-12-11-2026-video",
-   "publisher": "Bloomberg",
-   "tier": "press",
-   "published": "2026-12-11T10:45:26.000Z",
-   "about": [
-    "nasdaq"
-   ]
-  },
-  {
-   "title": "DAX P (^GDAXI) charts, data and news",
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5uR3ZiREx1YjdHalY5OGJYYnZMUnZWcGJuQld1QUtyelJ0SG41ZXRTR3l5SGVhREhocXY1NXhOdTBQZ1o5am93bjdrWWt5Y1VraTA5eUsxOA?oc=5",
-   "publisher": "Yahoo Finance",
-   "tier": "data",
-   "published": "2026-12-11T10:20:36.000Z",
-   "about": [
-    "dax"
-   ]
-  },
-  {
-   "title": "Japan's Nikkei tumbles nearly 4% as global AI stock rout deepens",
-   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPb1U2ODVtYzEtZWZDdmRmaURkdjJVMExwZ1I4bXlyaWxvTkVfX0MxU09QSDVveFVNT0s5ZGlISDhoamZjSnNsbF9XMVhxVGxLN2g1Y0k5a3E2Z3U0am1yeXlpUmxVblRJN2p5TldPUFlIS21CNUdoNy1TRUxadnh4d2ZEaXhUMHkzWjRoVm01Z2N0RElUcUNyVVRhRURSOU9zWDJhaEc0UTk1UkpkUTJIVVdJNkFxUmVIY0ZQdWlHOEx3TmpsSkN6NE1VajAzanJya3fSAdcBQVVfeXFMTURDTWJ4STQxYjlMdzZDLVhma1hlSWlJakxPZFdyUmlOV1ltb18zTWxtWnNEZGk5Rm1WUjY0Mm90RlBscXBIbXM4cl9GZDdESFo1dUUtdFh0bmQ3UW83Y3FsbjBTYUxJOUo0MHB1NWhjWDctai1hdXRYNWg3S2ZvbUZTbV95MnlIUVhXY0h5alQzcllWVW1xQ2hpc25nUnNHczlNRjhraExfZFFGaVMxN0VUcVU2Vkdfa1dJRWZVX0FFVU9oelJmRzVxZm1HUWFRaUdfTGxseEU?oc=5",
-   "publisher": "Economic Times",
-   "tier": "press",
-   "published": "2026-12-11T10:13:05.000Z",
-   "about": [
-    "nikkei"
-   ]
-  },
-  {
-   "title": "Nvidia leads stock market sell-off, wiping $1.9 trillion off Wall Street",
-   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQckNmRHB3c2p3YzNfdHg4Q2NWUVRXZml6MHg4dFRTMGxXYi1FQ1NNeHhWY2VLamx0ZUFua0lDalNjZGJuSFZKM1QzMXpXb2NXVWlxcktBRENrQl92N3RtQUVjM01kcGpKNF81Y0ozYUZ5d1RkRzRZRmo0cDN6TVFianNzRGZpRHJaeDRlbkNjcDJZSFRpb0o0Tzhwc0dsQTdJejkxbnJFYnNiRHJaQkNTUGphbnJVNkVjVmwtRDZfVXoySWI4Y2JjSkJjNFhTSjRtR2pjNXp5SVlsOHpM?oc=5",
-   "publisher": "Yahoo Finance",
-   "tier": "data",
-   "published": "2026-12-11T10:06:20.000Z",
-   "about": [
-    "sp500"
    ]
   },
   {
@@ -7821,36 +8041,6 @@
    ]
   },
   {
-   "title": "European Stocks Fall Most in Three Weeks on Mounting AI Fears",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNaVZSaWM3TUlZWUVUOVVVeTlNeUtkNXFPbzI5TFlNRmE2UTNHcTZPMjR6UE1QTWN5Q3hrODk1cERYTkRRUlFNd0NhQm52VnRSdmNya2NvdGpOcVYyOHA2NWtCOVR6QTkzTzB3ZEVLMHVnRlcwcEdkUS1iTERua2VkUUlZdWpOZzRsTjJKb1Y4eFkwWVVZWVFIUFVCRjJFRXAzend0dllHNUtDbnVvYU9qNkpn?oc=5",
-   "publisher": "Bloomberg",
-   "tier": "press",
-   "published": "2026-12-11T09:49:20.000Z",
-   "about": [
-    "eurostoxx50"
-   ]
-  },
-  {
-   "title": "Bessent’s market interventions fade as investors bet against ‘the house’",
-   "url": "https://www.ft.com/content/067c9b3f-f836-4c78-aaa9-69535b3f3ada?syn-25a6b1a6=1",
-   "publisher": "Financial Times",
-   "tier": "press",
-   "published": "2026-12-11T09:45:00.000Z",
-   "about": [
-    "nikkei"
-   ]
-  },
-  {
-   "title": "Treasury, Eurozone Bond Yields Fall to Multiweek Lows Amid Equity Selloff",
-   "url": "https://www.wsj.com/economy/long-dated-u-s-treasury-yields-hit-two-week-low-225cc53a?mod=rss_markets_main",
-   "publisher": "WSJ",
-   "tier": "press",
-   "published": "2026-12-11T09:39:00.000Z",
-   "about": [
-    "eurostoxx50"
-   ]
-  },
-  {
    "title": "European Stocks Fall to Near Two-Week Lows as AI Financing Concerns Pressure Technology Sector: DAX, CAC, FTSE100",
    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQaG5TenF1RVIzVWRkLW5OLWh6VEtQUXBYZ09fMmtTRzdid3FadkY2N1EtcGpVSWRWc2ZJNno5LW9xdjNuaTAyVG90czlTZ1F5SURkQWRoeEhoNkNEbThXYmFJTzhicnpWNWRTYVAzN1lyUmZUcnUtT1R4R0hfQ1hfSHdERHQ?oc=5",
    "publisher": "Yahoo Finance",
@@ -7859,46 +8049,6 @@
    "about": [
     "dax",
     "eurostoxx50"
-   ]
-  },
-  {
-   "title": "Nasdaq Futures Down as Stock Market Selloff Set to Continue",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNU2FIZUdBTm5CajdfWkxKSXRDT21nNzBVMmJ2bUQ4LUJuU0txZEVTNnB0ZjRGS3hXWDZ5b2tNY1hBRTAxM0Z2R0dtLWdXRGkxdDNaVkUyOGZxcS1uR0VaLTN3S0c0UzNHekpGX3NTeEgybXpab3Bsdm13Ym1xOEFJQmdPQ09yS2dOR3pNMXZSX1FKaC1qMnpiNFZsdDFWQ1RER3pZZVhB?oc=5",
-   "publisher": "WSJ",
-   "tier": "press",
-   "published": "2026-12-11T09:35:00.000Z",
-   "about": [
-    "nasdaq"
-   ]
-  },
-  {
-   "title": "HKEX launches consultation on merging GEM with main board",
-   "url": "https://www.scmp.com/business/banking-finance/article/3377746/hkex-launches-consultation-merging-gem-main-board",
-   "publisher": "SCMP",
-   "tier": "press",
-   "published": "2026-12-11T09:12:21.000Z",
-   "about": [
-    "hangseng"
-   ]
-  },
-  {
-   "title": "Top Nifty laggards of 2026: Infosys, HDFC Bank and 8 others that weighed on the index. See the full list",
-   "url": "https://economictimes.indiatimes.com/markets/stocks/news/top-nifty-laggards-of-2026-infosys-hdfc-bank-and-8-others-that-weighed-on-the-index-see-the-full-list/slideshow/136649745.cms",
-   "publisher": "Economic Times",
-   "tier": "press",
-   "published": "2026-12-11T08:56:55.000Z",
-   "about": [
-    "nifty50"
-   ]
-  },
-  {
-   "title": "Wall Street Wrap: Roblox And Ulta Win Analysts While Birkenstock, Adobe And Uber Face Doubts",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPQk91M3VmVEhGQU5NdEVGSm5HMi11V1lDNkdHMEMwbVItUFpobjRGTjZOZUJvTEh5cXN2bzZGMnE5UVFMdktzek9sdGdBa0FfS2FHaEJRTVhSdUtDejRNT2dYMU41azlWTnk1OUwtbFBwblZBZ1ViVDFiaEM3dnFWU29McE5rdGh1R004dXNWa21pWDExZ0NPZw?oc=5",
-   "publisher": "Yahoo Finance",
-   "tier": "data",
-   "published": "2026-12-11T08:50:45.000Z",
-   "about": [
-    "sp500"
    ]
   },
   {
@@ -7912,37 +8062,6 @@
    ]
   },
   {
-   "title": "Nifty 50 prediction: 28,000 or 30,000 in 2027? ICICIDirect, JPMorgan, Nomura, Goldman Sachs- What top brokerages expect?",
-   "url": "https://www.livemint.com/market/stock-market-news/nifty-50-prediction-28-000-or-30-000-in-2027-icicidirect-jpmorgan-nomura-goldman-sachs-what-top-brokerages-expect-11796976213246.html",
-   "publisher": "Mint",
-   "tier": "press",
-   "published": "2026-12-11T08:16:54.000Z",
-   "about": [
-    "nifty50"
-   ]
-  },
-  {
-   "title": "Asia’s stock markets plunge as AI, interest rate fears rattle investors",
-   "url": "https://www.aljazeera.com/economy/2026/12/11/asias-stock-markets-plunge-as-ai-interest-rate-fears-rattle-investors?traffic_source=rss",
-   "publisher": "Al Jazeera",
-   "tier": "press",
-   "published": "2026-12-11T07:59:56.000Z",
-   "about": [
-    "kospi",
-    "taiex"
-   ]
-  },
-  {
-   "title": "Japan stocks lower at close of trade; Nikkei 225 down 3.81%",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNdllWN3lYRVdGSzJXS1JJNHZWMWRzY2d1b0JtandfMDZYcktzdXp1VVRZMTBNSnRubU45Y25ZT3RXVmtNZ3R6Q1ZPckVLa0g2cmN1ci1nTjVpMTJ6R00wVWdRVmcyRGFQWHVBVHo3ME1qRUZKUHRGYTAxeFAtamxtSTJkazhSeGhkWnBVbWlPbXVNM3dsWlpwUll3QzhIWWIxMjdJZzVTdThWUEJSOXdPb19JWQ?oc=5",
-   "publisher": "Investing.com",
-   "tier": "data",
-   "published": "2026-12-11T07:29:06.000Z",
-   "about": [
-    "nikkei"
-   ]
-  },
-  {
    "title": "Caterpillar shares crash: How AI funding fears hit the Dow heavyweight",
    "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/caterpillar-shares-crash-how-ai-funding-fears-hit-the-dow-heavyweight/slideshow/136646194.cms",
    "publisher": "Economic Times",
@@ -7950,6 +8069,16 @@
    "published": "2026-12-11T06:50:00.000Z",
    "about": [
     "dow"
+   ]
+  },
+  {
+   "title": "+117%, +89%, +54% in 2026: AI’s ASX tech picks as market risks build",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUERxcmtlMGlhTnk1YjNxQm5GLWVoY1daNnZqbHRZYks2d1AtZjNMS2F5OVB1X1NKV1lYRTJYdVhjdUtjOGUtbFNhQV8tallMdnlUTXZpTG90SGUwSG45cWl4bHpMTVRwN1E4eG1YTzA4NGR5Mk1PUHpvRGZQcFhCZERjUUlEQ3VwTmgtdVFvb05fVzc5b2drYzN1YXRjYUFPbkJwMlluNmpKSlp4STZnYnMtekY?oc=5",
+   "publisher": "Investing.com",
+   "tier": "data",
+   "published": "2026-12-11T06:23:17.000Z",
+   "about": [
+    "asx200"
    ]
   },
   {
@@ -7963,16 +8092,6 @@
    ]
   },
   {
-   "title": "ICICI Direct picks 9 stocks for Nifty’s march towards 30,000 in 2027. Do you own any?",
-   "url": "https://economictimes.indiatimes.com/markets/stocks/news/icici-direct-picks-9-stocks-for-niftys-march-towards-30000-in-2027-do-you-own-any/slideshow/136645804.cms",
-   "publisher": "Economic Times",
-   "tier": "press",
-   "published": "2026-12-11T06:05:57.000Z",
-   "about": [
-    "nifty50"
-   ]
-  },
-  {
    "title": "NSE share price extends rally, gains 2%; up 52% from October low",
    "url": "https://www.business-standard.com/markets/news/nse-share-price-extends-rally-gains-2-up-52-from-october-low-126121000723_1.html",
    "publisher": "Business Standard",
@@ -7983,13 +8102,14 @@
    ]
   },
   {
-   "title": "Brazil raises $674 million in debut yuan bond issuance in China",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQbUxuT0tsdDhtbXZDaE1iRG1JWmp2MTFzeVl5SXFNMVFFNkxNaW1ETFptOWNhWUJrU1pfYlI0TG9kNkxLT2VQVlRkNnNWbUdpdGZZNmFONXJXbUhlbXdtNExuVjI1RXpuNVk0Qk92UWNIaHZoaGlUNW1ZVnZvUUJSdWRGSXpVNHdHMk13cW1TZ1NnVmx2akd6YWN4cW1IRk9IVUFhWmtWenBjODg?oc=5",
-   "publisher": "Reuters",
-   "tier": "press",
-   "published": "2026-12-11T04:37:43.000Z",
+   "title": "S&P/ASX 200 [XJO] (^AXJO) charts, data and news",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9xajNVMGcwRmptcHVTSWVpOV9VWDRzVWpTOXpiWHhyTE9wdXNmNWlJaHlXZmFPS0ZCZ2x2ZDgxZGlTbHFhWXRyOVd6RHZOcTJxcnV2bmNB?oc=5",
+   "publisher": "Yahoo Finance",
+   "tier": "data",
+   "published": "2026-12-11T03:43:36.000Z",
    "about": [
-    "bovespa"
+    "asx200",
+    "straitstimes"
    ]
   },
   {
@@ -8012,27 +8132,6 @@
    "about": [
     "nifty50",
     "sensex"
-   ]
-  },
-  {
-   "title": "Top stocks to watch today: Adani Green, Aditya Birla Capital, AU Small Finance Bank, Meesho, and 10 others in focus",
-   "url": "https://www.livemint.com/market/stock-market-news/top-stocks-to-watch-today-adani-green-aditya-birla-capital-au-small-finance-bank-meesho-and-10-others-in-focus-11796954939274.html",
-   "publisher": "Mint",
-   "tier": "press",
-   "published": "2026-12-11T02:33:28.000Z",
-   "about": [
-    "nifty50",
-    "sensex"
-   ]
-  },
-  {
-   "title": "Oyo parent PRISM allots ₹1,507 cr shares to anchor investors ahead of IPO",
-   "url": "https://www.business-standard.com/markets/ipo/oyo-parent-prism-allots-1-507-cr-shares-to-anchor-investors-ahead-of-ipo-126121100017_1.html",
-   "publisher": "Business Standard",
-   "tier": "press",
-   "published": "2026-12-11T02:30:42.000Z",
-   "about": [
-    "straitstimes"
    ]
   },
   {
@@ -8061,36 +8160,6 @@
    ]
   },
   {
-   "title": "Wall St tumbles as AI fears jolt tech, more rate hikes seen",
-   "url": "https://www.straitstimes.com/business/companies-markets/wall-st-tumbles-as-ai-fears-jolt-tech-more-rate-hikes-seen",
-   "publisher": "Straits Times",
-   "tier": "press",
-   "published": "2026-12-10T21:54:11.000Z",
-   "about": [
-    "dow"
-   ]
-  },
-  {
-   "title": "ChatGPT creator OpenAI loses second trademark opposition in Singapore",
-   "url": "https://www.straitstimes.com/business/chatgpt-creator-openai-loses-second-trademark-opposition-in-singapore",
-   "publisher": "Straits Times",
-   "tier": "press",
-   "published": "2026-12-10T21:00:00.000Z",
-   "about": [
-    "straitstimes"
-   ]
-  },
-  {
-   "title": "Nvidia’s China problem: A map through the indictments",
-   "url": "https://www.cnbc.com/2026/12/10/nvidias-china-problem.html",
-   "publisher": "CNBC",
-   "tier": "press",
-   "published": "2026-12-10T17:31:32.000Z",
-   "about": [
-    "straitstimes"
-   ]
-  },
-  {
    "title": "LONDON MARKET CLOSE: FTSE 100 slides as Fed tees up further rate hikes",
    "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPWnpERVROQ2l0c2s1MEFnd201V21NSk9INDZIUW8zelkwNXhaNGlYUmE4VGNRaGRvdkJIcGdyWnpQY1pldUJobWhlQThqVVp6eDdHYTE3bnFHT2hkUlk0bE8yWjhPNkNGTkVCbnNFQXkxeU5mLTlEam0tc0xLbm5JTjJrcy1IbU9yUEtmS0pjWGRXVUNRM2RhZE1pdEhWNzI2NHE1VEs1MTVzMHlWaEdJU0o1Vkh0dGd6dkRMaUczNnAxX3JnWTZxal9PMkwzRndMb1ZkUGVrLVpVMDRleFE?oc=5",
    "publisher": "Morningstar",
@@ -8098,26 +8167,6 @@
    "published": "2026-12-10T17:04:29.000Z",
    "about": [
     "ftse100"
-   ]
-  },
-  {
-   "title": "Brazil taps low Chinese interest rates with its first ‘panda bond’",
-   "url": "https://www.ft.com/content/8af6564e-9a66-47fb-a533-36185b43224b?syn-25a6b1a6=1",
-   "publisher": "Financial Times",
-   "tier": "press",
-   "published": "2026-12-10T16:23:50.000Z",
-   "about": [
-    "bovespa"
-   ]
-  },
-  {
-   "title": "Brazil Sells Its First Panda Bonds in Bid to Broaden Funding",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQeHNhSVg1bHdOaFJKR1ZrdldxUk5MSU1sV3JyOFF3WDhOWlJuQmFGUkxrckczWF95Z050aERQNVRzcE1QdlhZeWNiRzRLUmI4WmJVLThtSzdsSENGcXVIdHJNQUlOcmhxVUk3NVJ5ZWpibFJRSzVCU0Nael9tRWJ2X0MtQjN3UGk0am1DNjRkWlN5UEZNSnExM2VadE4xZ2N0VlUtdW1ZNFdfZ3NjZTEyNTBIV08?oc=5",
-   "publisher": "Bloomberg",
-   "tier": "press",
-   "published": "2026-12-10T16:10:15.000Z",
-   "about": [
-    "bovespa"
    ]
   },
   {
@@ -8131,6 +8180,16 @@
    ]
   },
   {
+   "title": "Taiwan says it is in contact with Nvidia over review of deliveries",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOUks4aVlmSkdGRjI2a2Y3ejl2cFVrLVRDVnh6OGhRYW5JVnlqWFg5eXhieDNlRHJfVGRXWkFONjFPWnBTYXF5T3h3Q0FpRVdtRGpYbDZNR3lRV1lMOTVncVNtbjRuZEhrRkZqRUh2RVM1MlU1aF8wUzluOHlyemRTSF95VjlOYVYyU3NsWmxiWXpoSWFhV1VacnQ1NENXZm8yRWxqWnNmX1BvV3hzQTdxUzhmaFNwZw?oc=5",
+   "publisher": "Reuters",
+   "tier": "press",
+   "published": "2026-12-10T11:07:39.000Z",
+   "about": [
+    "taiex"
+   ]
+  },
+  {
    "title": "Chinese AI champion DeepSeek said to target US$250 billion valuation in Shanghai IPO",
    "url": "https://www.scmp.com/tech/article/3377612/chinese-ai-champion-deepseek-said-target-us250-billion-valuation-shanghai-ipo",
    "publisher": "SCMP",
@@ -8138,66 +8197,6 @@
    "published": "2026-12-10T10:42:05.000Z",
    "about": [
     "shanghai"
-   ]
-  },
-  {
-   "title": "LONDON MARKET EARLY CALL: FTSE 100 seen flat after Fed rate hike",
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNaXIyd2lqeXpXRmhWZGo1aXRRdnRBeVRKTHVyZi1LRmhMcVlnVV9iSXlpcEJOZktINEdLN0lHQmQ1NzQyNnhCbkZHbkFuZFNnTk8zMXVYajlkQXd0OWxfTTBUb1U3MUJjUFNNZlprTi0xdVV4OGZYRlRGaXZiQ3dmS1VqdzQ4UjdSMmtMbEFncTlmaEJ4SDljUDczLUlLLXo0QndmY0cxQm9RQ0JjMHlLWk51Ql9YRFAxaGE5ZkQydDl6aU9KOUNFT25xblFDdVFSMG5mNDZR?oc=5",
-   "publisher": "Morningstar",
-   "tier": "data",
-   "published": "2026-12-10T07:26:21.000Z",
-   "about": [
-    "ftse100"
-   ]
-  },
-  {
-   "title": "Australian Shares Close Flat; NextDC Surges After Expressing Concern Over Competitor Influence",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxON3NXUFBXMUF3cHhIZ2R5NEF0aGZHbWJsQ2daUGp3bHJkMFFCR1VQV0lacWFrODIyXzI1RnQtamxxSDg2MG9YYUZfTm1qVUpwbWxqMGNLZ1pOMk1vblNIU3lrZUM5M0xvb2tzQ0lvNW9HTUw3UkRYZnpnLWZDYlYxbDd1M2F4UVBabkMyQQ?oc=5",
-   "publisher": "Yahoo Finance",
-   "tier": "data",
-   "published": "2026-12-10T05:33:00.000Z",
-   "about": [
-    "asx200"
-   ]
-  },
-  {
-   "title": "Correction: Australian Shares End Lower; Commonwealth Bank of Australia Appoints Group CFO",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOc29iZVNEZzI1T0I4VFZ2TUhxRlp3UGxmTi1JX2cxZlVIUFZhaEhlYkRQN0NVa1dRQks4V2xZb0tIQTRBVFpNUlNfcDZVOEdfN1NDMjVjMmxfeTdaT0pVMDdNbEFpdDdVU19qMXVWbmdYQVVBOEtaaFhxY3lWYzBWYjJCZUpWOEFnd01rUUlnZDQ?oc=5",
-   "publisher": "Yahoo Finance",
-   "tier": "data",
-   "published": "2026-12-10T01:40:00.000Z",
-   "about": [
-    "asx200"
-   ]
-  },
-  {
-   "title": "ASX Preview: Australian Shares to Rise as Investors Weigh Fed's Hawkish Outlook; Nextdc Slams Goodman-Digital Realty's 19.9% Stake Move",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPcTIwYTR6ajAwUnh0bHpNYi1pc24tekhoWDFqaWhlWUJvVW1ZLS1RMExTVFZxQVZmZnNDMmgwQlg0NnphSEtCc0w2ZUV5bFpXcFZiUHJfM05GR28yMHF0dHRUZ0pEbFVjdl9heXFWRmcyTEd4dmN0TWVvZkVQVFZBSzdiZlc1TFV4c3lN?oc=5",
-   "publisher": "Yahoo Finance",
-   "tier": "data",
-   "published": "2026-12-09T22:58:25.000Z",
-   "about": [
-    "asx200"
-   ]
-  },
-  {
-   "title": "TSX hits three-week high after interest rate hikes, led by tech and mining shares",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQUFZZWFJMU1QxUHZMVVBmbV9OaVo3TEl5X2wyV19Sbkt5Nzc4aXJxZ0MxSXFPUDhlN1BacGp1VUZfZk10TkYweUhiVlRNOXlDbHl1NWQ2d0d3eFFRT0Y0eG9UQjB6S012TmYyS1VFODZJVDlvLVJUSmVKSVNmTmdxS3B0d0hPeGtnZ2Z1VjdvVUNNRG1zRmFiWkxhU0RIb3d5bXRoRg?oc=5",
-   "publisher": "Reuters",
-   "tier": "press",
-   "published": "2026-12-09T21:31:32.000Z",
-   "about": [
-    "tsx"
-   ]
-  },
-  {
-   "title": "Mexico’s Inflation Ticks Up Ahead of Expected Banxico Rate Hold",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPWjc4MWd5bzhMRFZDQ0pueXVfNnQ0SWF0MVJwTVVGUW5iWi1NVFgwQktYdGt4TkRPOFJDUVhFYkFBZ29UTS1kSWh6NjdQeEw3UXd1QTE0SDJqMnRNNzM1LWlVdEQyeldaNF9WSjRIaHhQQVl2aGpJaTlKQ25QeTh0cTRrUWVzSFU2NXI3dy1rVkZvSTRFMnNBbG9wN09qRlMwS1MxdEZHd1pKZE51TE5hWDR0Z1A?oc=5",
-   "publisher": "Bloomberg",
-   "tier": "press",
-   "published": "2026-12-09T20:31:19.000Z",
-   "about": [
-    "ipc"
    ]
   }
  ],
@@ -8484,13 +8483,13 @@
   }
  ],
  "warnings": [
-  "6 news feed(s) could not be read this time: Euronews business (HTTP 406); Guardian business (HTTP 403); Google News: site:economist.com stock markets indices (no items); Google News: site:economist.com central bank inflation oil dollar (no items); Google News: Hang Seng China stocks PBOC (no items); Google News: Bovespa Brazil Mexico stocks (no items).",
-  "Dropped \"Asia-Pacific: chip-heavy markets plunge, India gains\": number(s) 200 not found in its cited evidence."
+  "4 news feed(s) could not be read this time: Guardian business (HTTP 403); Google News: site:economist.com stock markets indices (no items); Google News: tariffs trade war markets (HTTP 429); Google News: Bovespa Brazil Mexico stocks (no items).",
+  "The written analysis is from 2026-12-11 and is being refreshed; the numbers are current."
  ],
  "usage": {
   "headlines": 60,
-  "feedsOk": 49,
-  "feedsFailed": 6,
+  "feedsOk": 51,
+  "feedsFailed": 4,
   "inputTokens": 0,
   "outputTokens": 0
  }
