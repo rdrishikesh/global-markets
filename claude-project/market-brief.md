@@ -106,9 +106,10 @@ Prices are Yahoo Finance daily closes; macro figures are official releases. Stat
 
 ## Written analysis already produced (each item was checked against its sources)
 
-**Headline:** AI financing worries drove a global equity selloff: S&P 500 one-day -2.91%, Nikkei 225 -3.76%, KOSPI -5.36%, TAIEX -5.31%; Nifty 50 rose 0.79% as lower crude helped.
-- Company effect, Nvidia (down on sp500, nasdaq): Yahoo Finance said Nvidia led the sell-off, wiping $1.9 trillion off Wall Street; Bloomberg said its rally of $952 Billion faded and its crisis keeps tech stocks under water.
-- Company effect, Caterpillar (down on dow): Economic Times said Caterpillar plunged 7.8% on December 10, the Dow's worst performer, after Nscale paused a data-center build amid financing delays.
+**Headline:** AI-financing worries and a Fed hike left indices down on the week: S&P 500 -3.16% over 5d, TAIEX -10.13%, while Brent fell 6.00% on Friday and US tech selling paused.
+- Company effect, Nvidia (down on sp500, nasdaq): WSJ cited Nvidia alongside inflation and AI funding fears in a US stock slide; Bloomberg reported its rally fading as markets turn.
+- Company effect, Caterpillar (down on dow): Shares plunged 7.8% on December 10, the Dow's worst, after Nscale paused a compute campus build amid financing delays (Economic Times).
+- Company effect, DBS, UOB and OCBC (down on straitstimes): Straits Times reported all three Singapore banks' shares falling on Dec 11 after the Fed rate hike on Dec 9.
 
 ## Headlines collected today
 
@@ -176,7 +177,6 @@ Prices are Yahoo Finance daily closes; macro figures are official releases. Stat
 ## Data warnings
 
 - 5 news feed(s) could not be read this time: Euronews business (HTTP 406); Guardian business (HTTP 403); Google News: site:economist.com central bank inflation oil dollar (no items); Google News: Bovespa Brazil Mexico stocks (no items); Google News: week ahead markets calendar central bank earnings (HTTP 429).
-- The written analysis is from 2026-12-11 and is being refreshed; the numbers are current.
 
 ## How to use this file
 
