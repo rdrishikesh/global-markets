@@ -118,10 +118,10 @@ Prices are Yahoo Finance daily closes; macro figures are official releases. Stat
 
 ## Written analysis already produced (each item was checked against its sources)
 
-**Headline:** Wall Street fell on 2026-12-14 (S&P 500 1d -1.15%, VIX close 24.61) and Asia followed: Business Standard reported MSCI's Asia-Pacific index fell 1.4% as Oracle results failed to ease AI concerns.
-- Company effect, Nvidia (down on sp500, nasdaq): CNBC reported Nvidia shares fell 3.1%, their lowest close since May 2025; Business Standard said the decline dragged Wall Street lower. No index weight is given.
-- Company effect, Oracle (mixed on nasdaq, sp500): Euronews: Oracle's fiscal Q2 revenue and earnings beat forecasts yet AI concerns remained; Economic Times: cloud revenue jumped 80%. Notes give no index effect.
-- Company effect, Macquarie Technology Group (up on asx200): Yahoo Finance Australia reported its shares surged after a deal with Anthropic while Australian shares closed lower. No index weight is given.
+**Headline:** US equities wavered on Tuesday: the S&P 500 closed 6950.80 (-0.48%) with Oracle's rally offset by financial and healthcare losses, while the VIX stood at 24.44 and Fed rate-rise bets lifted the dollar.
+- Company effect, Oracle (up on sp500, nasdaq): Economic Times said Oracle rallied 9.4% on an upbeat outlook and $42 billion in contracts with Google and Meta; WSJ said it lifted Nasdaq.
+- Company effect, Nvidia (down on sp500, nasdaq): Economic Times said Nvidia fell amid doubts about AI investment returns; Business Standard said its 3.1% decline dragged Wall Street lower overnight.
+- Company effect, Tesla (up on sp500, nasdaq): CNBC said Tesla shares rose after EU countries voted in favor of its assisted driving system; Euronews said it is cleared in all 27 EU countries.
 
 ## Headlines collected today
 
@@ -189,7 +189,6 @@ Prices are Yahoo Finance daily closes; macro figures are official releases. Stat
 ## Data warnings
 
 - 6 news feed(s) could not be read this time: Guardian business (HTTP 403); Google News: site:barrons.com stock markets indices (HTTP 429); Google News: site:economist.com stock markets indices (no items); Google News: site:economist.com central bank inflation oil dollar (no items); Google News: European shares STOXX DAX FTSE ECB (HTTP 429); Google News: Bovespa Brazil Mexico stocks (no items).
-- The written analysis is from 2026-12-15 and is being refreshed; the numbers are current.
 
 ## How to use this file
 
