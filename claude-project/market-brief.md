@@ -118,10 +118,10 @@ Prices are Yahoo Finance daily closes; macro figures are official releases. Stat
 
 ## Written analysis already produced (each item was checked against its sources)
 
-**Headline:** AI-financing worries and a Fed hike left indices down on the week: S&P 500 -3.16% over 5d, TAIEX -10.13%, while Brent fell 6.00% on Friday and US tech selling paused.
-- Company effect, Nvidia (down on sp500, nasdaq): WSJ cited Nvidia alongside inflation and AI funding fears in a US stock slide; Bloomberg reported its rally fading as markets turn.
-- Company effect, Caterpillar (down on dow): Shares plunged 7.8% on December 10, the Dow's worst, after Nscale paused a compute campus build amid financing delays (Economic Times).
-- Company effect, DBS, UOB and OCBC (down on straitstimes): Straits Times reported all three Singapore banks' shares falling on Dec 11 after the Fed rate hike on Dec 9.
+**Headline:** Wall Street fell on 2026-12-14 (S&P 500 1d -1.15%, VIX close 24.61) and Asia followed: Business Standard reported MSCI's Asia-Pacific index fell 1.4% as Oracle results failed to ease AI concerns.
+- Company effect, Nvidia (down on sp500, nasdaq): CNBC reported Nvidia shares fell 3.1%, their lowest close since May 2025; Business Standard said the decline dragged Wall Street lower. No index weight is given.
+- Company effect, Oracle (mixed on nasdaq, sp500): Euronews: Oracle's fiscal Q2 revenue and earnings beat forecasts yet AI concerns remained; Economic Times: cloud revenue jumped 80%. Notes give no index effect.
+- Company effect, Macquarie Technology Group (up on asx200): Yahoo Finance Australia reported its shares surged after a deal with Anthropic while Australian shares closed lower. No index weight is given.
 
 ## Headlines collected today
 
@@ -189,7 +189,7 @@ Prices are Yahoo Finance daily closes; macro figures are official releases. Stat
 ## Data warnings
 
 - 5 news feed(s) could not be read this time: Federal Reserve press releases (HTTP 404); Guardian business (HTTP 403); Google News: site:economist.com stock markets indices (no items); Google News: site:economist.com central bank inflation oil dollar (no items); Google News: Bovespa Brazil Mexico stocks (no items).
-- The written analysis is from 2026-12-14 and is being refreshed; the numbers are current.
+- Dropped "Asia-Pacific: chip-heavy markets lead the declines": number(s) 200 not found in its cited evidence.
 
 ## How to use this file
 
