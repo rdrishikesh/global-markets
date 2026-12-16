@@ -118,12 +118,9 @@ Prices are Yahoo Finance daily closes; macro figures are official releases. Stat
 
 ## Written analysis already produced (each item was checked against its sources)
 
-**Headline:** AI and rate worries weigh on equities: CNBC reported the Dow and Nasdaq erased 2026 gains, soft eurozone PMI hit the euro, and the dollar index is at its 52-week high.
-- Company effect, Nvidia (down on sp500, nasdaq): FT reported about $2.9tn of market value lost since October's record high amid AI hardware and US-China competition concerns; Euronews reported a further 3.6% fall on Tuesday.
-- Company effect, Oracle (mixed on nasdaq, eurostoxx50, dax): WSJ said Oracle results renewed AI spending concerns in European stocks; Mint reported the shares then rebounding 9.86% to $108.32 on 12-15.
-- Company effect, ICICI Bank (down on nifty50, sensex): Business Standard named it among top Sensex losers on 12-16, with banking and IT the main index drags.
-- Company effect, Infosys (down on nifty50, sensex): Business Standard named it among top Sensex losers on 12-16, with banking and IT the main index drags.
-- Company effect, State Bank of India (down on nifty50, sensex): Business Standard named it among top Sensex losers on 12-16 as banking and IT dragged.
+**Headline:** US chip-led rebound (S&P 500 1.30%, Nasdaq 1.65%) contrasts with European losses (DAX -1.27%, CAC 40 -1.37%) as the dollar hits new highs on hawkish Fed projections.
+- Company effect, Micron Technology (up on sp500, nasdaq): Shares rose 7.6% after announcing about $8.5 billion in Apple memory purchases (Mint), aiding the chip rebound.
+- Company effect, Nvidia (up on sp500, nasdaq): Rebounded with other chip names; FT reported it nearing a $17bn chip sale to Anthropic.
 
 ## Headlines collected today
 
@@ -191,7 +188,6 @@ Prices are Yahoo Finance daily closes; macro figures are official releases. Stat
 ## Data warnings
 
 - 5 news feed(s) could not be read this time: Euronews business (HTTP 406); Guardian business (HTTP 403); Google News: site:economist.com stock markets indices (no items); Google News: site:economist.com central bank inflation oil dollar (no items); Google News: Bovespa Brazil Mexico stocks (no items).
-- The written analysis is from 2026-12-16 and is being refreshed; the numbers are current.
 
 ## How to use this file
 
