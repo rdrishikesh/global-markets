@@ -94,13 +94,11 @@ Prices are Yahoo Finance daily closes; macro figures are official releases. Stat
 
 ## Written analysis already produced (each item was checked against its sources)
 
-**Headline:** Tech-led rebound lifts the S&P 500 1.17% and Asian chip markets, while Europe closed lower ahead of ECB and Bank of England decisions and the dollar index sits at 106.49.
-- Company effect, AMD (up on sp500, nasdaq): Mint reported AMD led AI-stock gains, surging 9.3%.
-- Company effect, Micron Technology (up on sp500, nasdaq): Mint reported Micron up 7.9% on an Apple deal.
-- Company effect, Oracle (up on sp500): Nasdaq reported Oracle up nearly 4% as AI cloud demand accelerates.
-- Company effect, SK Hynix (up on kospi): Economic Times reported SK Hynix and Samsung leading the KOSPI climb.
-- Company effect, Samsung Electronics (up on kospi): Economic Times reported Samsung among the leaders of the KOSPI climb.
-- Company effect, Stellantis (down on ftsemib): Euronews reported shares down 9% after a report of delayed supplier payments following production stops.
+**Headline:** AI and chip shares led a sharp US rebound (Nasdaq Composite 3.64%, S&P 500 2.77%) on a day of ECB and Taiwan rate hikes, a BoE hold and tanker attacks that lifted oil.
+- Company effect, Nvidia (up on nasdaq, sp500): Mint reported Nvidia surging 10% as AI-linked stocks extended the rally; the FT said it led the Nasdaq higher.
+- Company effect, Moderna (up on sp500, nasdaq): Economic Times reported Moderna jumped on positive cancer news; CNBC reported early bladder cancer trial signs for its vaccine with Merck.
+- Company effect, Stellantis (down on ftsemib): Euronews reported on the 16th that shares slumped 9% after a report of supplier payments delayed to 2027 following production stoppages.
+- Company effect, DBS (down on straitstimes): The Straits Times reported DBS fell under $60 a share, with all three local banks closing lower.
 
 ## Headlines collected today
 
@@ -168,7 +166,6 @@ Prices are Yahoo Finance daily closes; macro figures are official releases. Stat
 ## Data warnings
 
 - 2 news feed(s) could not be read this time: Guardian business (HTTP 403); Google News: site:economist.com central bank inflation oil dollar (no items).
-- The written analysis is from 2026-12-17 and is being refreshed; the numbers are current.
 
 ## How to use this file
 
