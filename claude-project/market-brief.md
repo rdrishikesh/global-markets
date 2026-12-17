@@ -106,9 +106,13 @@ Prices are Yahoo Finance daily closes; macro figures are official releases. Stat
 
 ## Written analysis already produced (each item was checked against its sources)
 
-**Headline:** US chip-led rebound (S&P 500 1.30%, Nasdaq 1.65%) contrasts with European losses (DAX -1.27%, CAC 40 -1.37%) as the dollar hits new highs on hawkish Fed projections.
-- Company effect, Micron Technology (up on sp500, nasdaq): Shares rose 7.6% after announcing about $8.5 billion in Apple memory purchases (Mint), aiding the chip rebound.
-- Company effect, Nvidia (up on sp500, nasdaq): Rebounded with other chip names; FT reported it nearing a $17bn chip sale to Anthropic.
+**Headline:** Tech-led rebound lifts the S&P 500 1.17% and Asian chip markets, while Europe closed lower ahead of ECB and Bank of England decisions and the dollar index sits at 106.49.
+- Company effect, AMD (up on sp500, nasdaq): Mint reported AMD led AI-stock gains, surging 9.3%.
+- Company effect, Micron Technology (up on sp500, nasdaq): Mint reported Micron up 7.9% on an Apple deal.
+- Company effect, Oracle (up on sp500): Nasdaq reported Oracle up nearly 4% as AI cloud demand accelerates.
+- Company effect, SK Hynix (up on kospi): Economic Times reported SK Hynix and Samsung leading the KOSPI climb.
+- Company effect, Samsung Electronics (up on kospi): Economic Times reported Samsung among the leaders of the KOSPI climb.
+- Company effect, Stellantis (down on ftsemib): Euronews reported shares down 9% after a report of delayed supplier payments following production stops.
 
 ## Headlines collected today
 
@@ -176,7 +180,6 @@ Prices are Yahoo Finance daily closes; macro figures are official releases. Stat
 ## Data warnings
 
 - 3 news feed(s) could not be read this time: Guardian business (HTTP 403); Google News: site:economist.com stock markets indices (no items); Google News: site:economist.com central bank inflation oil dollar (no items).
-- The written analysis is from 2026-12-16 and is being refreshed; the numbers are current.
 
 ## How to use this file
 
