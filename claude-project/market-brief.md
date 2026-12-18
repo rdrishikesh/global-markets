@@ -118,11 +118,10 @@ Prices are Yahoo Finance daily closes; macro figures are official releases. Stat
 
 ## Written analysis already produced (each item was checked against its sources)
 
-**Headline:** AI and chip shares led a sharp US rebound (Nasdaq Composite 3.64%, S&P 500 2.77%) on a day of ECB and Taiwan rate hikes, a BoE hold and tanker attacks that lifted oil.
-- Company effect, Nvidia (up on nasdaq, sp500): Mint reported Nvidia surging 10% as AI-linked stocks extended the rally; the FT said it led the Nasdaq higher.
-- Company effect, Moderna (up on sp500, nasdaq): Economic Times reported Moderna jumped on positive cancer news; CNBC reported early bladder cancer trial signs for its vaccine with Merck.
-- Company effect, Stellantis (down on ftsemib): Euronews reported on the 16th that shares slumped 9% after a report of supplier payments delayed to 2027 following production stoppages.
-- Company effect, DBS (down on straitstimes): The Straits Times reported DBS fell under $60 a share, with all three local banks closing lower.
+**Headline:** Nasdaq rose 4.14% and the S&P 500 3.19% on 2026-12-17 as AI-linked shares rallied (Reuters); the Nikkei closed 4.22% higher on 2026-12-18.
+- Company effect, Nvidia (up on nasdaq, sp500): Straits Times reported Nvidia shares surged about 12%, its biggest daily percentage gain since Nov 23, as it led the AI rally.
+- Company effect, Micron (down on nifty50, sensex): Mint reported Micron's weaker revenue outlook tempered sentiment for Indian stocks, while CNBC reported its shares lost more than 6% after hours.
+- Company effect, Stellantis (down on ftsemib): Euronews reported Stellantis slumped 9% in Milan after supplier payment delays following production stops.
 
 ## Headlines collected today
 
@@ -190,7 +189,6 @@ Prices are Yahoo Finance daily closes; macro figures are official releases. Stat
 ## Data warnings
 
 - 1 news feed(s) could not be read this time: Guardian business (HTTP 403).
-- The written analysis is from 2026-12-17 and is being refreshed; the numbers are current.
 
 ## How to use this file
 
