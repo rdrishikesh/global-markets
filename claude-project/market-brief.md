@@ -106,10 +106,8 @@ Prices are Yahoo Finance daily closes; macro figures are official releases. Stat
 
 ## Written analysis already produced (each item was checked against its sources)
 
-**Headline:** Nasdaq rose 4.14% and the S&P 500 3.19% on 2026-12-17 as AI-linked shares rallied (Reuters); the Nikkei closed 4.22% higher on 2026-12-18.
-- Company effect, Nvidia (up on nasdaq, sp500): Straits Times reported Nvidia shares surged about 12%, its biggest daily percentage gain since Nov 23, as it led the AI rally.
-- Company effect, Micron (down on nifty50, sensex): Mint reported Micron's weaker revenue outlook tempered sentiment for Indian stocks, while CNBC reported its shares lost more than 6% after hours.
-- Company effect, Stellantis (down on ftsemib): Euronews reported Stellantis slumped 9% in Milan after supplier payment delays following production stops.
+**Headline:** S&P 500 closed at 7290.76 (1d 1.31%) as Bloomberg reported US stocks rose a third day, looking past Micron's outlook; VIX closed at 18.32 and the US 10-year yield at 4.98.
+- Company effect, Micron Technology (down on nasdaq, sp500): Micron's second-quarter outlook disappointed despite beats; Mint said the sell-off spread to Nvidia, AMD and Seagate, though Bloomberg said US stocks still rose as traders looked past it.
 
 ## Headlines collected today
 
@@ -177,7 +175,7 @@ Prices are Yahoo Finance daily closes; macro figures are official releases. Stat
 ## Data warnings
 
 - 2 news feed(s) could not be read this time: Euronews business (HTTP 406); Guardian business (HTTP 403).
-- The written analysis is from 2026-12-18 and is being refreshed; the numbers are current.
+- Dropped "Asia-Pacific: BoJ hikes; China and Singapore under pressure": number(s) 4.08 not found in its cited evidence.
 
 ## How to use this file
 
