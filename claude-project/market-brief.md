@@ -82,10 +82,10 @@ Prices are Yahoo Finance daily closes; macro figures are official releases. Stat
 
 ## Written analysis already produced (each item was checked against its sources)
 
-**Headline:** US indices rose a third day (S&P 500 1.46%, Nasdaq 1.92% on 18 Dec) as VIX fell to 17.39, though Micron weighed on chips; the dollar index firmed to 106.44 with US 10-year yields at 4.98.
-- Company effect, Micron (down on sp500, nasdaq): Economic Times reported Micron demand concerns dragged semiconductor shares lower, despite record results reported by Nasdaq.
-- Company effect, Anthropic (up on nasdaq): Shares jumped 12%, taking market value above $2 trillion ahead of Nasdaq 100 inclusion (Mint).
-- Company effect, Nike (down on sp500, dow): Economic Times reported Nike declined; Bloomberg reported a hiring freeze and travel cuts to offset weak sales.
+**Headline:** WSJ reported US stocks extended a modest rally (S&P 500 0.49% to 7337.15) while CNBC said the 10-year Treasury yield retook 5% (5.01%) and gold fell 1.17%.
+- Company effect, Nvidia (mixed on sp500, nasdaq): Notes tie Nvidia to a CEO controversy, chip export control legislation and a shareholder push for boardroom changes.
+- Company effect, Anthropic (down on nasdaq): Bloomberg reported Anthropic fell sharply on its Nasdaq 100 debut as investors took gains after a six-day, 33% rally.
+- Company effect, Micron (down on sp500, nasdaq): Economic Times said Micron's demand concerns dragged semiconductor shares lower on Friday, stalling the chip rally.
 
 ## Headlines collected today
 
@@ -153,7 +153,7 @@ Prices are Yahoo Finance daily closes; macro figures are official releases. Stat
 ## Data warnings
 
 - 3 news feed(s) could not be read this time: Euronews business (HTTP 406); Guardian business (HTTP 403); Google News: site:economist.com central bank inflation oil dollar (no items).
-- The written analysis is from 2026-12-21 and is being refreshed; the numbers are current.
+- Dropped "Nvidia": number(s) 0.32, 13.87 not found in its cited evidence.
 
 ## How to use this file
 
