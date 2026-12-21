@@ -118,8 +118,10 @@ Prices are Yahoo Finance daily closes; macro figures are official releases. Stat
 
 ## Written analysis already produced (each item was checked against its sources)
 
-**Headline:** S&P 500 closed at 7290.76 (1d 1.31%) as Bloomberg reported US stocks rose a third day, looking past Micron's outlook; VIX closed at 18.32 and the US 10-year yield at 4.98.
-- Company effect, Micron Technology (down on nasdaq, sp500): Micron's second-quarter outlook disappointed despite beats; Mint said the sell-off spread to Nvidia, AMD and Seagate, though Bloomberg said US stocks still rose as traders looked past it.
+**Headline:** US indices rose a third day (S&P 500 1.46%, Nasdaq 1.92% on 18 Dec) as VIX fell to 17.39, though Micron weighed on chips; the dollar index firmed to 106.44 with US 10-year yields at 4.98.
+- Company effect, Micron (down on sp500, nasdaq): Economic Times reported Micron demand concerns dragged semiconductor shares lower, despite record results reported by Nasdaq.
+- Company effect, Anthropic (up on nasdaq): Shares jumped 12%, taking market value above $2 trillion ahead of Nasdaq 100 inclusion (Mint).
+- Company effect, Nike (down on sp500, dow): Economic Times reported Nike declined; Bloomberg reported a hiring freeze and travel cuts to offset weak sales.
 
 ## Headlines collected today
 
@@ -187,7 +189,6 @@ Prices are Yahoo Finance daily closes; macro figures are official releases. Stat
 ## Data warnings
 
 - 2 news feed(s) could not be read this time: Euronews business (HTTP 406); Guardian business (HTTP 403).
-- The written analysis is from 2026-12-18 and is being refreshed; the numbers are current.
 
 ## How to use this file
 
