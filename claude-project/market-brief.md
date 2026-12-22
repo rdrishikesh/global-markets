@@ -118,10 +118,12 @@ Prices are Yahoo Finance daily closes; macro figures are official releases. Stat
 
 ## Written analysis already produced (each item was checked against its sources)
 
-**Headline:** WSJ reported US stocks extended a modest rally (S&P 500 0.49% to 7337.15) while CNBC said the 10-year Treasury yield retook 5% (5.01%) and gold fell 1.17%.
-- Company effect, Nvidia (mixed on sp500, nasdaq): Notes tie Nvidia to a CEO controversy, chip export control legislation and a shareholder push for boardroom changes.
-- Company effect, Anthropic (down on nasdaq): Bloomberg reported Anthropic fell sharply on its Nasdaq 100 debut as investors took gains after a six-day, 33% rally.
-- Company effect, Micron (down on sp500, nasdaq): Economic Times said Micron's demand concerns dragged semiconductor shares lower on Friday, stalling the chip rally.
+**Headline:** Wall St closed higher for a fourth straight day (S&P 500 7349.16, 1d 0.66%) as tech bounced, while Asian shares drifted on US chip curbs and Fed hike bets kept the 10-year yield at 5.01.
+- Company effect, Nvidia (mixed on sp500, nasdaq): Mint reported Nvidia edged higher as AI stocks rallied. CNBC reported the House passed AI chip export bills amid the Nvidia scandal, and Economic Times said investors are pressing for board accountability.
+- Company effect, Anthropic (down on nasdaq): Mint reported Anthropic stock plunged 4% while other AI names rallied; Economic Times said it slid after its Nasdaq 100 entry as investors questioned AI returns.
+- Company effect, Alphabet (up on sp500, nasdaq): Reuters said Alphabet helped Wall St close higher for a fourth day; Mint reported its stock gained nearly 4%.
+- Company effect, Meta (up on sp500, nasdaq): Reuters said Meta helped Wall St close higher for a fourth day; Mint reported its stock rose 2.7%.
+- Company effect, Microsoft (up on sp500, nasdaq, dow): Mint reported Microsoft stock climbed 2.4% on renewed investor interest in AI-linked companies.
 
 ## Headlines collected today
 
@@ -189,7 +191,6 @@ Prices are Yahoo Finance daily closes; macro figures are official releases. Stat
 ## Data warnings
 
 - 3 news feed(s) could not be read this time: Euronews business (HTTP 406); Guardian business (HTTP 403); Google News: site:economist.com central bank inflation oil dollar (no items).
-- The written analysis is from 2026-12-21 and is being refreshed; the numbers are current.
 
 ## How to use this file
 
