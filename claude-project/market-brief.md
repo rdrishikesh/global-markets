@@ -118,12 +118,10 @@ Prices are Yahoo Finance daily closes; macro figures are official releases. Stat
 
 ## Written analysis already produced (each item was checked against its sources)
 
-**Headline:** House-passed chip export curbs (CNBC, FT) hit AI stocks: Nasdaq Composite -1.70% and S&P 500 -0.87%, snapping a four-day advance (Bloomberg), with the US 10-year yield at 5.01.
-- Company effect, Nvidia (down on sp500, nasdaq): Mint reported Nvidia dropped 5.3% as chip export curbs triggered an AI selloff; CNBC reported S&P cut its credit rating over potential export-control violations and executive oversight.
-- Company effect, AMD (down on sp500, nasdaq): Mint's headline says AMD dropped 8% as the House-passed chip export curbs triggered an AI stock selloff.
-- Company effect, Broadcom (down on sp500, nasdaq): Economic Times said Nvidia, AMD and Broadcom led semiconductor losses, dragging the Nasdaq lower.
-- Company effect, ASML (down on eurostoxx50): ASML warned the US legislation could limit its ability to service chipmaking tools in China, worsen chip shortages and spur Chinese alternatives (CNBC).
-- Company effect, Alphabet (up on sp500): Yahoo Finance headline says Alphabet is up 10.5% in 4 days on Gemini Helium; Straits Times said Alphabet and Meta helped Monday's fourth straight S&P 500 gain.
+**Headline:** Wall Street fell on chip-export curbs and an Nvidia downgrade (Reuters); the Nasdaq Composite shed 1.08% while Brent sat near $93.42 after Trump said 'no immediate plan' on Iran (Business Standard).
+- Company effect, Nvidia (down on sp500, nasdaq): Reuters tied the S&P 500 and Nasdaq declines to chip-export curbs and an Nvidia downgrade; Mint listed Nvidia -5.3%.
+- Company effect, AMD (down on nasdaq): Mint reported AMD fell 8%.
+- Company effect, Broadcom (down on nasdaq): Mint reported Broadcom declined 5.2%.
 
 ## Headlines collected today
 
@@ -191,7 +189,6 @@ Prices are Yahoo Finance daily closes; macro figures are official releases. Stat
 ## Data warnings
 
 - 2 news feed(s) could not be read this time: Guardian business (HTTP 403); Google News: site:economist.com central bank inflation oil dollar (no items).
-- The written analysis is from 2026-12-22 and is being refreshed; the numbers are current.
 
 ## How to use this file
 
