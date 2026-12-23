@@ -118,10 +118,8 @@ Prices are Yahoo Finance daily closes; macro figures are official releases. Stat
 
 ## Written analysis already produced (each item was checked against its sources)
 
-**Headline:** Wall Street fell on chip-export curbs and an Nvidia downgrade (Reuters); the Nasdaq Composite shed 1.08% while Brent sat near $93.42 after Trump said 'no immediate plan' on Iran (Business Standard).
-- Company effect, Nvidia (down on sp500, nasdaq): Reuters tied the S&P 500 and Nasdaq declines to chip-export curbs and an Nvidia downgrade; Mint listed Nvidia -5.3%.
-- Company effect, AMD (down on nasdaq): Mint reported AMD fell 8%.
-- Company effect, Broadcom (down on nasdaq): Mint reported Broadcom declined 5.2%.
+**Headline:** Hotter-than-expected US PCE lifted the 10-year Treasury yield above 5.03% and Nasdaq Composite closed -0.66%, while Brent fell -5.48% and Euro Stoxx 50 gained 1.32%.
+- Company effect, AMD (down on nasdaq): Mint reported AMD stock dropped 6% but is still up 113% YTD; AMD shares are listed on the Nasdaq.
 
 ## Headlines collected today
 
@@ -189,7 +187,7 @@ Prices are Yahoo Finance daily closes; macro figures are official releases. Stat
 ## Data warnings
 
 - 4 news feed(s) could not be read this time: Guardian business (HTTP 403); Google News: site:economist.com stock markets indices (no items); Google News: site:economist.com central bank inflation oil dollar (no items); Business Standard markets (fetch failed).
-- The written analysis is from 2026-12-23 and is being refreshed; the numbers are current.
+- Dropped "Nvidia": number(s) 3.50 not found in its cited evidence.
 
 ## How to use this file
 
