@@ -118,8 +118,13 @@ Prices are Yahoo Finance daily closes; macro figures are official releases. Stat
 
 ## Written analysis already produced (each item was checked against its sources)
 
-**Headline:** Hotter-than-expected US PCE lifted the 10-year Treasury yield above 5.03% and Nasdaq Composite closed -0.66%, while Brent fell -5.48% and Euro Stoxx 50 gained 1.32%.
-- Company effect, AMD (down on nasdaq): Mint reported AMD stock dropped 6% but is still up 113% YTD; AMD shares are listed on the Nasdaq.
+**Headline:** Wall Street rose on a chip-led tech rebound (S&P 500 1d 0.82%) and Asia gained on the US-China truce extension, while hot inflation keeps Fed rate-hike bets and Treasury yields in focus.
+- Company effect, Nvidia (up on sp500, nasdaq): Wall St ended higher led by Nvidia and chipmakers (Economic Times); Mint reported Nvidia shares surged 4.36%.
+- Company effect, Broadcom (up on sp500, nasdaq): Mint reported Broadcom gained 2.75% in the AI-linked rebound.
+- Company effect, Imperial Brands (up on ftse100): Reuters reported Imperial Brands surged as Altria and Japan Tobacco lifted their bid to $38 billion with a 'final' offer.
+- Company effect, ASML (down on eurostoxx50): ASML plans a lobbying push against a US AI chip bill (CNBC). The notes do not say how its shares moved or link the two.
+- Company effect, SK Hynix (mixed on kospi): SK Hynix said it will invest US$10 billion in AI and semiconductors (Straits Times).
+- Company effect, Toyota (mixed on nikkei): Investing.com reported Toyota and Nissan are in talks on engine cooperation.
 
 ## Headlines collected today
 
@@ -187,7 +192,6 @@ Prices are Yahoo Finance daily closes; macro figures are official releases. Stat
 ## Data warnings
 
 - 4 news feed(s) could not be read this time: Euronews business (HTTP 406); Guardian business (HTTP 403); Google News: site:economist.com central bank inflation oil dollar (no items); Google News: site:economist.com stock markets indices (no items).
-- The written analysis is from 2026-12-23 and is being refreshed; the numbers are current.
 
 ## How to use this file
 
