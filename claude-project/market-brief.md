@@ -118,13 +118,8 @@ Prices are Yahoo Finance daily closes; macro figures are official releases. Stat
 
 ## Written analysis already produced (each item was checked against its sources)
 
-**Headline:** Wall Street rose on a chip-led tech rebound (S&P 500 1d 0.82%) and Asia gained on the US-China truce extension, while hot inflation keeps Fed rate-hike bets and Treasury yields in focus.
-- Company effect, Nvidia (up on sp500, nasdaq): Wall St ended higher led by Nvidia and chipmakers (Economic Times); Mint reported Nvidia shares surged 4.36%.
-- Company effect, Broadcom (up on sp500, nasdaq): Mint reported Broadcom gained 2.75% in the AI-linked rebound.
-- Company effect, Imperial Brands (up on ftse100): Reuters reported Imperial Brands surged as Altria and Japan Tobacco lifted their bid to $38 billion with a 'final' offer.
-- Company effect, ASML (down on eurostoxx50): ASML plans a lobbying push against a US AI chip bill (CNBC). The notes do not say how its shares moved or link the two.
-- Company effect, SK Hynix (mixed on kospi): SK Hynix said it will invest US$10 billion in AI and semiconductors (Straits Times).
-- Company effect, Toyota (mixed on nikkei): Investing.com reported Toyota and Nissan are in talks on engine cooperation.
+**Headline:** Reuters and WSJ reported a US-China trade truce extension; the S&P 500 closed up 0.73% (1d) and the Dow 0.84%, while the Sensex fell 0.99% and the Nifty 50 fell 0.96%.
+- Company effect, Imperial Brands (up on ftse100): WSJ reported Imperial Brands shares rose 5% and topped FTSE 100 risers after saying it was prepared to recommend Altria and Japan Tobacco's latest proposal, should a formal offer be made.
 
 ## Headlines collected today
 
@@ -192,7 +187,6 @@ Prices are Yahoo Finance daily closes; macro figures are official releases. Stat
 ## Data warnings
 
 - 3 news feed(s) could not be read this time: Guardian business (HTTP 403); Google News: site:economist.com stock markets indices (no items); Google News: site:economist.com central bank inflation oil dollar (no items).
-- The written analysis is from 2026-12-24 and is being refreshed; the numbers are current.
 
 ## How to use this file
 
