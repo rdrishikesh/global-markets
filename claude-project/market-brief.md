@@ -118,7 +118,9 @@ Prices are Yahoo Finance daily closes; macro figures are official releases. Stat
 
 ## Written analysis already produced (each item was checked against its sources)
 
-**Headline:** S&P 500 closed at 7430.93 on 2026-12-24 (1d 0.71%) as Reuters and Economic Times reported gains on US-China trade truce optimism and megacap strength.
+**Headline:** US stocks closed Christmas Eve higher on an extended US-China trade truce and megacap gains (S&P 500 1d 0.71%, VIX 14.82), while Nifty 50 fell 0.96% on tighter-US-policy and oil worries, per Economic Times and Business Standard.
+- Company effect, Imperial Brands (up on ftse100): Imperial Brands shares rose 5% to top the FTSE 100 risers after it said it was prepared to recommend Altria and Japan Tobacco's latest proposal, should a formal offer be made (WSJ).
+- Company effect, Advantest, Tokyo Electron, SoftBank Group (down on nikkei): Economic Times reported Advantest, Tokyo Electron and SoftBank Group together subtracted 196 points from the Nikkei on Friday, more than its 161-point decline, as chip shares mirrored US losses.
 
 ## Headlines collected today
 
@@ -186,7 +188,6 @@ Prices are Yahoo Finance daily closes; macro figures are official releases. Stat
 ## Data warnings
 
 - 5 news feed(s) could not be read this time: Euronews business (HTTP 406); Guardian business (HTTP 403); Google News: site:economist.com stock markets indices (no items); Google News: site:economist.com central bank inflation oil dollar (no items); Google News: site:morningstar.com central bank inflation oil dollar (no items).
-- The written analysis is from 2026-12-25 and is being refreshed; the numbers are current.
 
 ## How to use this file
 
