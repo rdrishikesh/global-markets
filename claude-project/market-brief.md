@@ -118,8 +118,7 @@ Prices are Yahoo Finance daily closes; macro figures are official releases. Stat
 
 ## Written analysis already produced (each item was checked against its sources)
 
-**Headline:** Reuters and WSJ reported a US-China trade truce extension; the S&P 500 closed up 0.73% (1d) and the Dow 0.84%, while the Sensex fell 0.99% and the Nifty 50 fell 0.96%.
-- Company effect, Imperial Brands (up on ftse100): WSJ reported Imperial Brands shares rose 5% and topped FTSE 100 risers after saying it was prepared to recommend Altria and Japan Tobacco's latest proposal, should a formal offer be made.
+**Headline:** S&P 500 closed at 7430.93 on 2026-12-24 (1d 0.71%) as Reuters and Economic Times reported gains on US-China trade truce optimism and megacap strength.
 
 ## Headlines collected today
 
@@ -187,7 +186,8 @@ Prices are Yahoo Finance daily closes; macro figures are official releases. Stat
 ## Data warnings
 
 - 3 news feed(s) could not be read this time: Guardian business (HTTP 403); Google News: site:economist.com stock markets indices (no items); Google News: site:economist.com central bank inflation oil dollar (no items).
-- The written analysis is from 2026-12-24 and is being refreshed; the numbers are current.
+- Dropped "Asia-Pacific: Japan inflation and India weakness": number(s) 200, 50, not found in its cited evidence.
+- Dropped "Asia-Pacific: Japan inflation and India weakness": number(s) 50, not found in its cited evidence.
 
 ## How to use this file
 
