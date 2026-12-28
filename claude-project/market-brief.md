@@ -118,10 +118,9 @@ Prices are Yahoo Finance daily closes; macro figures are official releases. Stat
 
 ## Written analysis already produced (each item was checked against its sources)
 
-**Headline:** Reuters and Economic Times reported US stocks ended higher on Christmas Eve on trade optimism and megacap gains; the S&P 500 closed at 7430.93 (1d 0.71%) and the VIX fell to 14.82.
-- Company effect, Imperial Brands (up on ftse100): WSJ reported shares rose 5%, topping FTSE 100 risers, after the company said it was prepared to recommend Altria and Japan Tobacco's latest proposal should a formal offer be made.
-- Company effect, Advantest, Tokyo Electron, SoftBank Group (down on nikkei): Economic Times said the three together subtracted 196 points from the Nikkei as chip shares mirrored US losses.
-- Company effect, Broadcom (mixed on sp500, nasdaq): Mint reported Michael Burry bought Broadcom shares and long-term options after exiting Nvidia, with JPMorgan, Jefferies and Bernstein seeing potential. The notes do not state an index effect.
+**Headline:** Reuters reported Wall Street dipped as China chip curbs and the Cuba attack dampened risk appetite; S&P 500 closed at 7420.27 (1d -0.14%), Nasdaq Composite 1d -0.34%, while the US Dollar Index rose 0.35%.
+- Company effect, Nvidia (down on sp500, nasdaq): Economic Times said Nvidia, with Intel and Micron, slid as proposed Chinese restrictions on advanced chip exports weighed on tech shares.
+- Company effect, Samsung Electronics (down on kospi): Economic Times said Samsung Electronics and SK Hynix shares declined amid export uncertainty as KOSPI fell 1.02%.
 
 ## Headlines collected today
 
@@ -189,7 +188,6 @@ Prices are Yahoo Finance daily closes; macro figures are official releases. Stat
 ## Data warnings
 
 - 9 news feed(s) could not be read this time: Euronews business (HTTP 406); Guardian business (HTTP 403); Google News: site:barrons.com central bank inflation oil dollar (no items); Google News: site:economist.com stock markets indices (no items); Google News: site:economist.com central bank inflation oil dollar (no items); Google News: site:morningstar.com stock markets indices (no items).
-- The written analysis is from 2026-12-28 and is being refreshed; the numbers are current.
 
 ## How to use this file
 
