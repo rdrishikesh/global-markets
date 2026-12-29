@@ -118,9 +118,11 @@ Prices are Yahoo Finance daily closes; macro figures are official releases. Stat
 
 ## Written analysis already produced (each item was checked against its sources)
 
-**Headline:** Reuters and Bloomberg reported US strikes on Cuba lifted the dollar and weighed on US equities (S&P 500 1d -0.16%); Asia rebounded on 2026-12-29 (Nikkei 1d 0.83%, Hang Seng 1d 0.98%).
-- Company effect, Nvidia, AMD and Broadcom (down on nasdaq, sp500): Mint: Nvidia fell around 3% in pre-market trading, AMD 1.5% and Broadcom 3.2% amid a fall in Wall Street futures. Closing effects on the indices are not stated.
-- Company effect, Xerox (up on sp500): Mint: Xerox finished at $1.77 per share, over 35% above the previous close of $1.31, despite the Wall Street sell-off. Index effect not stated.
+**Headline:** Reuters reported Wall St slipped on AI jitters and rising yields: S&P 500 closed 7390.04 (1d -0.39%), US 10-year yield 5.06, Brent 87.49 (1d -2.95%).
+- Company effect, Alphabet (down on sp500, nasdaq): CNBC reported Google said an attacker stole code of two AI models via an employee credential. Alphabet slipped on the day. Weights not provided.
+- Company effect, Nvidia (down on sp500, nasdaq): NDTV Profit said Nvidia bounced after a selloff at the open; Investing.com said its grip on the AI market loosens. Nvidia closed lower on the day. Weights not provided.
+- Company effect, Tesla (down on sp500, nasdaq): Bloomberg reported the US expanded its probe of Tesla door handles to 3.7 million vehicles. Tesla closed lower on the day. Weights not provided.
+- Company effect, Reliance Industries (down on sensex, nifty50): Business Standard reported banks and RIL dragged the Sensex 337 pts lower. Reliance Industries closed lower on the day. Weights not provided.
 
 ## Headlines collected today
 
@@ -188,7 +190,6 @@ Prices are Yahoo Finance daily closes; macro figures are official releases. Stat
 ## Data warnings
 
 - 4 news feed(s) could not be read this time: Guardian business (HTTP 403); Google News: site:barrons.com central bank inflation oil dollar (no items); Google News: site:economist.com stock markets indices (no items); Google News: site:economist.com central bank inflation oil dollar (no items).
-- The written analysis is from 2026-12-29 and is being refreshed; the numbers are current.
 
 ## How to use this file
 
