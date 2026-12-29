@@ -1,4 +1,4 @@
-# Market brief (generated 2026-12-29T04:38:53.119Z)
+# Market brief (generated 2026-12-29T18:11:27.501Z)
 
 Prices are Yahoo Finance daily closes; macro figures are official releases. Statistics are computed by code. Base rates describe the past and are not predictions.
 
@@ -6,45 +6,45 @@ Prices are Yahoo Finance daily closes; macro figures are official releases. Stat
 
 | Index | Region | Last | 1d | 5d | 1m | YTD | vs 200d avg | RSI14 | Drawdown |
 |---|---|---|---|---|---|---|---|---|---|
-| S&P 500 | Americas | 7418.97 | -0.16% | +1.61% | +3.29% | +8.38% | +0.32% | 56.41 | -5.12% |
-| Dow Jones Industrial Average | Americas | 50481.92 | -0.11% | +1.83% | +0.60% | +5.03% | -0.82% | 53.51 | -7.12% |
-| Nasdaq Composite | Americas | 25090.63 | -0.38% | +0.81% | +6.38% | +7.95% | -0.96% | 56.54 | -9.09% |
-| Russell 2000 | Americas | 2692.19 | -0.34% | +0.19% | -0.44% | +8.47% | -4.60% | 48.56 | -12.26% |
-| S&P/TSX Composite | Americas | 35460.30 | +0.53% | +2.69% | +3.75% | +11.82% | +1.45% | 56.88 | -4.05% |
-| Bovespa | Americas | 166997.00 | +0.01% | +1.19% | +0.19% | +3.64% | -6.71% | 45.31 | -20.12% |
-| S&P/BMV IPC | Americas | 71043.25 | +0.31% | +1.73% | +0.98% | +10.47% | +5.00% | 57.3 | -1.44% |
-| FTSE 100 | Europe | 10938.00 | +0.28% | +3.22% | +4.90% | +10.14% | +3.33% | 59.27 | -0.37% |
-| DAX | Europe | 26454.58 | +0.57% | +5.08% | +7.09% | +8.02% | +5.29% | 62.23 | -1.19% |
-| CAC 40 | Europe | 8401.16 | +0.23% | +3.03% | +3.61% | +3.09% | +2.45% | 61.82 | -3.72% |
-| Euro Stoxx 50 | Europe | 6290.64 | +0.79% | +3.96% | +6.72% | +8.53% | +2.34% | 60.35 | -3.98% |
-| IBEX 35 | Europe | 19537.60 | +0.03% | +2.81% | +2.52% | +12.88% | +2.85% | 57.11 | -3.34% |
-| FTSE MIB | Europe | 51397.00 | +0.40% | +4.37% | +8.78% | +14.36% | +2.28% | 61.7 | -4.32% |
-| Swiss Market Index | Europe | 15166.98 | +0.50% | +3.40% | +3.42% | +14.32% | +8.22% | 62.48 | -0.17% |
-| AEX | Europe | 1144.50 | +0.59% | +2.49% | +5.65% | +20.31% | +6.05% | 64.05 | -0.06% |
-| Nikkei 225 | Asia-Pacific | 60443.27 | +0.83% | -0.93% | +0.62% | +20.07% | -3.67% | 51.59 | -16.48% |
-| Hang Seng | Asia-Pacific | 22602.24 | +0.98% | +1.74% | -0.41% | -11.82% | -8.05% | 50.83 | -19.19% |
-| Shanghai Composite | Asia-Pacific | 3562.14 | +0.24% | -1.14% | -3.06% | -10.25% | -8.42% | 39.9 | -16.04% |
-| Shenzhen Component | Asia-Pacific | 10346.06 | +0.69% | -2.59% | -7.24% | -23.50% | -23.46% | 39.18 | -36.81% |
-| Nifty 50 | Asia-Pacific | 25389.35 | -0.01% | -0.68% | -0.85% | -2.83% | +5.68% | 48.84 | -3.57% |
-| BSE Sensex | Asia-Pacific | 82683.30 | +0.20% | -0.71% | -0.79% | -2.98% | +7.08% | 49.76 | -3.59% |
-| KOSPI | Asia-Pacific | 5202.38 | +1.23% | -1.66% | +5.83% | +23.45% | -19.71% | 49.39 | -42.92% |
-| S&P/ASX 200 | Asia-Pacific | 9082.20 | +0.61% | +3.34% | +3.63% | +4.22% | +2.78% | 60.19 | -2.04% |
-| TAIEX | Asia-Pacific | 38676.38 | +2.13% | -2.14% | -1.61% | +33.53% | -8.55% | 47.98 | -22.37% |
-| Straits Times Index | Asia-Pacific | 4873.15 | +0.94% | +2.07% | -2.44% | +4.88% | -7.27% | 46.13 | -16.01% |
+| S&P 500 | Americas | 7390.04 | -0.39% | +0.56% | +1.27% | +7.95% | -0.12% | 54.77 | -5.49% |
+| Dow Jones Industrial Average | Americas | 50414.49 | -0.13% | +1.23% | -0.71% | +4.89% | -0.99% | 52.86 | -7.24% |
+| Nasdaq Composite | Americas | 24962.38 | -0.51% | -0.22% | +3.45% | +7.40% | -1.52% | 54.94 | -9.56% |
+| Russell 2000 | Americas | 2684.24 | -0.30% | -0.42% | -2.40% | +8.15% | -4.92% | 47.39 | -12.52% |
+| S&P/TSX Composite | Americas | 35462.88 | +0.01% | +1.97% | +3.01% | +11.83% | +1.41% | 56.92 | -4.04% |
+| Bovespa | Americas | 168229.94 | +0.74% | +1.92% | -4.85% | +4.41% | -5.98% | 48.45 | -19.53% |
+| S&P/BMV IPC | Americas | 71088.82 | +0.06% | +2.07% | -0.79% | +10.54% | +5.03% | 57.58 | -1.37% |
+| FTSE 100 | Europe | 10945.47 | +0.07% | +2.44% | +3.17% | +10.21% | +3.37% | 59.59 | -0.30% |
+| DAX | Europe | 26493.64 | +0.15% | +4.04% | +5.07% | +8.18% | +5.39% | 62.7 | -1.04% |
+| CAC 40 | Europe | 8396.09 | -0.06% | +2.12% | +2.94% | +3.03% | +2.36% | 61.41 | -3.78% |
+| Euro Stoxx 50 | Europe | 6296.88 | +0.10% | +2.88% | +4.69% | +8.64% | +2.39% | 60.7 | -3.88% |
+| IBEX 35 | Europe | 19551.80 | +0.07% | +2.16% | +0.85% | +12.97% | +2.86% | 57.43 | -3.27% |
+| FTSE MIB | Europe | 51582.98 | +0.36% | +3.63% | +6.66% | +14.77% | +2.58% | 62.82 | -3.97% |
+| Swiss Market Index | Europe | 15106.60 | -0.40% | +2.00% | +1.95% | +13.86% | +7.70% | 59.25 | -0.57% |
+| AEX | Europe | 1145.75 | +0.11% | +2.24% | +4.48% | +20.44% | +6.10% | 64.48 | +0.00% |
+| Nikkei 225 | Asia-Pacific | 59947.27 | -0.49% | -2.43% | +2.11% | +19.09% | -4.42% | 49.3 | -17.16% |
+| Hang Seng | Asia-Pacific | 22383.55 | -1.38% | +1.71% | +0.70% | -12.67% | -9.00% | 46.43 | -19.97% |
+| Shanghai Composite | Asia-Pacific | 3553.67 | -0.11% | -1.95% | -1.46% | -10.46% | -8.70% | 37.76 | -16.24% |
+| Shenzhen Component | Asia-Pacific | 10274.88 | -0.34% | -5.15% | -4.99% | -24.03% | -24.09% | 36.62 | -37.24% |
+| Nifty 50 | Asia-Pacific | 25274.85 | -0.46% | -1.13% | -1.30% | -3.27% | +5.21% | 46.16 | -4.00% |
+| BSE Sensex | Asia-Pacific | 81906.22 | -0.74% | -1.65% | -1.72% | -3.89% | +6.08% | 44.27 | -4.50% |
+| KOSPI | Asia-Pacific | 5139.09 | -2.05% | -0.22% | +9.08% | +21.95% | -20.69% | 47.22 | -43.62% |
+| S&P/ASX 200 | Asia-Pacific | 9078.00 | +0.57% | +3.30% | +3.59% | +4.17% | +2.73% | 59.99 | -2.09% |
+| TAIEX | Asia-Pacific | 37870.34 | -0.45% | -1.48% | -3.27% | +30.75% | -10.39% | 44.41 | -23.99% |
+| Straits Times Index | Asia-Pacific | 4827.81 | +0.04% | +2.60% | -2.72% | +3.91% | -8.13% | 40.41 | -16.79% |
 
 ## Factors (rates, dollar, oil, gold, volatility, FX, Bitcoin)
 
-- VIX (volatility): 15.43 (1d +4.12%, 1m -42.43%) as of 2026-12-28
-- US 10-year Treasury yield: 5.04 (1d +0.16%, 1m +3.88%) as of 2026-12-28
-- US Dollar Index: 106.45 (1d +0.37%, 1m +2.68%) as of 2026-12-28
-- EUR/USD: 1.07 (1d -0.28%, 1m -2.76%) as of 2026-12-29
-- USD/INR: 93.69 (1d +0.92%, 1m +1.34%) as of 2026-12-29
-- USD/JPY: 162.66 (1d +0.46%, 1m +2.12%) as of 2026-12-29
-- Brent crude oil: 89.09 (1d -1.88%, 1m -5.83%) as of 2026-12-28
-- WTI crude oil: 80.95 (1d +0.02%, 1m -3.26%) as of 2026-12-28
-- Gold: 3621.90 (1d -0.68%, 1m +2.44%) as of 2026-12-28
-- Copper: 5.49 (1d +0.56%, 1m +2.87%) as of 2026-12-28
-- Bitcoin: 49106.76 (1d -0.26%, 1m +3.59%) as of 2026-12-29
+- VIX (volatility): 15.69 (1d +1.69%, 1m -34.10%) as of 2026-12-29
+- US 10-year Treasury yield: 5.06 (1d +0.52%, 1m +2.55%) as of 2026-12-29
+- US Dollar Index: 106.73 (1d +0.31%, 1m +2.61%) as of 2026-12-29
+- EUR/USD: 1.06 (1d -0.63%, 1m -3.10%) as of 2026-12-29
+- USD/INR: 93.57 (1d +0.78%, 1m +1.21%) as of 2026-12-29
+- USD/JPY: 162.72 (1d +0.50%, 1m +2.16%) as of 2026-12-29
+- Brent crude oil: 87.49 (1d -2.95%, 1m -8.33%) as of 2026-12-29
+- WTI crude oil: 79.25 (1d -0.80%, 1m -4.61%) as of 2026-12-29
+- Gold: 3564.80 (1d -1.06%, 1m -2.06%) as of 2026-12-29
+- Copper: 5.44 (1d +0.81%, 1m -1.42%) as of 2026-12-29
+- Bitcoin: 48047.15 (1d -1.87%, 1m +1.58%) as of 2026-12-29
 
 ## Macro indicators (official sources)
 
@@ -90,31 +90,31 @@ Prices are Yahoo Finance daily closes; macro figures are official releases. Stat
 
 ## Largest companies in the indices (hand-kept list, no weights), biggest movers first
 
-- Advantest (nikkei): 1d +2.16%, 5d -6.84%
-- SK Hynix (kospi): 1d +2.12%, 5d -7.14%
-- ASML (aex, eurostoxx50): 1d +2.06%, 5d -1.86%
-- Hon Hai (Foxconn) (taiex): 1d +2.02%, 5d -0.22%
-- Tesla (sp500, nasdaq): 1d -1.95%, 5d -1.91%
-- Tokyo Electron (nikkei): 1d +1.74%, 5d -1.74%
-- UniCredit (ftsemib): 1d +1.64%, 5d +7.61%
-- Broadcom (sp500, nasdaq): 1d +1.44%, 5d +3.34%
-- Intesa Sanpaolo (ftsemib): 1d +1.40%, 5d +6.64%
-- UnitedHealth (dow): 1d +1.39%, 5d +2.28%
-- Commonwealth Bank (asx200): 1d +1.32%, 5d +4.25%
-- HSBC Holdings (hangseng): 1d +1.14%, 5d +4.01%
-- DBS Group (straitstimes): 1d +1.08%, 5d +2.24%
-- Meta (sp500, nasdaq): 1d -1.06%, 5d +2.34%
-- Nestle (smi): 1d +1.05%, 5d +0.54%
-- HSBC (ftse100): 1d +1.03%, 5d +4.66%
-- SAP (dax, eurostoxx50): 1d +1.01%, 5d +4.53%
-- Banco Santander (ibex35): 1d +1.00%, 5d +5.60%
-- Alibaba (hangseng): 1d +0.99%, 5d -2.90%
-- Itau Unibanco (bovespa): 1d +0.95%, 5d +3.32%
-- Alphabet (sp500, nasdaq): 1d -0.94%, 5d +2.72%
-- CATL (shenzhen): 1d -0.94%, 5d -0.41%
-- TSMC (taiex): 1d +0.94%, 5d -2.51%
-- Novartis (smi): 1d +0.90%, 5d +0.79%
-- CSL (asx200): 1d +0.90%, 5d +2.39%
+- SK Hynix (kospi): 1d -3.74%, 5d -7.43%
+- Alibaba (hangseng): 1d -2.93%, 5d -0.31%
+- Samsung Electronics (kospi): 1d -2.72%, 5d +0.34%
+- BP (ftse100): 1d +2.63%, 5d +5.61%
+- SoftBank Group (nikkei): 1d -2.34%, 5d -4.09%
+- Meituan (hangseng): 1d -2.24%, 5d +3.64%
+- Tencent (hangseng): 1d -1.95%, 5d +3.17%
+- Shopify (tsx): 1d -1.81%, 5d +5.95%
+- State Bank of India (nifty50, sensex): 1d -1.52%, 5d +0.19%
+- Petrobras (bovespa): 1d +1.39%, 5d +3.74%
+- Alphabet (sp500, nasdaq): 1d -1.36%, 5d -1.36%
+- Shell (ftse100): 1d +1.34%, 5d +6.07%
+- Fast Retailing (nikkei): 1d -1.31%, 5d -2.78%
+- HSBC (ftse100): 1d -1.24%, 5d +1.96%
+- UniCredit (ftsemib): 1d +1.22%, 5d +4.70%
+- Nvidia (sp500, nasdaq): 1d -1.20%, 5d -0.92%
+- CATL (shenzhen): 1d +1.20%, 5d +0.04%
+- Commonwealth Bank (asx200): 1d +1.19%, 5d +4.11%
+- Advantest (nikkei): 1d -1.07%, 5d -12.13%
+- TotalEnergies (cac40, eurostoxx50): 1d +1.04%, 5d +3.26%
+- CSL (asx200): 1d +1.04%, 5d +2.53%
+- Hon Hai (Foxconn) (taiex): 1d -0.89%, 5d +0.22%
+- TCS (nifty50, sensex): 1d -0.87%, 5d -1.71%
+- LVMH (cac40, eurostoxx50): 1d -0.85%, 5d +0.68%
+- Microsoft (sp500, nasdaq, dow): 1d -0.82%, 5d +0.26%
 
 ## Written analysis already produced (each item was checked against its sources)
 
@@ -124,70 +124,71 @@ Prices are Yahoo Finance daily closes; macro figures are official releases. Stat
 
 ## Headlines collected today
 
-- Anthropic Faces Greater Scrutiny in Year Ahead on Sales, Safety (Bloomberg, 2026-12-29T04:34:10.000Z) https://news.google.com/rss/articles/CBMiuAFBVV95cUxOU20yTl9yUm5ERy00SU5ULXB0QktVaDliaTZjRU1ORmhGeV9qTXM4TWFBV21HeF95R0RhQ0FMa3JFV181NmRhVU9DNWJUZkxTd1JPN3lIc01vbFlLSmFrMHpWNWVVSTFWLWpsYVhMRjlIcTNxWnRjaEJXYTJGOUctRzQ2TG5mcm1RRlRTcGJ5Y0M5Rmw4WFVxSGVUdnFYb2JnSzBSU1JudThGOHZWbmN4a1QxUnZVclRp?oc=5
-- China States Opposition to US Strikes on Cuba (Bloomberg, 2026-12-29T04:32:57.000Z) https://www.bloomberg.com/news/videos/2026-12-29/china-states-opposition-to-us-strikes-on-cuba-video
+- RBI to conduct 14-day Variable Rate Repo (VRR) auction under LAF on December 30, 2026 (RBI, 2026-12-29T19:10:00.000Z) https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64283
+- RBI imposes monetary penalty on Shri Chatrapati Shivaji Maharaj Sahakari Bank Niyamith, Gulbarga, Karnataka (RBI, 2026-12-29T19:05:00.000Z) https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64282
+- RBI imposes monetary penalty on Sree Harihareshwara Urban Co-operative Bank Limited, Harihar, Karnataka (RBI, 2026-12-29T19:00:00.000Z) https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64281
+- RBI imposes monetary penalty on Aroodh Jyoti Pattana Sahakara Bank Niyamitha, Athani, Karnataka (RBI, 2026-12-29T18:55:00.000Z) https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64280
+- RBI imposes monetary penalty on The Belagavi District Central Co-operative Bank Ltd., Karnataka (RBI, 2026-12-29T18:50:00.000Z) https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64279
+- Esper Skeptical There Can Be Regime Change in Cuba (Bloomberg, 2026-12-29T18:07:05.000Z) https://www.bloomberg.com/news/videos/2026-12-29/esper-skeptical-there-can-be-regime-change-in-cuba-video
+- Court Halts Single-Stock Perp Trading on Kalshi, Coinbase (Bloomberg, 2026-12-29T17:58:09.000Z) https://www.bloomberg.com/news/articles/2026-12-29/court-halts-single-stock-perp-trading-on-kalshi-coinbase
+- Blackstone’s new real estate co-chief explains how to make data centers a safe bet (CNBC, 2026-12-29T17:56:37.000Z) https://www.cnbc.com/2026/12/29/blackstones-global-co-head-of-real-estate-on-what-hes-buying-now.html
+- US Expands Probe of Tesla Door Handles to 3.7 Million Vehicles (Bloomberg, 2026-12-29T17:53:11.000Z) https://news.google.com/rss/articles/CBMiswFBVV95cUxNVUxwaFRiWjNDYTh1R0RoellrYWFQbmZmYTVxempkbnlTTnpJZTMxSVJrR0VLMWdUN2F2djN3ZTBLRTUzZGJhNzlXV2t1NkVaWkJxWUdURGlwdXRvUzczcnlNdHVQU0dJa1RsS0hzSkF6aml1dHVwVmQ1NGJtZHg4UGtWMDNRWmtBaTI2NWtkZGgxR1EtNTdyV0VjMTdldEJkLTRBYmY5eGs4UG9IV3NaZW16NA?oc=5
+- Will the stock market crash at last in 2027? (The Economist, 2026-12-29T17:53:05.000Z) https://www.economist.com/finance-and-economics/2026/12/29/will-the-stock-market-crash-at-last-in-2027
+- Anthropic disables hidden Claude fraud test after spyware accusations (Financial Times, 2026-12-29T17:50:04.000Z) https://www.ft.com/content/7cd8d8f7-c5e3-4e42-93fa-480dce840b23?syn-25a6b1a6=1
+- Why did the US really attack Cuba? (Financial Times, 2026-12-29T17:49:12.000Z) https://www.ft.com/content/e2148a65-1d10-4fa3-b307-3aa721a56f18?syn-25a6b1a6=1
+- Oil prices lower despite Gulf tanker attacks (Investing.com, 2026-12-29T17:48:39.000Z) https://www.investing.com/news/commodities-news/oil-edges-up-as-hormuz-attacks-stoke-supply-concern-5105689
+- SpaceX seeks US approval for Lunarlink satellite network around moon (Investing.com, 2026-12-29T17:48:27.000Z) https://www.investing.com/news/stock-market-news/spacex-seeks-us-approval-for-lunarlink-satellite-network-around-moon-5106346
+- Treasury Options See Heavy Buying of Bullish Wagers for January (Bloomberg, 2026-12-29T17:42:24.000Z) https://www.bloomberg.com/news/articles/2026-12-29/treasury-options-see-heavy-buying-of-bullish-wagers-for-january
+- Trump’s reckless trifecta of wars of choice (Financial Times, 2026-12-29T17:40:36.000Z) https://www.ft.com/content/9888b46f-2f49-4f82-b2ef-042278aa6edc?syn-25a6b1a6=1
+- Coloured Ties acquires Saskatchewan hydrogen permits, names new director (Investing.com, 2026-12-29T17:36:31.000Z) https://www.investing.com/news/company-news/coloured-ties-acquires-saskatchewan-hydrogen-permits-names-new-director-93CH-5106342
+- Years of U.S. Sanctions Didn’t Stop This Man From Helping Iran (WSJ, 2026-12-29T17:31:00.000Z) https://www.wsj.com/world/middle-east/iran-us-sanctions-oil-singapore-dc6047e3?mod=rss_worldnews
+- Brent Near $90, Russian Oil Below $50 as Discounts Hit Records (Crude Oil Prices Today | OilPrice.com, 2026-12-29T17:30:00.000Z) https://news.google.com/rss/articles/CBMitgFBVV95cUxOSXkwNk0ybHM1NGE3OFJwNnprSVdodFhNOF9JaEtSVmdmNGRoakN1X0xkb3FPelZ1bFJkdlAwRzRtbG9WVGFvT1NJNWJSRG9RT2ZMTk5XMnRmSVpZVEk2dTRZdW9YaURfZGFMd2xaeUhKY3VuQUo0VW5lSHczOXBEZXpRdENWUWpBY3RlcEZleTlDdkFyQ291UTNGQU1jV0NSYjZ0dVdsNlFaVHdJaTNkLVZRSE0wQdIBuwFBVV95cUxQNTNyaDFjM0RnZHJYOGktNU9oX2hMRzY1Um5HLS14eXlwWnk0bXBRUTJtY0R0SmR3bEFyZW1BTEdSaWU3emllYnRyMTEwLTZKQW1OU2g0SUZSTklxcFBCUFVObVlUWDdUTGlJMjA5MElfRHZBb1BZSUc0UzloX0dkZWxIeDhxanFKZ2ppdkRLOVF6M3BPS2NvRm40d09oOVRlZ2NFSGNxLXk1bmtEMEc5TG53R09tM2xkdmpr?oc=5
+- LONDON MARKET CLOSE: FTSE 100 edges higher to extend winning streak (Morningstar, 2026-12-29T17:09:22.000Z) https://news.google.com/rss/articles/CBMi2gFBVV95cUxOMW9HeEhuQU9mMzlRSGFvT3FYMGUxb1d1OXZBaUs5ZHpZclRpdnZmTmhoSUprUUVtejc4clhKMU1KTml5U1dxREVPMGJSWmJjcm43Z09JMW5ibW1tSTI3cHk3SmdfX2lPbTNZR1Y1NTZJRWtKQlJnU3hjel9YT281LXlYTFFpYlZzMXVxVkxNV1U5aXlCb3BxYTQ1TFcybGZHdHJxbUVhcHJxT29YTzVwWFRjcW1mXzE3andtMEZ1ckQ0ZEVUNDZwN0RoVEJUQXVNUHhVampsdm12Zw?oc=5
+- European Stocks Close in on Record High as AI Sentiment Improves (Bloomberg, 2026-12-29T16:56:52.000Z) https://news.google.com/rss/articles/CBMitgFBVV95cUxQZTRkaVZ6R1RYU2tQc0EwOEVkT2l0elE1dFpMU2lBUzF5WG9ySEtSRlNULUJPRk51bmtqTTF6dTNLRWl1UUVNTGxrSFhaQjc4cWgyWjV4U2ZHdUl4WEczUWlLUVRxQ1poa1VjRXMzNmdZSzZ2Y0hhbl9vcG9DYU9BY096Y1R3bVB5QnpaaWJtOFZiZzZDbzRKbm40c2dKV3J2UmxrM0pmWEtRTlNOWTNWbjFOalEzUQ?oc=5
+- Stocks Waver, Treasuries Rise as Investors Weigh US Attack on Cuba (Bloomberg, 2026-12-29T15:55:50.000Z) https://www.bloomberg.com/news/videos/2026-12-29/bloomberg-surveillance-12-29-2026-video
+- Wall Street Downgraded Coinbase Right After It Landed a Bank Charter. I’m Buying (Yahoo Finance, 2026-12-29T15:45:57.000Z) https://news.google.com/rss/articles/CBMipgFBVV95cUxPcE1ZYVgzRU56ZGlWMVYyTnZWSnc1TThXaWtZZFdFSld1TnJuYzdqanBzakJOVVBPZ3RCSkZxWmdGSVlScnctbnoySDdmOVVfWHpMQ0RtVHdoX3JvaVJfM2lwV1MzUGpHWGV4OHh4NG9ORFp1ZFNVWURaRzlsVVRScjJ0RWpKWFkzSDFBX1ktWlBtUVRKT2kzSTJ3Sy01WVB0VGE5S1dB?oc=5
+- 8 remarkable trades in global markets in 2026 (Economic Times, 2026-12-29T15:05:00.000Z) https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/8-remarkable-trades-in-global-markets-in-2026/slideshow/137145147.cms
+- US Stock Market Today: Nvidia Bounces After Selloff, But Dow, S&P 500 Barely Move At Open (NDTV Profit, 2026-12-29T14:39:38.000Z) https://news.google.com/rss/articles/CBMiygFBVV95cUxQcTNWaEFJczJqa1QwdmdFUHd1eUE3OHg5M2NCbUNsSFRlYkxQNjk1RUcteWtKX3lNOE14WG9NVGdRR3BGd1lBV09rNGQ5dmpCX1QyeWwtMVVuLXJucEZPaWlmUXdWdEM2SDFwbFRJaC1uMUtUSFRoMTVtU2ZmYUhtdkR6dWVhMEdCdVJwbmdmMEpFbklWekV2Znl0cmxvWWlycEFENjRiU3BxeHJVMTBNdGItM3l3MWdKbUlpdlR6cDRYWE9ta3c3Ti130gHSAUFVX3lxTE55SWxpdGdWbFZwUDBSWmhmSXFtUktoNDhYQzdCaGUxLXEtWl9JNmViLWtuWUQ0V3F5bnRnYmk5eWR3WjVBTVZMMS1XVHlLTUtXZ1BQMGtaY3o2SnFydG5DNDNGcHJXU1dJbnFNZk1Odi1Vb1pkbGRDd2pjZTRkLW5ZTFV1c0hManhyaXBPVi00RlhGb3dpdm1hNFVkQmNwSFFXaVZKUjBDX1cyb0I0ellzbTc3ZFEtRUlCYTZEQnVpQTlBWHczN0ZKbk1DOUxzRW9xZw?oc=5
+- Taiwan Rattled as Trump Echoes Xi’s Talking Points, Strikes Cuba (Bloomberg, 2026-12-29T14:25:52.000Z) https://www.bloomberg.com/news/articles/2026-12-29/taiwan-rattled-as-trump-echoes-xi-s-talking-points-strikes-cuba
+- Stock Market Today: Dow, S&P 500, and Nasdaq in Focus at the Opening Bell (Yahoo Finance, 2026-12-29T14:18:57.000Z) https://news.google.com/rss/articles/CBMikwFBVV95cUxPQzN4ZTlMZkVzNWdoUEVoMnY0dlQ0UGNCaEpabjh3V0EwVVhsb1Z2SmFlcHRMWmFHZEVEbFJQTTNXNU9pc1N4ZEtpQU4tVDc0TXNkWkN2anFsclZlbU5lMW9wQ2wxUi13WlBoTk4tZzI2U0xFbVFOODFEUVFETDFjWjBDWVN3ODdEZ09ERzJER3owVDg?oc=5
+- European stocks steady, US futures weaken as AI fears linger (Reuters, 2026-12-29T12:52:10.000Z) https://news.google.com/rss/articles/CBMigwFBVV95cUxQVzdtTGxvbzF3R25xM0d0MUgwSGgwNVdhYkcxQU1tdjJvN3pMMFFzNk5NbEJQUHlYbFI0aGRFMUdCQVJtRGw4eWJqMWNfSW1yTW1ONVl6ZzNQTGZ4ekNhcDdOMWN4RDktRDBvOWZVb293Y21ZQmZtMC1LZGRpdGFWN3VEOA?oc=5
+- NBFC stocks down up to 30% in 3 months! InCred sees up to 70% upside in these 9 stocks. Time to buy? (Economic Times, 2026-12-29T12:49:59.000Z) https://economictimes.indiatimes.com/markets/stocks/news/nbfc-stocks-down-up-to-30-in-3-months-incred-sees-up-to-70-upside-in-these-9-stocks-time-to-buy/slideshow/137141461.cms
+- Soybeans Edge up on Strong US Exports and Brazil Weather Woes (Bloomberg, 2026-12-29T12:42:45.000Z) https://news.google.com/rss/articles/CBMisgFBVV95cUxPNzVhMUxGS3pJNENKZlRudGdKOE5XdDBjM2RvRjQybURSaDljSUFWTGMzV3hUcmlTVFludWVRRExTZDVSS2c4VmNWZkdhWWhyWGVzRW5FUVdPVEU1Z0JzeDRwYUZtNkFLNDZZWDdaWVNhNEY3MEZmZm9UcV9idldiZ0VSZDBDeEN0N2ZmZnhhRHVZZGVFdnN2ekh5T0h3cWNmSXJWYTRNTmpKMnFla3hmZkJB?oc=5
+- Haote Energy Saving set to launch Hong Kong’s first IPO of 2027: sources (SCMP, 2026-12-29T12:25:28.000Z) https://www.scmp.com/business/banking-finance/article/3379703/chinas-haote-energy-saving-set-launch-hong-kongs-first-ipo-2027-sources
+- Banxico Loses Its Biggest Hawk as Credibility Concerns Mount (Bloomberg, 2026-12-29T12:10:29.000Z) https://www.bloomberg.com/news/articles/2026-12-29/banxico-loses-its-biggest-hawk-as-credibility-concerns-mount
+- Seatrium secures $3b contract for Mexico’s Amigo LNG project (Straits Times, 2026-12-29T11:02:00.000Z) https://www.straitstimes.com/business/companies-markets/seatrium-secures-3b-contract-for-mexicos-amigo-lng-project
+- Hong Kong home prices fall for second straight month in November as rents hit record high (SCMP, 2026-12-29T11:00:08.000Z) https://www.scmp.com/business/article/3379675/hong-kong-home-prices-fall-second-straight-month-november-rents-hit-record-high
+- Strategists Downplay Intervention Threat Despite Yen Weakness (Bloomberg, 2026-12-29T09:03:58.000Z) https://news.google.com/rss/articles/CBMisgFBVV95cUxNZ254LUsxa18zeDBvSl85N0Zaa1JpR1MyeXlzNlJNejRSYklWRUVMVlA2MjFxQTdMSEtFQ2xVZG9CZmxpd3J3d3VwTnZkSm9qNHNsdnJWSXFxcXUzV1gwdloxQ1N6QWpwNHNpamhtRTYyQ1FRQVVqVnB6bkh6ZllXUDctUTlzUU1XeGVIekFya0k0bDc1OTdJbEVhajRmTGNTdkppcFR1cFFOWkFxVkNrenlB?oc=5
+- China retreat? Booking.com halts domestic hotel bookings for mainland customers (SCMP, 2026-12-29T09:00:09.000Z) https://www.scmp.com/business/china-business/article/3379642/china-retreat-bookingcom-halts-domestic-hotel-bookings-mainland-customers
+- European Stocks Close Near Record Levels as Energy Shares Gain (Bloomberg, 2026-12-29T08:41:14.000Z) https://www.bloomberg.com/news/articles/2026-12-29/european-stocks-close-in-on-record-high-as-ai-sentiment-improves
+- Nifty PSU Bank tanks 2% amid cybersecurity woes; PNB, Canara Bank down 3% (Business Standard, 2026-12-29T08:21:30.000Z) https://www.business-standard.com/markets/news/nifty-psu-bank-tanks-2-amid-cybersecurity-woes-pnb-canara-bank-down-3-126122900468_1.html
+- Japan shares higher at close of trade; Nikkei 225 up 1.31% (Investing.com, 2026-12-29T07:18:18.000Z) https://news.google.com/rss/articles/CBMisAFBVV95cUxQSWFjLTl5aHF0ZlBoQ2xhLTlGanNfUHFnOS15b0lZWFBwMHZrY3p3UW9JbzFYY2tZdUV0eVgxZUVnUGlkT3VzbnhsQ2ZCcDNGSlNRTEFjTnc3Ykd3aVdqamtkSi1qcGQwYnd5RTVyeG9CU21QN0NMSllaQ19iNDNEU0NsWW1hdkpvS2I4ckZPcHlRanZFbUJwdmptZ25ISUxHZlc3Y18tZ2JaQmlJOG1hQQ?oc=5
+- Japan stocks higher at close of trade; Nikkei 225 up 1.31% (Investing.com, 2026-12-29T07:05:38.000Z) https://news.google.com/rss/articles/CBMisgFBVV95cUxOcDdKWUo2QlpSTWd5cjVqNDBlMzRuX29UUHVWV2ZMMHpmQnhreW9EWkZ6emduS2w0N1ZhNzRHOXZTSWFKcHdvd28yQnhqU2tNNXlRalk4eG41NHhVcnk5TGRQTm1vNmQtVHBZNlNETjZsT3FuTFlPN2dDNkMtUHFwbTJJcC1BQjJveE8tUWEtSDlON3NIQVlfVGhGMVBmaXF1cGZQZUdlNEFZVU1hVm5IVnpR?oc=5
+- Motilal Oswal spots the next big winners for 2027! 10 stocks across 4 themes to buy (Economic Times, 2026-12-29T06:45:11.000Z) https://economictimes.indiatimes.com/markets/stocks/news/motilal-oswal-spots-the-next-big-winners-for-2027-10-stocks-across-4-themes-to-buy/slideshow/137130928.cms
+- Why Hong Kong’s IPO market thrived in 2026 even as the Hang Seng Index tumbled (SCMP, 2026-12-29T05:47:26.000Z) https://www.scmp.com/business/banking-finance/article/3379556/why-hong-kongs-ipo-market-thrived-2026-even-hang-seng-index-tumbled
 - Maybank breach raises bigger questions about Singapore banks’ cyberdefences (Straits Times, 2026-12-29T04:30:33.000Z) https://www.straitstimes.com/business/maybank-breach-raises-bigger-questions-about-singapore-banks-cyberdefences
-- China’s Wang Yi opposes U.S. strikes on Cuba, cites international law (Investing.com, 2026-12-29T04:20:13.000Z) https://www.investing.com/news/stock-market-news/chinas-wang-yi-opposes-us-strikes-on-cuba-cites-international-law-93CH-5105736
-- U.S. Removes CXMT From Pentagon’s List of Chinese Military Companies (WSJ, 2026-12-29T04:18:00.000Z) https://www.wsj.com/tech/u-s-removes-cxmt-from-pentagons-list-of-chinese-military-companies-f14085bc?mod=rss_worldnews
-- UK watchdog warns against sharing bank passwords with AI agents (Investing.com, 2026-12-29T04:17:36.000Z) https://www.investing.com/news/stock-market-news/uk-watchdog-warns-against-sharing-bank-passwords-with-ai-agents-93CH-5105735
-- Australia opposes U.S. strikes on Cuba, urges diplomacy (Investing.com, 2026-12-29T04:17:00.000Z) https://www.investing.com/news/stock-market-news/australia-opposes-us-strikes-on-cuba-urges-diplomacy-93CH-5105734
-- Trump’s Taiwan remarks raise concerns over US policy shift (Investing.com, 2026-12-29T04:12:57.000Z) https://www.investing.com/news/stock-market-news/trumps-taiwan-remarks-raise-concerns-over-us-policy-shift-5105728
-- Asia FX: Yen nears intervention threshold as Cuba strikes bolster dollar demand (Investing.com, 2026-12-29T04:12:54.000Z) https://www.investing.com/news/forex-news/asia-fx-yen-nears-intervention-threshold-as-cuba-strikes-bolster-dollar-demand-5105733
-- Indonesian mining shares drop after new 60% government levy ruling (Reuters, 2026-12-29T04:10:44.000Z) https://news.google.com/rss/articles/CBMitAFBVV95cUxQaVFZT0EyanRXZ2Npd3Z4bTlNY0ppUzdmc0duYjVDU01pTmFmU0lNR2RUTFZia25DTzlScXFEajF0UVZ2R2JWQ2drRU1kbm5wY3VxaFhBd2gzMjExYWRZTndiT3JqVXRFUWs5amNSYmhyaGM5Z05nWUhLbFVqaGtxYUlxdk9XT1duckZoYndackZYeUJNLV9rcmUxajN0WHJmcjNFTGZ2NGIzY3hOMHlfNGJsSDM?oc=5
-- Emerging Market Equities Poised to Gain From Earnings Growth, Attractive Valuations (WSJ, 2026-12-29T04:10:00.000Z) https://www.wsj.com/finance/stocks/nikkei-rises-0-7-on-hopes-u-s-strike-on-cuba-wont-escalate-e04bfe24?mod=rss_markets_main
-- Top 10 microcap stocks turn multibaggers with gains of up to 400% in 2026! How many do you have? (Economic Times, 2026-12-29T04:07:01.000Z) https://economictimes.indiatimes.com/markets/stocks/news/top-10-microcap-stocks-turn-multibaggers-with-gains-of-up-to-400-in-2026-how-many-do-you-have/slideshow/137127377.cms
-- US stock market today: Xerox share price jumps 35% despite Wall Street sell-off; rises 220% in 7 sessions (Mint, 2026-12-29T04:02:29.000Z) https://www.livemint.com/market/stock-market-news/us-stock-market-today-xerox-share-price-jumps-35-despite-wall-street-sell-off-rises-220-in-7-sessions-11798514908415.html
 - Wealthy investors rethink portfolios as AI volatility, bond yields reshape investment strategies (Straits Times, 2026-12-29T04:00:00.000Z) https://www.straitstimes.com/business/wealthy-investors-rethink-portfolios-as-ai-volatility-bond-yields-reshape-investment-strategies
-- Trump says U.S. has 'total control' of Hormuz as Iran questions Washington's commitment to talks (CNBC, 2026-12-29T03:59:33.000Z) https://www.cnbc.com/2026/12/29/us-trump-iran-war-oil.html
-- Treasuries Fall as Attack on Cuba Fuels Fiscal, Inflation Fears (Bloomberg, 2026-12-29T03:58:23.000Z) https://www.bloomberg.com/news/articles/2026-12-29/treasuries-fall-as-attack-on-cuba-fuels-fiscal-inflation-fears
-- US Strike on Cuba Sends Dollar Higher, Equity Futures Lower (Bloomberg, 2026-12-29T03:57:31.000Z) https://news.google.com/rss/articles/CBMisgFBVV95cUxQeGJKNDhFR1NReEpINGF1RU5pNGpRRXJxNmFSWHlzRUhkQW5jd0MxYTY4WU5fZ3pFLTh6OWxNOXhsMDd6NzhsRzJHdkozeU50dGlFS0RsMFBjejZ3dXpYUzFmVkdwNEFfZWNGWkR2VlBraDV6VWY0cGF5YXpWcUktbkZyMHg4MVRwX2l4WktJSktvdUdOMWRGb0V4MVVRVXlLU0c3aXd1aUEzN1h6YTF3R3hn?oc=5
-- UK watchdog warns consumers against sharing bank logins with AI agents (Al Jazeera, 2026-12-29T03:57:13.000Z) https://www.aljazeera.com/news/2026/12/29/uk-watchdog-warns-consumers-against-sharing-bank-logins-with-ai-agents?traffic_source=rss
-- Tougher U.S. chip curbs put Washington and Beijing’s trade truce to the test (CNBC, 2026-12-29T03:55:19.000Z) https://www.cnbc.com/2026/12/29/chip-export-bill-us-china.html
-- NSE F&O stocks list: Tata Motors, Meesho, Ola among 7 stocks to enter futures and options segment from Jan 27 - List (Mint, 2026-12-29T03:54:24.000Z) https://www.livemint.com/market/stock-market-news/nse-f-o-stocks-list-tata-motors-meesho-ola-electric-among-7-stocks-to-enter-futures-and-options-segment-from-jan-11798514742366.html
-- Union Bank of India eyes $1 billion infrastructure bond sale, bankers say (Economic Times, 2026-12-29T03:51:01.000Z) https://economictimes.indiatimes.com/markets/bonds/union-bank-of-india-eyes-1-billion-infrastructure-bond-sale-bankers-say/articleshow/137126908.cms
-- The Iran war tested crypto. Here's how Dubai and bitcoin fared (CNBC, 2026-12-29T03:44:43.000Z) https://www.cnbc.com/2026/12/29/dubai-crypto-iran-war-bitcoin.html
-- Hong Kong home prices ease for a second month in November (Investing.com, 2026-12-29T03:36:17.000Z) https://www.investing.com/news/economy-news/hong-kong-home-prices-ease-for-a-second-month-in-november-5105730
-- Oil Steadies With US-Iran Deadlock and Attacks on Ships in Focus (Bloomberg, 2026-12-29T03:35:00.000Z) https://news.google.com/rss/articles/CBMingFBVV95cUxONkdNaURmRktGQVVBQnlJUTY5b3MySDY1WkhtZnBXTzItUUp1R19RRHV0bXNfVnN5alRXTDIyc0NYSV9pMk91VXUyQVZaRXRZalZHVmk4alVLR0J0U0FUMjN4NEE5bFl3MFM0MmNUZDFqRGNCVkdCZEpaMkR1Qm5EX2JXOG8yMWdxbnd2bTJoVmdrVFhiTUE5VnY2ckUxZw?oc=5
-- Asia stocks rebound as investors shrug off U.S. strikes on Cuba, chip curbs (Investing.com, 2026-12-29T03:33:39.000Z) https://www.investing.com/news/stock-market-news/asia-stocks-rebound-as-investors-shrug-off-us-strikes-on-cuba-chip-curbs-5105729
-- India Boosts Duty-Free Sugar Imports After Global Prices Slump (Bloomberg, 2026-12-29T03:29:04.000Z) https://www.bloomberg.com/news/articles/2026-12-29/india-boosts-duty-free-sugar-imports-after-global-prices-slump
-- Syrma SGS Technology among 6 stocks closing above VWAP (Economic Times, 2026-12-29T03:28:03.000Z) https://economictimes.indiatimes.com/markets/stocks/news/syrma-sgs-technology-among-6-stocks-closing-above-vwap/slideshow/137126854.cms
-- Singapore Dollar Consolidates Amid Holiday-Thinned Trading (WSJ, 2026-12-29T03:28:00.000Z) https://www.wsj.com/finance/currencies/asian-currencies-consolidate-as-traders-assess-u-s-strike-on-cuba-0079af17?mod=rss_markets_main
-- Chinese AI app Tipsy doubles valuation to over $1 billion, Bloomberg reports (Investing.com, 2026-12-29T03:24:30.000Z) https://www.investing.com/news/stock-market-news/chinese-ai-app-tipsy-doubles-valuation-to-over-1-billion-bloomberg-reports-5105727
-- Dividend, buyback record date today: Can Fin Homes, Vedanta Aluminium Metal - Details (Mint, 2026-12-29T03:21:58.000Z) https://www.livemint.com/market/stock-market-news/dividend-buyback-record-date-today-can-fin-homes-vedanta-aluminium-metal-details-11798512838855.html
-- Soybeans Edge up on Strong US Exports and Brazil Weather Woes (Bloomberg, 2026-12-29T03:19:56.000Z) https://www.bloomberg.com/news/articles/2026-12-29/soybeans-edge-up-on-strong-us-exports-and-brazil-weather-woes
-- US markets today: How Nvidia, Broadcom, AMD and other AI stocks performed amid fall in Wall Street futures? Explained (Mint, 2026-12-29T03:09:34.000Z) https://www.livemint.com/market/stock-market-news/us-markets-today-how-nvidia-broadcom-amd-and-other-ai-stocks-performed-amid-fall-in-wall-street-futures-explained-11798511715238.html
-- Strategists Downplay Intervention Threat Despite Yen Weakness (Mint, 2026-12-29T02:45:53.000Z) https://www.livemint.com/market/strategists-downplay-intervention-threat-despite-yen-weakness-11798512353946.html
-- Trump’s Cuba Strike Tests Bloc Forged by Carney, Lula, Sheinbaum (Bloomberg, 2026-12-29T02:44:38.000Z) https://www.bloomberg.com/news/articles/2026-12-29/trump-s-cuba-strike-tests-bloc-forged-by-carney-lula-sheinbaum
-- Hong Kong’s MTR Seeks $2.2 Billion in Debut Panda Bond Offering (Bloomberg, 2026-12-29T02:37:28.000Z) https://www.bloomberg.com/news/articles/2026-12-29/hong-kong-s-mtr-seeks-2-2-billion-in-debut-panda-bond-offering
-- Stock Market Outlook 2027: Earnings, oil prices and FPI flows to drive next leg of rally, says expert (Mint, 2026-12-29T02:36:24.000Z) https://www.livemint.com/market/stock-market-news/stock-market-outlook-2027-earnings-oil-prices-and-fpi-flows-to-drive-next-leg-of-rally-says-expert-11798510801116.html
-- Nifty Likely to be Sideways Till March, Emkay Says (Bloomberg, 2026-12-29T02:32:37.000Z) https://www.bloomberg.com/news/newsletters/2026-12-29/nifty-likely-to-be-sideways-till-march-emkay-says
-- Chip designer Alkaidsemi doubles on Hong Kong debut as Kunlun New Energy reverses gains (SCMP, 2026-12-29T02:29:20.000Z) https://www.scmp.com/business/markets/article/3379611/chip-designer-alkaidsemi-doubles-hong-kong-debut-kunlun-new-energy-reverses-gains
-- Stock Market LIVE: Sensex swings between profit & loss, Nifty below 25,400; realty & IT shares weigh (Business Standard, 2026-12-29T02:24:46.000Z) https://www.business-standard.com/markets/news/stock-market-live-december-29-nse-bse-sensex-today-nifty50-gift-nifty-us-cuba-deal-ipo-today-126122900058_1.html
-- Dollar stands strong as strikes on Cuba lift safe-haven demand, yen lingers (Economic Times, 2026-12-29T02:10:02.000Z) https://economictimes.indiatimes.com/markets/forex/forex-news/dollar-stands-strong-as-strikes-on-cuba-lift-safe-haven-demand-yen-lingers/articleshow/137125621.cms
-- 32 months of small-cap fund inflows: Are valuations still palatable? (Business Standard, 2026-12-29T01:52:44.000Z) https://www.business-standard.com/markets/news/32-months-of-small-cap-fund-inflows-are-valuations-still-palatable-126122801159_1.html
-- Wall Street ends lower as Cuba attack dampens risk appetite (Reuters, 2026-12-29T01:46:09.000Z) https://news.google.com/rss/articles/CBMitwFBVV95cUxNSnB6SzNjajdYZS1iR2hxaEt6bktJenVidkRrQ3BKVU5xeTJROWJNTlVkMnhPdnFlYjNrSlBFaFpORE1sMEU4ZTdtMzRIY2pxZ3RuU2FVSTktQ0pYa1FrREZ6XzNGclFUS01nd3RXbkhEbS1QZ2c0SFlTN1VxQnhUYXdNRF82WV9ZMndwR01rYnN4RzJSQ2pzVXZMMnQzdUZIcDhxazluTUhkUzJKcEQ2Qzg1clp6Y00?oc=5
-- Stock Market Live Updates: Sensex trades choppy, Nifty above 25,350; HUL, BEL slip 1% each (Economic Times, 2026-12-29T01:33:06.000Z) https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-tata-motors-ola-electric-share-price-29-december-2026/liveblog/137125332.cms
+- Stock Market Close: Banks, RIL drag Sensex 337 pts lower, Nifty below 25,300; PSU Bank index down 1% (Business Standard, 2026-12-29T02:24:21.000Z) https://www.business-standard.com/markets/news/stock-market-live-december-29-nse-bse-sensex-today-nifty50-gift-nifty-us-cuba-deal-ipo-today-126122900058_1.html
+- 32 months of small-cap fund inflows: Are valuations still palatable? (Business Standard, 2026-12-29T01:52:29.000Z) https://www.business-standard.com/markets/news/32-months-of-small-cap-fund-inflows-are-valuations-still-palatable-126122801159_1.html
+- Stock Market Highlights: Sensex settles 337 pts lower post CAS, Nifty below 25,250; Maruti, Cipla drop 2% each (Economic Times, 2026-12-29T01:33:06.000Z) https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-tata-motors-ola-electric-share-price-29-december-2026/liveblog/137125332.cms
 - Japanese fashion retailer Uniqlo wins back South Korean shoppers 7 years after boycott (Straits Times, 2026-12-29T01:30:00.000Z) https://www.straitstimes.com/business/japanese-fashion-retailer-uniqlo-wins-back-south-korean-shoppers-7-years-after-boycott
-- Stock market outlook today, Dec 29: Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues (Mint, 2026-12-29T01:20:54.000Z) https://www.livemint.com/market/stock-market-news/stock-market-outlook-today-dec-29-sensex-nifty-prediction-djia-s-p-nasdaq-gift-nifty-kospi-nikkei-taiwan-11798505112199.html
-- Global Market Today: Asian shares gain on hopes Cuba tensions will be brief (Economic Times, 2026-12-29T00:50:36.000Z) https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-shares-gain-on-hopes-cuba-tensions-will-be-brief/articleshow/137124973.cms
+- Stock market outlook today, Dec 29: Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues (Mint, 2026-12-29T01:20:54.000Z) https://news.google.com/rss/articles/CBMihAJBVV95cUxQS0pPM3RGNk1VVU91NkdMT0FmSWNIaVRXVEF4RDFZUExzV1RTQjV6QkxjNWlzM2poeUNoQmx3MnNMemdMem9pT2FhOHBSck9XRFpXZ05HellvbjNHMzVtc2p2Y0lWeGo0UFp2c0daZ1c0aU51Ulg0QndVMUxUdHVuUmhvSDdvM25GZlY5NDl3WVZDZmtfcjlOY3ZJZTJpMDJQQnU2Y0VnRDA2NGY2QlJNUUdkZnhCdnRRQnh4c1h3LUFLdzNMVXlmemFrdURGWEJJc1lFN3JiRFoyLTkwanFpSkYwTUhvYTh1MHprVzlES1pZamZScU9ndFQwRW5sU0dXREZ2RdIBigJBVV95cUxPM1VhSkJycXZVX3hQdjBNcldpemNRNHBKYmlTbjZnZ19yY2EyNHN2NVFqVE4xcU1hV3N6ejRvbEUybXBDX3F3dTJJdVdWQk1ITzhrWko0NWtLNHIwekRTQ3ViaHVpNXVBLTc5S1pYMjNiTEx1U21EeUdOOXEtbjBFUVJXS2h0Q1dHZG96UXdvakxKZ3JsTF9aOHh3ZGI3Y2NudENkUllNQnJfNTU1OEZHX29kdWRMOXZncnBGbklYNjRsUDdQRC1VazRVSGdCZ2Y5dWFwRzJTUko4OHNUeWJXUndFNnppcE8zMklHYUJyNV9ZM2VELXkzR3Jyb3ZiemRBdmdJNl9CZF9FZw?oc=5
+- Chinese stock markets hit by ‘absolutely brutal’ tech sell-off in 2026 (Financial Times, 2026-12-29T01:00:01.000Z) https://www.ft.com/content/170875c3-557b-4b06-a8a9-0150c325d6c0?syn-25a6b1a6=1
 - /C O R R E C T I O N - S&P Dow Jones Indices/ (Morningstar, 2026-12-28T23:50:00.000Z) https://news.google.com/rss/articles/CBMiowFBVV95cUxOMjl6QjJOUjJiRkRxd3IzbFREYWIyTGVxOUEwQk1hc0ZIbEVxQnFVSno3NzNWaGthUnVDWkpWYkM2eDBYMDdQY1h1YTdzRUJOcXdLTTFZZmVkVEFiWWtxZ1BCNnpucGFkUnJxa2ZBMDUxUGZaRk55RFFyQmZ2WGpHMnBobTJGNkgtaHlnM3FrdU93UElycnNJUmh6dGJzdnpzWHlj?oc=5
-- Japan’s AI Trade Shifts Toward Small-Cap Software, Cyber Firms (Mint, 2026-12-28T23:47:01.000Z) https://www.livemint.com/market/japans-ai-trade-shifts-toward-small-cap-software-cyber-firms-11798501621682.html
+- Japan’s AI Trade Shifts Toward Small-Cap Software, Cyber Firms (Bloomberg, 2026-12-28T23:11:42.000Z) https://news.google.com/rss/articles/CBMisgFBVV95cUxObjFXWHZaaTNud1dyQUg5LWUxNW43YTNtQU5QMjFhOGNfaFZGWmNQSTc0aDE3azQyZ2RRQ3puRDVMRGRXWXJuSUdJVjAySUI5RkZZN3ZjOG05djZKM3FmbjVHVGRtUXNzQTl3OE5lekVleXBoTnJFSjJpblJYckFZMFpVZ2lRR3JwZ3N5WFVyMWx1XzV4N1Mtb0ViZE03NkJfaDRxQWlfdTljeGZCUnFIaTBB?oc=5
 - Wu Qing’s 2027 challenge: keeping China stocks afloat after state rescue (SCMP, 2026-12-28T23:00:10.000Z) https://www.scmp.com/business/china-business/article/3378319/wu-qings-2027-challenge-keeping-china-stocks-afloat-after-state-rescue
-- Stocks Advance on Tech; Treasuries and Dollar Slip: Markets Wrap (Bloomberg, 2026-12-28T22:17:00.000Z) https://www.bloomberg.com/news/articles/2026-12-28/stock-market-today-dow-s-p-live-updates
 - US stocks close lower as Cuba attack dampens risk appetite (Straits Times, 2026-12-28T21:38:17.000Z) https://www.straitstimes.com/business/companies-markets/us-stocks-close-lower-as-cuba-attack-dampens-risk-appetite
 - Australian Stock Market Today: ASX Futures Rise On Cuba Strikes And Safe Haven Shift (Yahoo Finance, 2026-12-28T21:08:08.000Z) https://news.google.com/rss/articles/CBMinwFBVV95cUxQTWEyd2VoWG5qWm43bWZRTVl2NGZxdWJaY0g4ZlhoQzFDaUVxc0IweHhfV0ZkbDFKZHEydXNpY2szVVM1RUl3VTJYY2xBRU1sa18ydy1QYWpXd1lkNmdUcjJRSkNET21SYUlFblRVcmlPbVJwQ0ViaUF0T3Azd0JFNG9ndGR1R1dDLWVHX1dHN2NqUXlGRE9fb21FTzVRaGs?oc=5
-- Dow Jones Industrial Average (DJIA) Index Price Today - The Wall Street Journal (WSJ, 2026-12-28T20:17:00.000Z) https://news.google.com/rss/articles/CBMiVEFVX3lxTE9rQ0w4ZVpNT2ZLRkJUZDU1bnBLTk5QSHlTNDNtbUlYSTRqN0V0UnlhVDBMU3lsWng1TDNGdXd0aVRPZlNUZ1dKbFhKTG9KRkplclJTdA?oc=5
-- European stocks starts final week of year higher as energy, defensives gain (Reuters, 2026-12-28T17:44:42.000Z) https://news.google.com/rss/articles/CBMipwFBVV95cUxNUU1oM2stLUhYYk1NRDd3MzNMdXNlNkN6RXZKeUlBcXhMbFlKcUJqOF8wbE1HY3BsOXFhZE5OWDVqanlqSXZEVlR3MVhvWFBtNHoxT3hrZHpRcGtkTWNXa3NWREtzbGIwano4X0lydHNiSHNnTjJkTDVDSzg4SGZqWEVzSWFYVDZncWFvZE9jaFFuZGh3VTNISzJlT0N5bXF6dzNIU1ZJWQ?oc=5
-- 1,600% rally in 6 years! Multibagger small-cap defence stock to be in focus after securing ₹375-crore order (Mint, 2026-12-28T13:52:14.000Z) https://www.livemint.com/market/stock-market-news/1600-rally-in-6-years-multibagger-small-cap-defence-stock-to-be-in-focus-after-securing-rs-375-crore-order-11798465002765.html
+- Brazil Treasury Projects Rising Gross Debt in Lula’s Fourth Term (Bloomberg, 2026-12-28T20:21:17.000Z) https://news.google.com/rss/articles/CBMitgFBVV95cUxPLUdXYklfSGJpeDdqX3hNQndFeTMweXZCNUJHTmxyckdyb2wxSTkwRXd3NXRSbmF0V3VuSmZ4eXp2N1FxZXRzRjNNeGJSdHZUM09RRnZKaGxYeE1iWjktdzNEcmN1WFloODNwOEZ1VV9HOFpweUpiWTRwT3JIcHAyMWx1S05xUjJwRXYtRjRkbVlldG9qYnNfMjNjRzAxNHVuZVVTOGxyLW9NN3pVbkkwUUN2bTdIQQ?oc=5
 - With Trump Criticism, U.S. Chip Bill Strikes Nerves in China and Taiwan (WSJ, 2026-12-28T12:33:00.000Z) https://www.wsj.com/world/china/with-trump-criticism-u-s-chip-bill-strikes-nerves-in-china-and-taiwan-5da4bf8f?mod=rss_worldnews
 - The Embarrassing Nicknames of Mexico’s Drug Lords (WSJ, 2026-12-28T10:30:00.000Z) https://www.wsj.com/world/americas/mexicos-drug-lords-nicknames-el-chapo-64813307?mod=rss_worldnews
-- European shares muted as energy gains offset tech losses (Economic Times, 2026-12-28T10:08:29.000Z) https://economictimes.indiatimes.com/markets/us-stocks/news/european-shares-muted-as-energy-gains-offset-tech-losses/articleshow/137105985.cms
 - BYD software update gives 3 million cars independent navigation on Chinese streets (SCMP, 2026-12-28T07:24:55.000Z) https://www.scmp.com/business/china-evs/article/3379532/byd-software-update-gives-3-million-cars-independent-navigation-chinese-streets
 - Luxury complexes leverage Shanghai’s history, heritage as affluent buyers flock (SCMP, 2026-12-27T03:00:07.000Z) https://www.scmp.com/business/article/3378949/luxury-complexes-leverage-shanghais-history-heritage-affluent-buyers-flock
 
 ## Data warnings
 
-- 7 news feed(s) could not be read this time: Guardian business (HTTP 403); Google News: site:bloomberg.com central bank inflation oil dollar (HTTP 429); Google News: site:barrons.com central bank inflation oil dollar (no items); Google News: site:economist.com stock markets indices (no items); Google News: site:economist.com central bank inflation oil dollar (no items); Google News: European shares STOXX DAX FTSE ECB (no items).
+- 4 news feed(s) could not be read this time: Guardian business (HTTP 403); Google News: site:barrons.com central bank inflation oil dollar (no items); Google News: site:economist.com stock markets indices (no items); Google News: site:economist.com central bank inflation oil dollar (no items).
+- The written analysis is from 2026-12-29 and is being refreshed; the numbers are current.
 
 ## How to use this file
 
