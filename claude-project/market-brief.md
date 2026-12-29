@@ -118,9 +118,9 @@ Prices are Yahoo Finance daily closes; macro figures are official releases. Stat
 
 ## Written analysis already produced (each item was checked against its sources)
 
-**Headline:** Reuters reported Wall Street dipped as China chip curbs and the Cuba attack dampened risk appetite; S&P 500 closed at 7420.27 (1d -0.14%), Nasdaq Composite 1d -0.34%, while the US Dollar Index rose 0.35%.
-- Company effect, Nvidia (down on sp500, nasdaq): Economic Times said Nvidia, with Intel and Micron, slid as proposed Chinese restrictions on advanced chip exports weighed on tech shares.
-- Company effect, Samsung Electronics (down on kospi): Economic Times said Samsung Electronics and SK Hynix shares declined amid export uncertainty as KOSPI fell 1.02%.
+**Headline:** Reuters and Bloomberg reported US strikes on Cuba lifted the dollar and weighed on US equities (S&P 500 1d -0.16%); Asia rebounded on 2026-12-29 (Nikkei 1d 0.83%, Hang Seng 1d 0.98%).
+- Company effect, Nvidia, AMD and Broadcom (down on nasdaq, sp500): Mint: Nvidia fell around 3% in pre-market trading, AMD 1.5% and Broadcom 3.2% amid a fall in Wall Street futures. Closing effects on the indices are not stated.
+- Company effect, Xerox (up on sp500): Mint: Xerox finished at $1.77 per share, over 35% above the previous close of $1.31, despite the Wall Street sell-off. Index effect not stated.
 
 ## Headlines collected today
 
@@ -188,7 +188,6 @@ Prices are Yahoo Finance daily closes; macro figures are official releases. Stat
 ## Data warnings
 
 - 7 news feed(s) could not be read this time: Guardian business (HTTP 403); Google News: site:bloomberg.com central bank inflation oil dollar (HTTP 429); Google News: site:barrons.com central bank inflation oil dollar (no items); Google News: site:economist.com stock markets indices (no items); Google News: site:economist.com central bank inflation oil dollar (no items); Google News: European shares STOXX DAX FTSE ECB (no items).
-- The written analysis is from 2026-12-28 and is being refreshed; the numbers are current.
 
 ## How to use this file
 
