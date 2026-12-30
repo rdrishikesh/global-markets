@@ -118,12 +118,10 @@ Prices are Yahoo Finance daily closes; macro figures are official releases. Stat
 
 ## Written analysis already produced (each item was checked against its sources)
 
-**Headline:** US stocks ended lower on AI worries and rising yields (S&P 500 -0.34%, Nasdaq Composite -0.61%); Asia stumbled on chip stocks, and Brent fell 4.08% despite Houthi strikes on Saudi energy sites.
-- Company effect, Nvidia (down on sp500, nasdaq): Mint reported Nvidia shares declined 1.2% in a broader tech pullback.
-- Company effect, Broadcom (down on sp500, nasdaq): Mint reported Broadcom shares fell 1.5% in the AI-chip selloff.
-- Company effect, Alphabet (down on sp500, nasdaq): Economic Times said Alphabet declined after a Google code-theft incident; CNBC reported Google said an attacker stole code of Gemini AI models.
-- Company effect, Samsung Electronics (down on kospi): Mint reported Samsung shares are on course for their worst quarter since 2000 as AI sentiment clouds memory-chip profits.
-- Company effect, Reliance Industries (down on nifty50, sensex): Bloomberg reported Reliance is headed for its worst year since 2011, shedding more than 20%.
+**Headline:** S&P 500 closed 7327.74 (1d -0.89%) and Nasdaq -1.02% as Reuters reported shares slipping ahead of Fed minutes; Brent fell -4.96% to 84.94 while Euro Stoxx 50 edged up 0.23%.
+- Company effect, Alphabet (down on sp500, nasdaq): CNBC: Google said the Gemini hack was material and disclosed it via the SEC; Bloomberg said cybersecurity stocks lifted tech. Weights not provided.
+- Company effect, Adani Ports (up on nifty50): Economic Times: Adani Ports topped Nifty 50 stocks with a 24.9% gain in 2026.
+- Company effect, TCS (down on nifty50, sensex): Economic Times: TCS featured among the Nifty 50's biggest 2026 losers.
 
 ## Headlines collected today
 
@@ -191,7 +189,8 @@ Prices are Yahoo Finance daily closes; macro figures are official releases. Stat
 ## Data warnings
 
 - 3 news feed(s) could not be read this time: Euronews business (HTTP 406); Guardian business (HTTP 403); Google News: Bovespa Brazil Mexico stocks (no items).
-- The written analysis is from 2026-12-30 and is being refreshed; the numbers are current.
+- Dropped "Alphabet": number(s) 1.49 not found in its cited evidence.
+- Dropped "TCS": number(s) 1.55 not found in its cited evidence.
 
 ## How to use this file
 
