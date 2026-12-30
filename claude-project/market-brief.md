@@ -82,11 +82,12 @@ Prices are Yahoo Finance daily closes; macro figures are official releases. Stat
 
 ## Written analysis already produced (each item was checked against its sources)
 
-**Headline:** Reuters reported Wall St slipped on AI jitters and rising yields: S&P 500 closed 7390.04 (1d -0.39%), US 10-year yield 5.06, Brent 87.49 (1d -2.95%).
-- Company effect, Alphabet (down on sp500, nasdaq): CNBC reported Google said an attacker stole code of two AI models via an employee credential. Alphabet slipped on the day. Weights not provided.
-- Company effect, Nvidia (down on sp500, nasdaq): NDTV Profit said Nvidia bounced after a selloff at the open; Investing.com said its grip on the AI market loosens. Nvidia closed lower on the day. Weights not provided.
-- Company effect, Tesla (down on sp500, nasdaq): Bloomberg reported the US expanded its probe of Tesla door handles to 3.7 million vehicles. Tesla closed lower on the day. Weights not provided.
-- Company effect, Reliance Industries (down on sensex, nifty50): Business Standard reported banks and RIL dragged the Sensex 337 pts lower. Reliance Industries closed lower on the day. Weights not provided.
+**Headline:** US stocks ended lower on AI worries and rising yields (S&P 500 -0.34%, Nasdaq Composite -0.61%); Asia stumbled on chip stocks, and Brent fell 4.08% despite Houthi strikes on Saudi energy sites.
+- Company effect, Nvidia (down on sp500, nasdaq): Mint reported Nvidia shares declined 1.2% in a broader tech pullback.
+- Company effect, Broadcom (down on sp500, nasdaq): Mint reported Broadcom shares fell 1.5% in the AI-chip selloff.
+- Company effect, Alphabet (down on sp500, nasdaq): Economic Times said Alphabet declined after a Google code-theft incident; CNBC reported Google said an attacker stole code of Gemini AI models.
+- Company effect, Samsung Electronics (down on kospi): Mint reported Samsung shares are on course for their worst quarter since 2000 as AI sentiment clouds memory-chip profits.
+- Company effect, Reliance Industries (down on nifty50, sensex): Bloomberg reported Reliance is headed for its worst year since 2011, shedding more than 20%.
 
 ## Headlines collected today
 
@@ -154,7 +155,6 @@ Prices are Yahoo Finance daily closes; macro figures are official releases. Stat
 ## Data warnings
 
 - 2 news feed(s) could not be read this time: Guardian business (HTTP 403); Google News: site:economist.com stock markets indices (no items).
-- The written analysis is from 2026-12-29 and is being refreshed; the numbers are current.
 
 ## How to use this file
 
