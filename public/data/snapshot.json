@@ -2,9 +2,9 @@
  "schemaVersion": 2,
  "generatedAt": "2026-12-31T18:02:25.212Z",
  "models": {
-  "synthesis": "claude-sonnet-5-5"
+  "synthesis": "Claude (scheduled task)"
  },
- "inputHash": "d486880fcf6951b2",
+ "inputHash": "4f6592fdd81b9b89",
  "mood": {
   "label": "Risk-off",
   "basis": [
@@ -186,10 +186,12 @@
     7231.61
    ],
    "why": {
-    "technical": "Financial Times: US stocks slipped after Fed minutes hinted at further rate rises, with tech under selling pressure in thin year-end trading.",
-    "layman": "Stocks fell after the Fed hinted at more rate rises. Tech shares were sold.",
+    "technical": "Bloomberg and Investing.com reported US stocks pulling back as oil, copper and yields jumped; Economic Times cited AI concerns, rising yields and Iran tensions.",
+    "layman": "Stocks fell as oil and borrowing costs rose and worries about AI and Iran grew.",
     "sources": [
-     3
+     6,
+     7,
+     10
     ]
    }
   },
@@ -364,13 +366,7 @@
     49962.51,
     49318.41
    ],
-   "why": {
-    "technical": "Straits Times: US stocks dropped as AI uncertainty mounted; the Dow fell 0.98%.",
-    "layman": "US stocks dropped on AI uncertainty.",
-    "sources": [
-     8
-    ]
-   }
+   "why": null
   },
   {
    "id": "nasdaq",
@@ -543,13 +539,7 @@
     24729.82,
     24337.1
    ],
-   "why": {
-    "technical": "Mint: Nvidia, AMD and Broadcom came under pressure as the Nasdaq slid.",
-    "layman": "AI chip shares fell, dragging the Nasdaq down.",
-    "sources": [
-     18
-    ]
-   }
+   "why": null
   },
   {
    "id": "russell2000",
@@ -2950,7 +2940,13 @@
     22496.09,
     22723.81
    ],
-   "why": null
+   "why": {
+    "technical": "SCMP said Hong Kong and mainland stocks had a bruising year as stimulus hopes faded and tighter liquidity triggered outflows.",
+    "layman": "Hong Kong stocks had a poor year as hoped-for government support did not arrive.",
+    "sources": [
+     17
+    ]
+   }
   },
   {
    "id": "shanghai",
@@ -3469,7 +3465,14 @@
     25078.65,
     25309.9
    ],
-   "why": null
+   "why": {
+    "technical": "Mint reported Indian markets rose in the final session of the year; for the year the Nifty 50 was down 3.14% on geopolitics, oil and foreign selling.",
+    "layman": "India's index rose on the last day but fell for the year because of oil and the Iran conflict.",
+    "sources": [
+     15,
+     31
+    ]
+   }
   },
   {
    "id": "sensex",
@@ -6003,33 +6006,33 @@
   }
  ],
  "report": {
-  "generatedAt": "2026-12-31T10:35:47.607Z",
+  "generatedAt": "2026-12-31T23:20:32.311Z",
   "headline": {
-   "technical": "US stocks fell for a third straight day after Fed minutes leaned toward more rate hikes (S&P 500 1d -0.84%, Nasdaq -0.83%), while Europe edged higher and gold slid.",
-   "layman": "US stocks slipped again after the Fed signalled more interest rate rises. European shares edged up. Gold fell."
+   "technical": "US equities fell on the last session as Bloomberg and the FT reported yields and oil rising on reports of possible new US strikes on Iran; the S&P 500 closed -1.36% and the US 10-year yield at 5.19.",
+   "layman": "US stocks fell on the last trading day of the year as oil and borrowing costs jumped on reports the US may strike Iran again."
   },
   "global": {
-   "title": "Fed hike lean and AI worries weigh on US stocks into year-end",
+   "title": "Year-end: oil and yields jump, US stocks pull back",
    "status": {
-    "technical": "Fed minutes showed a strong lean to more rate hikes (Reuters, CNBC). The S&P 500 fell -0.84% in 1d and the Dow -0.98%. The US 10-year yield closed at 5.06 and the US Dollar Index at 106.96, with the dollar near its highs per Saxo Markets.",
-    "layman": "The Fed's meeting notes pointed to more interest rate rises. US stocks fell again on Wednesday. The dollar stayed strong, and borrowing costs are high: the 10-year US government yield is 5.06."
+    "technical": "WSJ and CNBC reported oil jumping 6% after the New York Times said Trump was weighing major new strikes on Iran. The S&P 500 closed -1.36%, Nasdaq Composite -1.59%, WTI +6.00%, US 10-year yield 5.19 (1d 2.63%), US Dollar Index 107.41.",
+    "layman": "Oil jumped after a report the US may strike Iran again. Government borrowing costs and the dollar rose too. US stocks fell: the S&P 500 lost 1.36% and the Nasdaq lost 1.59%."
    },
    "consequence": {
-    "technical": "If the Fed raises rates again at its Jan 26-27 meeting, as investors expect per the Straits Times, higher borrowing costs could keep pressure on tech shares, as the Financial Times described.",
-    "layman": "If the Fed does raise rates again in late January, as investors expect, borrowing gets pricier. The Financial Times said that worry has already weighed on tech shares."
+    "technical": "The FT reported that rising crude is bolstering Fed rate rise bets. If oil stays elevated, then inflation worries and higher yields could keep weighing on equities, as Reuters said they did in the weakest year since 2022; this is conditional, not a forecast.",
+    "layman": "If oil stays expensive, prices could keep rising, and then central banks may raise interest rates more. Higher rates tend to weigh on stocks. That is an if, not a prediction."
    },
    "impact": {
-    "technical": "Tech and AI-linked shares are under pressure (Nasdaq 1d -0.83%). Gold is down on the hawkish Fed outlook, and the dollar is firm on hawkish Fed expectations and haven demand.",
-    "layman": "Tech shares took the hit. Gold fell because higher rates make it less attractive. The dollar stayed strong."
+    "technical": "The Financial Times reported US short-term borrowing costs at the highest in more than two years. Indian bonds had their worst year since 2022 on the oil shock, per the Economic Times. Evidence on sector effects in these notes is thin.",
+    "layman": "People and firms who borrow face higher costs. Indian bonds had a rough year because of oil. The notes say little about which stocks are hit hardest."
    },
    "outlook": {
-    "technical": "Base rates, not predictions: after ordinary days the S&P 500 rose the next day 54% of 848 times and over the next 5 days 58% of 844 times.",
-    "layman": "This is history, not a forecast. After similar quiet days, the S&P 500 was higher the next day 54% of the time and five days later 58% of the time."
+    "technical": "Base rates, not predictions: after ordinary days the S&P 500 rose the next day 54% of 849 times and over the next 5 days 58% of 845 times. Look-alike days: next 5 days rose 2 of 5 times (median -0.42%).",
+    "layman": "Looking at history, not predicting: after days like this the S&P 500 rose the next day 54% of the time and over the next 5 days 58% of the time. History is not a promise."
    },
    "quant": [
     "sp500",
-    "dow",
     "nasdaq",
+    "wti",
     "us10y",
     "dxy"
    ],
@@ -6039,164 +6042,129 @@
     3,
     4,
     5,
-    6,
-    7
+    6
    ]
   },
   "regions": [
    {
-    "title": "Americas: US stocks slide, Canada and Mexico slip",
+    "title": "Americas: US stocks slip on the final day",
     "status": {
-     "technical": "US stocks fell for a third straight session (Yahoo Finance). The Russell 2000 fell -1.53% in 1d, the S&P 500 -0.84% and the Dow -0.98%. The TSX fell -0.60% and the IPC -0.24%.",
-     "layman": "US stocks fell for the third day in a row. Smaller US companies fell most. Canada and Mexico slipped slightly."
+     "technical": "Bloomberg and Investing.com reported US stocks pulling back as oil, copper and yields rose. S&P 500 -1.36%, Dow -1.29%, Nasdaq Composite -1.59%, Russell 2000 -1.67%. NDTV Profit said the S&P 500 eyes its longest monthly losing streak since 2011.",
+     "layman": "US stocks fell across the board on the last day of the year. A report said the S&P 500 is on its longest monthly losing streak since 2011."
     },
     "consequence": {
-     "technical": "If hawkish Fed expectations persist, the Financial Times said selling pressure on tech shares could continue.",
-     "layman": "If worries about high borrowing costs continue, tech shares could stay under pressure."
+     "technical": "Bloomberg noted the S&P 500 approaching a large options position expiring at the close in a thin session. If that level holds sway, volatility can be higher than usual; the notes give no direction.",
+     "layman": "Trading was thin and a big options deadline was close. That can make prices jumpier than normal."
     },
     "impact": {
-     "technical": "The Dow, S&P 500 and Nasdaq all closed lower; the Russell 2000 is -3.86% over 1m.",
-     "layman": "Big and small US companies were all hit."
+     "technical": "Reuters reported Wall Street heading for its weakest year since 2022 on AI jitters and rate hikes. The S&P 500 sits below its 50-day average by -1.97%.",
+     "layman": "Reuters said it was the weakest year for Wall Street since 2022, with worries about AI and higher interest rates."
     },
     "outlook": {
-     "technical": "Base rates, not predictions: after ordinary days the Nasdaq rose the next day 55% of 828 times and the next 5 days 59% of 824 times.",
-     "layman": "History, not a forecast: after similar days the Nasdaq rose the next day 55% of the time."
+     "technical": "Base rates, not predictions: after one-day falls bigger than 1 standard deviation, the Dow rose the next day 56% of 162 times; Nasdaq Composite next 5 days rose 59% of 825 times after ordinary days.",
+     "layman": "History, not a forecast: after ordinary days the Nasdaq rose over the next 5 days 59% of the time."
     },
     "quant": [
-     "russell2000",
      "sp500",
      "dow",
-     "tsx",
-     "ipc",
-     "nasdaq"
+     "nasdaq",
+     "russell2000"
     ],
     "sources": [
-     1,
-     3,
-     8
+     4,
+     6,
+     7,
+     8,
+     9,
+     10
     ]
    },
    {
-    "title": "Europe: modest gains in thin year-end trading",
+    "title": "Europe: muted year-end, set for a yearly gain",
     "status": {
-     "technical": "Euro Stoxx 50 +0.23% 1d, DAX +0.35%, CAC 40 +0.11%, FTSE 100 +0.03%. Reuters said European shares were poised for their strongest monthly gain since April, and the FTSE 100 was muted in thin trading.",
-     "layman": "European shares edged up in quiet trading. Reuters said Europe was heading for its best month since April."
+     "technical": "Reuters reported European stocks muted in year-end trade and set for a yearly gain. Euro Stoxx 50 -0.17% (YTD 8.71%), FTSE 100 0.11% (YTD 10.36%).",
+     "layman": "European stocks barely moved on the last day and are heading for a gain over the year."
     },
     "consequence": {
-     "technical": "The WSJ reported Spanish inflation cooled to a nine-month low on lower fuel prices, a reassuring sign for the ECB after its rate rise this month.",
-     "layman": "Spanish price rises slowed. That is good news for the European central bank, which raised rates this month."
+     "technical": "Yahoo Finance said FTSE 100 futures nudged higher on oil-driven inflation worries. If oil stays high, then energy-heavy indices may hold up better; the notes do not confirm this.",
+     "layman": "Higher oil prices worry people about inflation. Some UK stocks tied to oil and gas did well this year, according to the FT."
     },
     "impact": {
-     "technical": "Euro area inflation (HICP, YoY) was 1.9 % for 2025-12; the ECB main refinancing rate is 2.9 %.",
-     "layman": "Lower inflation helps households; the ECB's main rate is 2.9 %."
+     "technical": "The FT reported AI suppliers and the FTSE's oil and gas champions were among 2026's UK winners. Bloomberg said the year hinged on the Iran war and AI.",
+     "layman": "The FT said AI suppliers and oil and gas firms were the year's UK winners."
     },
     "outlook": {
-     "technical": "Base rates, not predictions: after ordinary days the Euro Stoxx 50 rose the next day 53% of 845 times.",
-     "layman": "History, not a forecast: after similar days the Euro Stoxx 50 rose the next day 53% of the time."
+     "technical": "Euro Stoxx 50 trend is up with RSI14 60.5. The market data here carries no base rates for Europe I cite; treat any forward view as unsupported.",
+     "layman": "Europe has been in an upward trend. The notes don't give a reliable guide for what comes next."
     },
     "quant": [
      "eurostoxx50",
-     "dax",
-     "cac40",
-     "ftse100",
-     "macro:ea_hicp",
-     "macro:ecb_refi"
+     "ftse100"
     ],
     "sources": [
-     9,
-     10,
      11,
-     12
+     12,
+     13,
+     14
     ]
    },
    {
-    "title": "Asia-Pacific: mostly lower in thin year-end trade",
+    "title": "Asia-Pacific: India down for the year, China weak",
     "status": {
-     "technical": "Asian equities edged lower in quiet trading after the Fed minutes (Economic Times). S&P/ASX 200 1d -0.90%, KOSPI -1.16%, Hang Seng -0.33%, TAIEX -0.40%, Nikkei 225 +0.50%.",
-     "layman": "Most Asian markets dipped in quiet year-end trading. Japan was an exception and rose."
+     "technical": "Mint reported the Nifty 50 down 3.14% in the year, ending a decade-long winning streak, on geopolitical tension, higher oil and foreign selling. SCMP said mainland and Hong Kong stocks endured a frustrating year as stimulus hopes faded; Hang Seng YTD -11.34%.",
+     "layman": "India's main stock index fell over the year, ending a long winning streak because of oil and the Iran conflict. Chinese and Hong Kong stocks also had a poor year."
     },
     "consequence": {
-     "technical": "If US rate expectations stay high, the Economic Times said higher borrowing costs could weigh on markets.",
-     "layman": "If borrowing costs stay high, that could weigh on markets."
+     "technical": "If oil stays high, the Economic Times said Indian yields have risen with US yields and inflation; further pressure on Indian assets would be conditional on crude.",
+     "layman": "If oil stays expensive, India, which has seen higher bond yields, may stay under pressure."
     },
     "impact": {
-     "technical": "The WSJ and Bloomberg reported South Korean inflation accelerated more than expected, keeping further tightening possible. Reuters said Australian shares are set for their smallest annual gain since 2014.",
-     "layman": "Korea's prices rose faster than expected. Australian shares had their weakest year since 2014, Reuters said."
+     "technical": "Business Standard said the Nifty 50 moved 2 per cent or more on 11 trading days, driven mostly by the US-Iran war. Mint said Nifty Pharma gained 38.5%.",
+     "layman": "Oil and war news caused big swings in India. Pharma shares were a bright spot."
     },
     "outlook": {
-     "technical": "Base rates, not predictions: after ordinary days the Nikkei 225 rose the next day 53% of 823 times and over the next 5 days 57% of 819 times.",
-     "layman": "History, not a forecast: after similar days Japan's Nikkei was higher the next day 53% of the time."
+     "technical": "No base-rate lines for these indices are cited here; the notes support no directional view.",
+     "layman": "The notes don't give enough to say what happens next."
     },
     "quant": [
-     "asx200",
-     "kospi",
+     "nifty50",
      "hangseng",
-     "taiex",
-     "nikkei"
+     "sensex"
     ],
     "sources": [
-     13,
-     14,
+     5,
      15,
-     16
+     16,
+     17,
+     18
     ]
    }
   ],
   "drivers": [
    {
-    "title": "Fed minutes point to more rate hikes",
+    "title": "Iran strike reports lift oil",
     "status": {
-     "technical": "The Dec. 8-9 minutes showed officials see more rate hikes ahead, some open to bigger moves (CNBC). Reuters said minutes showed a strong lean to more hikes. The 10-year yield closed at 5.06.",
-     "layman": "The Fed's meeting notes said more interest rate rises may be needed. Some officials are open to bigger rises."
+     "technical": "CNBC reported Brent and WTI rose after the New York Times said Trump was considering major new strikes on Iran. Bloomberg said Tehran vowed to retaliate. WTI +6.00%, Brent 3.40%.",
+     "layman": "A report that the US may strike Iran sent oil prices up sharply."
     },
     "consequence": {
-     "technical": "The Straits Times said investors expect another hike at the Jan 26-27 meeting; if so, borrowing costs could stay elevated.",
-     "layman": "Investors expect another rise in late January. If it happens, loans stay costly."
+     "technical": "If strikes occur and Tehran retaliates, then supply risk could keep crude elevated; Bloomberg also said the oil market braces for surplus, which cuts the other way.",
+     "layman": "If conflict grows, oil could stay high. But one report says the market also expects extra supply."
     },
     "impact": {
-     "technical": "Dollar and yields firm, gold lower (Reuters).",
-     "layman": "The dollar is strong and gold is weaker."
+     "technical": "Straits Times said both benchmarks were on track for their biggest annual gains since 2021; Reuters said oil was the top commodity gainer.",
+     "layman": "Oil was the year's top commodity winner, which raises costs for fuel users."
     },
     "outlook": {
-     "technical": "Base rates, not predictions: the S&P 500 rose over the next 5 days 58% of 844 times after ordinary days.",
-     "layman": "History, not a forecast: five days later the S&P 500 was higher 58% of the time."
+     "technical": "The notes provide no base rate for oil; no directional view is supported.",
+     "layman": "The notes don't tell us where oil goes next."
     },
     "quant": [
-     "us10y",
-     "dxy",
-     "sp500"
+     "wti",
+     "brent"
     ],
     "sources": [
-     2,
-     4,
-     5,
-     17
-    ]
-   },
-   {
-    "title": "AI uncertainty hits chip and mega-cap tech",
-    "status": {
-     "technical": "Mint reported Nvidia fell 2.46% to close at $136.67. Nvidia -2.46%, Meta -2.34% and Alphabet -1.23% in 1d; Microsoft +0.07%. Reuters and Investing.com cited AI uncertainty.",
-     "layman": "Big AI-linked shares fell, led by Nvidia. Microsoft was the exception."
-    },
-    "consequence": {
-     "technical": "If AI worries persist, the WSJ said analysts are still banking on double-digit stock gains in 2027.",
-     "layman": "Even so, the WSJ said many investors still expect solid gains in 2027."
-    },
-    "impact": {
-     "technical": "Nasdaq 1d -0.83%; 3m -7.93%.",
-     "layman": "The tech-heavy Nasdaq is lower over three months."
-    },
-    "outlook": {
-     "technical": "Base rates, not predictions: Nasdaq rose the next 5 days 59% of 824 times after ordinary days.",
-     "layman": "History, not a forecast: the Nasdaq was higher five days later 59% of the time."
-    },
-    "quant": [
-     "hw:sp500",
-     "nasdaq"
-    ],
-    "sources": [
-     18,
+     3,
      19,
      20,
      21,
@@ -6204,82 +6172,97 @@
     ]
    },
    {
-    "title": "Copper jumps on US tariff announcement",
+    "title": "Yields and the dollar rise on rate-hike bets",
     "status": {
-     "technical": "Bloomberg reported copper surged after the US said it will impose a 15% tariff on refined copper imports from Jan. 1. Copper 1d 13.44%.",
-     "layman": "Copper prices jumped after the US said it will tax imported refined copper at 15% from Jan. 1."
+     "technical": "Bloomberg reported US 10-year yields set to end the year above 5% for the first time in a quarter century; the close was 5.19. Nasdaq reported the dollar jumping; Reuters said the dollar heads for its best year since 2015. US Dollar Index 107.41.",
+     "layman": "US government borrowing costs ended the year above 5%, and the dollar had its best year since 2015."
     },
     "consequence": {
-     "technical": "If the tariff takes effect Jan. 1 as proclaimed, imports of refined copper into the US become costlier (Bloomberg).",
-     "layman": "If it starts on Jan. 1, imported copper gets pricier in the US."
+     "technical": "Reuters said investors see the dollar supported by rate outlooks; if more hikes come, then yields and the dollar could stay firm, which Mint said may weigh on gold.",
+     "layman": "If rates keep going up, the dollar may stay strong, which can hurt gold."
     },
     "impact": {
-     "technical": "Copper 5d 13.22%.",
-     "layman": "Anyone buying copper-heavy goods could be affected; the notes give no detail."
+     "technical": "Gold closed with 1d 1.70% but YTD -17.22%; Reuters said precious metals took a beating in the year.",
+     "layman": "Gold had a bad year as rates and the dollar rose."
     },
     "outlook": {
-     "technical": "The notes give no base rate for this; evidence is thin.",
-     "layman": "Not enough information to say what happens next."
+     "technical": "Base rates for yields are not cited; no directional view supported.",
+     "layman": "The notes can't say where rates go next."
+    },
+    "quant": [
+     "us10y",
+     "dxy",
+     "gold"
+    ],
+    "sources": [
+     22,
+     23,
+     24,
+     25,
+     26,
+     27
+    ]
+   },
+   {
+    "title": "New US copper tariff",
+    "status": {
+     "technical": "CNBC reported a 15% US tariff on refined copper imports from Jan. 1, rising to 30% in 2028. Copper 1d 11.33%.",
+     "layman": "The US will tax imported refined copper starting Jan. 1, and copper prices jumped."
+    },
+    "consequence": {
+     "technical": "If the tariff stays in place, then US copper import costs rise; Bloomberg interviewed a mining executive on what it means for the industry.",
+     "layman": "If the tax stays, copper may cost more in the US."
+    },
+    "impact": {
+     "technical": "Investing.com tied the copper jump to the tariffs; Yahoo Finance said new US tariffs on Canadian autos and steel also start on New Year's Day.",
+     "layman": "Other tariffs on Canadian cars and steel also begin on New Year's Day."
+    },
+    "outlook": {
+     "technical": "No supported base rate is cited for copper.",
+     "layman": "The notes don't say what copper does next."
     },
     "quant": [
      "copper"
     ],
     "sources": [
-     23,
-     24,
-     25
+     7,
+     28,
+     29,
+     30
     ]
    }
   ],
   "events": [
    {
-    "when": "Jan 26-27",
-    "title": "Fed policy meeting",
-    "technical": "Investors expect the Fed to raise rates again at this meeting (Straits Times).",
-    "layman": "Investors expect the Fed to raise interest rates again at this meeting.",
+    "when": "Jan. 1",
+    "title": "US 15% tariff on refined copper imports begins",
+    "technical": "CNBC said the duty rises to 30% in 2028; copper futures rallied on the news.",
+    "layman": "A new US tax on imported copper starts, and copper prices already jumped.",
     "sources": [
-     2
+     28
+    ]
+   },
+   {
+    "when": "New Year's Day",
+    "title": "US tariffs on Canadian autos and steel take effect",
+    "technical": "Yahoo Finance reported the new tariffs go into effect on New Year's Day.",
+    "layman": "New US taxes on Canadian cars and steel begin on New Year's Day.",
+    "sources": [
+     30
     ]
    },
    {
     "when": "Jan. 1",
-    "title": "US 15% tariff on refined copper takes effect",
-    "technical": "A White House proclamation sets the 15% tariff from Jan. 1, 2027 (Bloomberg).",
-    "layman": "A 15% US tax on imported refined copper starts on Jan. 1.",
+    "title": "US stock and bond markets closed",
+    "technical": "Mint said US stock and bond markets close on New Year's Day; NSE and BSE operate as usual.",
+    "layman": "US markets are closed for the holiday, while India's markets stay open.",
     "sources": [
-     23,
-     24
+     31,
+     32
     ]
    }
   ],
-  "companyEffects": [
-   {
-    "company": "Nvidia",
-    "indices": [
-     "nasdaq",
-     "sp500"
-    ],
-    "direction": "down",
-    "technical": "Mint reported Nvidia declined 2.46% to close at $136.67 as AI stocks came under pressure.",
-    "layman": "Nvidia fell 2.46%, helping drag the Nasdaq lower.",
-    "sources": [
-     18
-    ]
-   },
-   {
-    "company": "Meta Platforms",
-    "indices": [
-     "nasdaq",
-     "sp500"
-    ],
-    "direction": "down",
-    "technical": "Mint reported Meta Platforms declined 2.2% in the sell-off.",
-    "layman": "Meta fell 2.2%.",
-    "sources": [
-     19
-    ]
-   }
-  ]
+  "companyEffects": []
  },
  "macro": [
   {
@@ -7959,208 +7942,263 @@
  "sources": [
   {
    "n": 1,
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPMHdZSk9maUhETC1rSjh2cC14dUk4RHgxckltUFlVV05OMEs4dUMwTTFFSEl4bTdSSXhLMzhlTS1WT1VYYXcxODJvX2lPb29QVkpLOExoNkZvZGxLU3Y0dVBsRjU2SG10SU1jTmJOUlhXZWJaTl9jVUdKbHIzQUxWMjREdVdLaV9qby1rRi1XTVRpZldWNE5n?oc=5",
-   "title": "U.S. stock futures steady after Wall Street’s third straight decline",
-   "publisher": "Yahoo Finance",
-   "tier": "data",
+   "url": "https://www.wsj.com/finance/commodities-futures/stock-futures-and-treasurys-weaken-as-oil-prices-climb-on-last-day-of-2026-8bb5f36e?mod=rss_markets_main",
+   "title": "Oil, Treasury Yields Jump on Prospect of Attack on Iran",
+   "publisher": "WSJ",
+   "tier": "press",
    "pageAge": "2026-12-31"
   },
   {
    "n": 2,
-   "url": "https://www.straitstimes.com/business/economy/us-fed-minutes-show-strong-lean-to-more-rate-hikes-heightened-inflation-concern",
-   "title": "US Fed minutes show strong lean to more rate hikes, heightened inflation concern",
-   "publisher": "Straits Times",
+   "url": "https://www.ft.com/content/8926a9f4-670c-436a-afd2-c8eab8d94893?syn-25a6b1a6=1",
+   "title": "Oil and Treasury yields jump as Trump weighs new strikes on Iran",
+   "publisher": "Financial Times",
    "tier": "press",
-   "pageAge": "2026-12-30"
+   "pageAge": "2026-12-31"
   },
   {
    "n": 3,
-   "url": "https://www.ft.com/content/f68a9c97-3391-4b6b-9108-01383187b6bf?syn-25a6b1a6=1",
-   "title": "US stocks slip after Fed minutes hint at further rate rises",
-   "publisher": "Financial Times",
+   "url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
+   "title": "Oil prices jump 6% on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years",
+   "publisher": "CNBC",
    "tier": "press",
-   "pageAge": "2026-12-30"
+   "pageAge": "2026-12-31"
   },
   {
    "n": 4,
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNOEVIUWxKaG53UXROWGlEUllCOU5lZWZiX1JVbGFTZHVxN21rNGRUR0gxd0g3c3hHWEUtcmU3SWFEQi16VUNJNmJQSWFCSllxRFdrTmRRekhsd0xwRWM0THo2RUgwaTJzSVJwa2FyTWc0WC1kSTB5LTJpZEZQS19iR0I0TFE2Q1E1TTNUNTVCMlg0OE5VbV9iSkplY3dlczVqdVdOaGMwbUtYVjdhNHB4NHZGMlk?oc=5",
-   "title": "Fed December meeting minutes show strong lean to more rate hikes, heightened inflation concern",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRmtUc0VsQ25MdGJUTkFKSGVWWTVZUS1lVkFDWjVFMF95ekFhSV90cGJKZUtrcmZsSDlzLVF5V2h3ZHF1STRCeEU0WS1teU9WR0I2cTd1RUNnS2NkUUdWS09BazdMTjdxUnRhWWZiTVhNTnlIcjE0azBrdW1xNDRINDE4TzVwbUkzUjNWTGZXci1OdU1ERHBJdTNiUDE4ZVlMcEJNMUtqYXJEZ3A5UXYzRi1fd2tLdTg?oc=5",
+   "title": "Wall St headed for weakest year since 2022 as AI jitters, rate hikes dent appetite",
    "publisher": "Reuters",
    "tier": "press",
-   "pageAge": "2026-12-30"
+   "pageAge": "2026-12-31"
   },
   {
    "n": 5,
-   "url": "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html",
-   "title": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show",
-   "publisher": "CNBC",
+   "url": "https://economictimes.indiatimes.com/markets/bonds/indian-bonds-suffer-worst-year-since-2022-on-oil-shock-rate-hikes/articleshow/137201377.cms",
+   "title": "Indian bonds suffer worst year since 2022 on oil shock, rate hikes",
+   "publisher": "Economic Times",
    "tier": "press",
-   "pageAge": "2026-12-30"
+   "pageAge": "2026-12-31"
   },
   {
    "n": 6,
-   "url": "https://www.wsj.com/finance/currencies/hawkish-fed-haven-demand-lift-dollar-into-year-end-7179ac78?mod=rss_markets_main",
-   "title": "Hawkish Fed, Haven Demand Lift Dollar Into Year-End",
-   "publisher": "WSJ",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-31/bloomberg-surveillance-12-31-2026-video",
+   "title": "Crude Rises, Yields Surge, and Stocks Stumble Ahead of Final Trading Day for 2026",
+   "publisher": "Bloomberg",
    "tier": "press",
    "pageAge": "2026-12-31"
   },
   {
    "n": 7,
-   "url": "https://economictimes.indiatimes.com/markets/commodities/news/gold-heads-for-biggest-annual-drop-since-2013-on-hawkish-fed-outlook/articleshow/137185837.cms",
-   "title": "Gold heads for biggest annual drop since 2013 on hawkish Fed outlook",
+   "url": "https://www.investing.com/news/economy-news/stocks-dip-dollar-stands-tall-as-ai-worries-loom-over-2027-5108446",
+   "title": "Oil and copper jump as Trump imposes tariffs, US stocks pull back",
+   "publisher": "Investing.com",
+   "tier": "data",
+   "pageAge": "2026-12-31"
+  },
+  {
+   "n": 8,
+   "url": "https://www.bloomberg.com/news/articles/2026-12-31/s-p-500-sinks-toward-key-options-level-as-expiration-approaches",
+   "title": "S&P 500 Sinks Toward Key Options Level as Expiration Approaches",
+   "publisher": "Bloomberg",
+   "tier": "press",
+   "pageAge": "2026-12-31"
+  },
+  {
+   "n": 9,
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOMUlNRGNZUHM3bWdBZ3BYUGFIZlF1NDBEMURMYkg1N1Z3Ym9uLVVNNmVuS2FmZVR3ZnVFWGQwZkk5ZnNndEVVOVkybS1kRzZkRDRldkpVMV9uTWpSZ3dwUy1wX1VGeVV1ZUtoRkE4S2d2SEhiWkF3S1gxUzVJRjVqeGpLenpvU1A0Q0ZSaHpPUHJmY1BOQWs1Um0tYzRmcnNmMnlETXV3MU9ISE5NZnRWNlY1VWYzS19CZGpyMndUTUpOQlUtcWI4Nm9ab3I3dEhT0gHYAUFVX3lxTE0xdmRhZmoyWFlDc0k3ZEY0ZE1ZZ1hPZ0xMT2hCVVc4Z1UwUm43WG1LbHdjWWxTVTR5RURYdkxwVngtUVBaMUNFT3YtZExCN2R5LVZqU3pPaUltMlY1bGgzVXFKMEhhcW1hVnlYZG90MjduV2ZHLVlfRzFBbEFKajN3aE1wMFhHWG5CVlJpdmZHNEJzWHRzV0d1d0RnN3dkcHYtejZJZ1BXc1Z4Z2VxZm92bFotdnpYcGNvcnhmQmVVSlkzSlJGYmdfZ2cwczlmUl9IbFgxQTFhMg?oc=5",
+   "title": "US Stock Market Today: Dow, Nasdaq Slip; S&P 500 Eyes Longest Monthly Losing Streak Since 2011",
+   "publisher": "NDTV Profit",
+   "tier": "press",
+   "pageAge": "2026-12-31"
+  },
+  {
+   "n": 10,
+   "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-wall-street-nvidia-ai-stocks-semiconductor-stocks-copper-stocks-oil-prices-brent-crude-fed-rate-hikes-interest-rates-treasury-yields-us-iran-tensions-stock-market-today-31st-december-2026/liveblog/137201510.cms",
+   "title": "US Stock Market live: US stocks fall as AI concerns, rising yields and Iran tensions weigh on Wall Street",
    "publisher": "Economic Times",
    "tier": "press",
    "pageAge": "2026-12-31"
   },
   {
-   "n": 8,
-   "url": "https://www.straitstimes.com/business/companies-markets/stocks-drop-as-ai-uncertainty-mounts",
-   "title": "US stocks drop as AI uncertainty mounts",
-   "publisher": "Straits Times",
-   "tier": "press",
-   "pageAge": "2026-12-30"
-  },
-  {
-   "n": 9,
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPdnR5VHRzZEx1VVZKU2lsakhoRDluMVN0bEpHaC1seGJhS2ZhVXVySVZIb2dTWGVyQnpEdThUT1hJZkE1R2gtLVRhYlhtWHRORWxnU1FtQjY5alJFOXBMcHVVTWlpemYzdEJQbGp4a1FBYnZKSi1DY2J5Z194eFlzSnJPdkl4UUNaODNWOWlZLU8xUHBnOHUyWTllUk5LcHhKQi14R25vVjhHeFFMZnl3?oc=5",
-   "title": "European shares poised for strongest monthly gain since April; Fed minutes in focus",
-   "publisher": "Reuters",
-   "tier": "press",
-   "pageAge": "2026-12-30"
-  },
-  {
-   "n": 10,
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPMDFLUXF6eF9sSG5KblIzM0RBWm1Xc1hZd19BQ211bjRVb09fQldBZWRmSm10S3czc3I5c1luM19KMUhGSnVYTVFQSnhWY3VEeU9wd1JrR0w2aEFkMXJKZTJBcklaT3loTW9zcWZzS3ExdUMzQ3A4QzRRYTBhclhQdHhiQklRQjJFVVYyWl9LSV9jZXNUNzZwcW5VeXdjVmNTOHc?oc=5",
-   "title": "FTSE 100 muted as consumer gains offset broader market caution in thin trading",
-   "publisher": "Reuters",
-   "tier": "press",
-   "pageAge": "2026-12-30"
-  },
-  {
    "n": 11,
-   "url": "https://www.wsj.com/economy/global/spanish-inflation-cools-to-nine-month-low-on-lower-fuel-prices-8b856d5b?mod=rss_socialeconomyfeed",
-   "title": "Spanish Inflation Cools to Nine-Month Low on Lower Fuel Prices",
-   "publisher": "WSJ",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOS25nZ3c4VmtDZllqZnc2RlNKajJGeVpzQXpIZDBBVkYwbmdTSXFhckNhc0ZyWVVTSjhhN0IxNWs4Rl9qME9RQmlQZFdGMTdGTUxCMEkwRllaT3k0NDhuaWx5R2U5eGZWWVlweHFraW0wakpBcjliZEFQeXZsYU9vUlY2NWNLX2F1RDRoNVdLZkNNMHQwVWZmQjdPRlI5bkxNUWxZN0xn?oc=5",
+   "title": "European stocks muted in year-end trade; set for yearly gain",
+   "publisher": "Reuters",
    "tier": "press",
-   "pageAge": "2026-12-30"
+   "pageAge": "2026-12-31"
   },
   {
    "n": 12,
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZlhSaGJna1NodmJWUGlEN0hGY1FTMEZheURLOVRuT1hKNE82ejMtVTZiZk5jTG9rZnl2ZDlPVzlsMl9OY01JcXZuakJtc1BqQkR4dnhrMEwtWjM5blE0SF9iUXBjb19aNUZPc2RGc0ZKZkFaZUdsQlZ6SmdaZGNLbndzcjV2T1R3aTU4ZGdoUXZwVWUwLTEwcDRyb2VreUlSYTBqRkZ3TzlBQVJHQmQ0dw?oc=5",
-   "title": "European Stocks Climb as Fourth Straight Yearly Gain Beckons",
-   "publisher": "Bloomberg",
-   "tier": "press",
-   "pageAge": "2026-12-30"
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPM2NBOTg1NlRFNjdfM2ozSDItcHlvblo1ZUtxbGIyZ0t2dlFqUV8xa2U5WXg5OUVRa01qN0I1UUtUcGsxR3BuSkVHMDN6X2Y3c0FFanNxZXpMaWVqZm04Z0h0UjZ0M01JVmg3UXc4cGFVY0c2OF80UTF1QmVmck1rYUNHd3ZfQVZUcFotOW15ZzczR0NnYmc?oc=5",
+   "title": "UK Stock Market Today: FTSE 100 Futures Nudge Higher On Oil Driven Inflation Worries",
+   "publisher": "Yahoo Finance",
+   "tier": "data",
+   "pageAge": "2026-12-31"
   },
   {
    "n": 13,
-   "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-stocks-dip-in-thin-trading-dollar-steadies/articleshow/137185244.cms",
-   "title": "Global Market Today: Asian stocks dip in thin trading, dollar steadies",
-   "publisher": "Economic Times",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPalpiaEN5NjlSal9xQmphQzNfZGF5ZkZ4NXdCUllCVm9CdHFYX1BIUXVaSmVfeWxYMWNyd3R1QnZUUTM0V2tHWFMzajdtYTI5WnFMTUYwTXh5M1d0N1NRcjk5Q3FLdDBuNGNTYmpBeG1WWS1jczY0dXVDeER3NVF4VWsydnZwUTI3UjZyYmdPT3cwYkJBSFcwVmRxUVBjS2F2elRVa2xlSzJmdzJLRlpoSg?oc=5",
+   "title": "Turbulent Year for European Stocks Hinged on Iran War and AI",
+   "publisher": "Bloomberg",
    "tier": "press",
    "pageAge": "2026-12-31"
   },
   {
    "n": 14,
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNbVFKNUdkLV9Day14UEMwWDZ4cXFoYVhXRmdDaElkaFJqSnJDcjlod3B1cENWT3Z2S2ZKT2c3YlVFd015SkVGV0EwemNHV0dkMDdOblF4YlViT2NRd2EwY0pqX2Z6WlpqbUpLVTJJYkJ3UjlMdEZ3WWw4dG1OM2FXSlN6YWlqNVFLbUZDVk5vMEVxbzZEWU5kbXJfd2NTaktVZDdKdHFCLTlwMGJHcG1kQUdPd1pxN3NERnVQQXBEMklzVGRPdElmbWd6eGg?oc=5",
-   "title": "Australian shares set for smallest annual gain since 2014 as inflation, rate hikes bite",
-   "publisher": "Reuters",
+   "url": "https://www.ft.com/content/cdfd67d5-3ecd-47f8-9827-5bf367d0e473?syn-25a6b1a6=1",
+   "title": "UK stocks’ biggest winners and losers of 2026",
+   "publisher": "Financial Times",
    "tier": "press",
    "pageAge": "2026-12-31"
   },
   {
    "n": 15,
-   "url": "https://www.wsj.com/economy/south-koreas-annual-inflation-accelerates-in-2026-e8149107?mod=rss_socialeconomyfeed",
-   "title": "South Korea’s Annual Inflation Accelerates in 2026",
-   "publisher": "WSJ",
+   "url": "https://www.livemint.com/market/stock-market-news/indian-stock-market-ends-decade-long-winning-streak-in-2026-why-nifty-50-sensex-failed-to-extend-rally-into-11th-year-11798715731591.html",
+   "title": "Indian stock market ends decade-long winning streak in 2026: Why Nifty 50, Sensex failed to extend rally into 11th year",
+   "publisher": "Mint",
    "tier": "press",
-   "pageAge": "2026-12-30"
+   "pageAge": "2026-12-31"
   },
   {
    "n": 16,
-   "url": "https://www.bloomberg.com/news/articles/2026-12-30/south-korea-inflation-accelerates-testing-bok-after-three-hikes",
-   "title": "South Korea Inflation Accelerates, Testing BOK After Three Hikes",
-   "publisher": "Bloomberg",
+   "url": "https://www.business-standard.com/markets/news/2026-the-rise-and-fall-of-nifty-50-amid-oil-shocks-and-geopolitical-risks-126123100847_1.html",
+   "title": "2026: The rise and fall of Nifty 50 amid oil shocks and geopolitical risks",
+   "publisher": "Business Standard",
    "tier": "press",
-   "pageAge": "2026-12-30"
+   "pageAge": "2026-12-31"
   },
   {
    "n": 17,
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQnNxSmpVUXJyMmh2MHZlanRpM2VMSWVySlM2WTVwSnhzSjMyUGRtcUU5UUlaUE1vSThkbkQ1QnZaM0psallsWUowc3l4RnR5bGJyckpEMHBxVXM4Z2xtX3NJdS00ZXVvemZCOVZZVm1iRGVHdldyU0hTWnZFZF9SVjhCcnA3aEZkU0FpWmdrWDNrZm1BSVc0MU5HcDc5czJpUUE?oc=5",
-   "title": "Dollar holds gains after Fed meeting minutes",
-   "publisher": "Reuters",
+   "url": "https://www.scmp.com/business/china-business/article/3379834/mainland-china-hong-kong-stocks-end-bruising-year-after-stimulus-hopes-fade-whats-next",
+   "title": "Mainland China, Hong Kong stocks end bruising year after stimulus hopes fade. What’s next?",
+   "publisher": "SCMP",
    "tier": "press",
-   "pageAge": "2026-12-30"
+   "pageAge": "2026-12-31"
   },
   {
    "n": 18,
-   "url": "https://www.livemint.com/market/stock-market-news/us-markets-today-nvidia-amd-broadcom-shares-under-pressure-whats-dragging-ai-stocks-lower-as-nasdaq-slides-11798685044686.html",
-   "title": "US markets today: Nvidia, AMD, Broadcom shares under pressure! What's dragging AI stocks lower as Nasdaq slides?",
+   "url": "https://www.livemint.com/market/stock-market-news/from-defensive-play-to-wealth-creators-how-pharma-stocks-stole-the-show-in-indias-equity-market-in-2026-11798727565059.html",
+   "title": "From defensive play to wealth creators: How pharma stocks stole the show in India's equity market in 2026",
    "publisher": "Mint",
    "tier": "press",
    "pageAge": "2026-12-31"
   },
   {
    "n": 19,
-   "url": "https://www.livemint.com/market/stock-market-news/us-markets-today-nvidia-apple-to-meta-how-magnificent-seven-stocks-reacted-to-wall-streets-latest-selloff-11798683364943.html",
-   "title": "US markets today: Nvidia, Apple to Meta - How Magnificent Seven stocks reacted to Wall Street's latest sell-off?",
-   "publisher": "Mint",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-31/mideast-war-risk-spikes-video",
+   "title": "Mideast War Risk Spikes on Speculation Over New Iran Strikes",
+   "publisher": "Bloomberg",
    "tier": "press",
    "pageAge": "2026-12-31"
   },
   {
    "n": 20,
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTWZ0LUpLNE11bGl0Qm1kLUktMUhORGNkUERseUJkdTJHc0ZmZERaOHQzMThScE9ZeFZRbXdEWnQtU0l0a2N1NnlkU0w4aENmX0ZVN0FsZjNIaDJNNFlYTzAwUDlZUTYtY1puSHdZWWVUOE9Ic19Qb0VGZnByVTl1WEhmNHEzUTNWRF9QWklkU3VwRVVLenVuaVJ2M0hlS09fVjI5SGZGQXIzLVNrYTlURQ?oc=5",
-   "title": "Stocks drop as AI uncertainty mounts",
-   "publisher": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQmlxSlB2TVRMSTdvWTZMTUhubS1JclVHSWFjYmFZZHZPaHg0R0VnSjFxR2gzcU9IcnNyUmRLeG9wVXA5MkE1dkc5X0hubHBVa1NrbHlJWWpPUm1rTXlOR3AxWW9EWThZd3A2bXRvaUlUUXY5NDFiMGxJaUQyRE04aGhpZE9rcjhTdTNqeXJzSVdtZlhfU3lQOS1PQUxiTm9JN28xVFZ2MldWMGQyOVItQ2NVTE0?oc=5",
+   "title": "Oil Market Braces for Surplus as Year Ends With Fresh Iran Risk",
+   "publisher": "Bloomberg",
    "tier": "press",
    "pageAge": "2026-12-31"
   },
   {
    "n": 21,
-   "url": "https://www.investing.com/news/economy-news/stocks-dip-dollar-stands-tall-as-ai-worries-loom-over-2027-5108446",
-   "title": "Stocks dip, dollar stands tall as AI worries loom over 2027",
-   "publisher": "Investing.com",
-   "tier": "data",
+   "url": "https://www.straitstimes.com/business/oil-prices-up-6-after-report-that-us-is-weighing-new-iran-strikes",
+   "title": "Oil prices up 6% after report that US is weighing new Iran strikes",
+   "publisher": "Straits Times",
+   "tier": "press",
    "pageAge": "2026-12-31"
   },
   {
    "n": 22,
-   "url": "https://www.wsj.com/finance/stocks/turbulence-in-the-ai-trade-has-barely-dented-wall-streets-optimistic-outlook-f6f4d108?mod=rss_markets_main",
-   "title": "Turbulence in the AI Trade Has Barely Dented Wall Street’s Optimistic Outlook",
-   "publisher": "WSJ",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPaDNYbTN4T2VVNXAwOGlXdFZGVDY3Vnd3NlRjTGIydzN2QWN4Mkh5Yjc3OTVMT2QzOFN5SHc4OU1nUXdCLWNHSEY1WWY3Zm9teC1hSktqeURkekcyNENuUkxCVFhoMEVIZk5POVRGNHFwQjNqQ3RNdnQzbE5KM203TVltVHFjWTRMWEZmMzNFRWRwRTdzZmhxZHVEanNRODc4V1JPZXNNQmFkdDRrMjRCUVpUQ1piQ2duZUE?oc=5",
+   "title": "Oil top gainer among commodities in 2026, precious metals take a beating",
+   "publisher": "Reuters",
    "tier": "press",
    "pageAge": "2026-12-31"
   },
   {
    "n": 23,
-   "url": "https://www.investing.com/news/forex-news/trump-signs-proclamation-imposing-15-import-duty-on-refined-copper-from-january-1-5108443",
-   "title": "Trump imposes 15% tariff on refined copper imports from January 1",
-   "publisher": "Investing.com",
-   "tier": "data",
-   "pageAge": "2026-12-31"
-  },
-  {
-   "n": 24,
-   "url": "https://www.bloomberg.com/news/articles/2026-12-31/us-to-impose-15-tariff-on-refined-copper-imports-from-jan-1",
-   "title": "US to Impose 15% Tariff on Refined Copper Imports Jan. 1",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQZzZwLXVqeExfR09OOEFBcWJYcjRaT2xEWk5lLXNkLU9XR2tBNXY2RUJ5TGdRcHo2Y3dJN2ttUUQ4aHB2TjZsQWlWZzBiYmxkaTRTN2pfSHVpdGd1UDh2aDdxLWFYNk5rU1BCYm1GdmtSWGFHd2U2Vkc0dXBhd1JSRmVlZnJJVDB2RmRKYzg1MEZJWkE3b1c1NUx1ZFJpYV9tOHNORnJHblQtaEZ4Mk9OcWYzXzlYZFBVdF9OMEZLam5Vd0pHMVVXZXRMNA?oc=5",
+   "title": "US 10-Year Yields Set to End Year Above 5% for First Time in Quarter Century",
    "publisher": "Bloomberg",
    "tier": "press",
    "pageAge": "2026-12-31"
   },
   {
+   "n": 24,
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNQ0F0Tzlwa3BwS3Z5WHFlMVk2X05FSWdZVnJZZUtwQVNOaEFaV1pLN0RtUHlTdHA3aTRTNE40Wm1oZjN5YW05amUwNFJRbkJIemlkRGtrMURUQ2tPMS00Wi1Ra3VsVWRUcHJUY2gzNW51VHBVNTZlRXpabkw4ZjNqQw?oc=5",
+   "title": "Dollar Jumps with Crude Prices and T-Note Yields",
+   "publisher": "Nasdaq",
+   "tier": "official",
+   "pageAge": "2026-12-31"
+  },
+  {
    "n": 25,
-   "url": "https://www.bloomberg.com/news/articles/2026-12-31/copper-spikes-after-us-announces-tariffs-on-imports-of-the-metal",
-   "title": "Copper Spikes After US Announces Tariffs on Imports of the Metal",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9xYkRGMk0zUFF1WFROX2QxZzVQeWRtSmtIMnoyRkRVU2FQWHBwVnU1MG5TMm0ybkdfM05aM3R4VlRienJzNWMwRnE1ZV9vbVJGVFMxZjdaWDM1LTJ0elI0VDJ3NVFQTU9zSDdNV2ctazNPeDBRbFBRRVJB?oc=5",
+   "title": "Dollar heads for best year since 2015",
+   "publisher": "Reuters",
+   "tier": "press",
+   "pageAge": "2026-12-31"
+  },
+  {
+   "n": 26,
+   "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/dollar-may-wrong-foot-bears-again-in-2027-say-investors/articleshow/137204266.cms",
+   "title": "Dollar may wrong-foot bears again in 2027, say investors",
+   "publisher": "Economic Times",
+   "tier": "press",
+   "pageAge": "2026-12-31"
+  },
+  {
+   "n": 27,
+   "url": "https://www.livemint.com/market/commodities/gold-price-outlook-2027-is-a-recovery-possible-amid-hawkish-us-fed-signals-or-should-investors-brace-for-more-losses-11798719138082.html",
+   "title": "Gold price outlook 2027: Is a recovery possible amid hawkish US Fed signals, or should investors brace for more losses?",
+   "publisher": "Mint",
+   "tier": "press",
+   "pageAge": "2026-12-31"
+  },
+  {
+   "n": 28,
+   "url": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
+   "title": "Copper prices surge as Trump puts 15% tariff on refined product",
+   "publisher": "CNBC",
+   "tier": "press",
+   "pageAge": "2026-12-31"
+  },
+  {
+   "n": 29,
+   "url": "https://www.bloomberg.com/news/videos/2026-12-31/mining-veteran-on-fallout-from-trump-s-copper-tariffs-video",
+   "title": "Mining Veteran Discusses Fallout From Trump's Copper Tariffs",
    "publisher": "Bloomberg",
+   "tier": "press",
+   "pageAge": "2026-12-31"
+  },
+  {
+   "n": 30,
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQbkpOTXFuczZNWW1Yd2JuVHF5Q1hxdGx5aW9aYmUxbTFCYVRNQXAyeUFVRFA5NTlhVnRGdmZDYTc2Vnhqb2RienZhSDE3ZkxQMGF1TTlpNlZNeE93RDJVMUVPdHNlVkRVRkVJbGVTUURoTE94Znp2anEzRnI0WDVIX1BrSVVQTVQ5bVI4ZnEwZERBbXNoc2NPRDQ1MnE?oc=5",
+   "title": "New US tariffs on Canadian autos, steel set to go into effect on New Year’s Day",
+   "publisher": "Yahoo Finance",
+   "tier": "data",
+   "pageAge": "2026-12-31"
+  },
+  {
+   "n": 31,
+   "url": "https://www.livemint.com/market/stock-market-news/stock-market-open-or-closed-tomorrow-on-1st-day-of-new-year-2027-sensex-nifty-trading-on-or-off-11798717896682.html",
+   "title": "Stock market open or closed tomorrow on 1st day of New Year 2027? Sensex, Nifty trading on or off?",
+   "publisher": "Mint",
+   "tier": "press",
+   "pageAge": "2026-12-31"
+  },
+  {
+   "n": 32,
+   "url": "https://www.livemint.com/market/stock-market-news/is-us-stock-market-open-on-new-years-eve-new-years-day-what-indian-global-investors-should-know-holiday-deta-11798700033244.html",
+   "title": "Is US stock market open on New Year's Eve, New Year's Day? What Indian & global investors should know | Holiday details",
+   "publisher": "Mint",
    "tier": "press",
    "pageAge": "2026-12-31"
   }
  ],
  "warnings": [
-  "4 news feed(s) could not be read this time: Euronews business (HTTP 406); Guardian business (HTTP 403); Google News: site:wsj.com central bank inflation oil dollar (HTTP 429); Google News: site:economist.com central bank inflation oil dollar (no items).",
-  "The written analysis is from 2026-12-31 and is being refreshed; the numbers are current."
+  "4 news feed(s) could not be read this time: Euronews business (HTTP 406); Guardian business (HTTP 403); Google News: site:wsj.com central bank inflation oil dollar (HTTP 429); Google News: site:economist.com central bank inflation oil dollar (no items)."
  ],
  "usage": {
   "headlines": 60,

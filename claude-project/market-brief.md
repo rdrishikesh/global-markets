@@ -106,9 +106,7 @@ Prices are Yahoo Finance daily closes; macro figures are official releases. Stat
 
 ## Written analysis already produced (each item was checked against its sources)
 
-**Headline:** US stocks fell for a third straight day after Fed minutes leaned toward more rate hikes (S&P 500 1d -0.84%, Nasdaq -0.83%), while Europe edged higher and gold slid.
-- Company effect, Nvidia (down on nasdaq, sp500): Mint reported Nvidia declined 2.46% to close at $136.67 as AI stocks came under pressure.
-- Company effect, Meta Platforms (down on nasdaq, sp500): Mint reported Meta Platforms declined 2.2% in the sell-off.
+**Headline:** US equities fell on the last session as Bloomberg and the FT reported yields and oil rising on reports of possible new US strikes on Iran; the S&P 500 closed -1.36% and the US 10-year yield at 5.19.
 
 ## Headlines collected today
 
@@ -176,7 +174,6 @@ Prices are Yahoo Finance daily closes; macro figures are official releases. Stat
 ## Data warnings
 
 - 4 news feed(s) could not be read this time: Euronews business (HTTP 406); Guardian business (HTTP 403); Google News: site:wsj.com central bank inflation oil dollar (HTTP 429); Google News: site:economist.com central bank inflation oil dollar (no items).
-- The written analysis is from 2026-12-31 and is being refreshed; the numbers are current.
 
 ## How to use this file
 
