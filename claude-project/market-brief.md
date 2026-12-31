@@ -118,10 +118,9 @@ Prices are Yahoo Finance daily closes; macro figures are official releases. Stat
 
 ## Written analysis already produced (each item was checked against its sources)
 
-**Headline:** S&P 500 closed 7327.74 (1d -0.89%) and Nasdaq -1.02% as Reuters reported shares slipping ahead of Fed minutes; Brent fell -4.96% to 84.94 while Euro Stoxx 50 edged up 0.23%.
-- Company effect, Alphabet (down on sp500, nasdaq): CNBC: Google said the Gemini hack was material and disclosed it via the SEC; Bloomberg said cybersecurity stocks lifted tech. Weights not provided.
-- Company effect, Adani Ports (up on nifty50): Economic Times: Adani Ports topped Nifty 50 stocks with a 24.9% gain in 2026.
-- Company effect, TCS (down on nifty50, sensex): Economic Times: TCS featured among the Nifty 50's biggest 2026 losers.
+**Headline:** US stocks fell for a third straight day after Fed minutes leaned toward more rate hikes (S&P 500 1d -0.84%, Nasdaq -0.83%), while Europe edged higher and gold slid.
+- Company effect, Nvidia (down on nasdaq, sp500): Mint reported Nvidia declined 2.46% to close at $136.67 as AI stocks came under pressure.
+- Company effect, Meta Platforms (down on nasdaq, sp500): Mint reported Meta Platforms declined 2.2% in the sell-off.
 
 ## Headlines collected today
 
@@ -189,7 +188,6 @@ Prices are Yahoo Finance daily closes; macro figures are official releases. Stat
 ## Data warnings
 
 - 2 news feed(s) could not be read this time: Guardian business (HTTP 403); Google News: Bovespa Brazil Mexico stocks (no items).
-- The written analysis is from 2026-12-30 and is being refreshed; the numbers are current.
 
 ## How to use this file
 
