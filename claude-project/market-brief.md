@@ -118,7 +118,8 @@ Prices are Yahoo Finance daily closes; macro figures are official releases. Stat
 
 ## Written analysis already produced (each item was checked against its sources)
 
-**Headline:** US equities fell on the last session as Bloomberg and the FT reported yields and oil rising on reports of possible new US strikes on Iran; the S&P 500 closed -1.36% and the US 10-year yield at 5.19.
+**Headline:** US equities ended 2026 lower (S&P 500 1d -0.90%) as oil and Treasury yields jumped on Iran-strike worries and new tariffs; the 10-year finished above 5%, per Bloomberg.
+- Company effect, Nvidia (down on sp500, nasdaq): Mint reported Nvidia shares fell 1.33% to close at $134.85 on the last trading day of 2026, one of the large AI names in the declining indices.
 
 ## Headlines collected today
 
@@ -186,7 +187,6 @@ Prices are Yahoo Finance daily closes; macro figures are official releases. Stat
 ## Data warnings
 
 - 4 news feed(s) could not be read this time: Euronews business (HTTP 406); Guardian business (HTTP 403); RBI press releases (HTTP 404); Google News: site:economist.com central bank inflation oil dollar (no items).
-- The written analysis is from 2026-12-31 and is being refreshed; the numbers are current.
 
 ## How to use this file
 
