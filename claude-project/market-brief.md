@@ -118,8 +118,10 @@ Prices are Yahoo Finance daily closes; macro figures are official releases. Stat
 
 ## Written analysis already produced (each item was checked against its sources)
 
-**Headline:** US equities ended 2026 lower (S&P 500 1d -0.90%) as oil and Treasury yields jumped on Iran-strike worries and new tariffs; the 10-year finished above 5%, per Bloomberg.
-- Company effect, Nvidia (down on sp500, nasdaq): Mint reported Nvidia shares fell 1.33% to close at $134.85 on the last trading day of 2026, one of the large AI names in the declining indices.
+**Headline:** Mint and Bloomberg reported Wall Street ended 2026 lower as oil and Treasury yields rose; S&P 500 1d -0.90%, US 10-year yield 5.20, Brent 90.33.
+- Company effect, Nvidia (down on sp500, nasdaq): Economic Times said Nvidia shares plunged 28% in 2026, citing governance concerns, US export restrictions and AI chip competition.
+- Company effect, Moderna (up on sp500): Investing.com reported Moderna was easily the best S&P 500 performer of 2026.
+- Company effect, Cisco (up on dow): Investing.com reported Cisco was the best-performing Dow 30 stock of 2026, while Nike was the worst.
 
 ## Headlines collected today
 
@@ -187,7 +189,6 @@ Prices are Yahoo Finance daily closes; macro figures are official releases. Stat
 ## Data warnings
 
 - 5 news feed(s) could not be read this time: Euronews business (HTTP 406); Guardian business (HTTP 403); RBI press releases (no items); Google News: site:economist.com stock markets indices (no items); Google News: site:economist.com central bank inflation oil dollar (no items).
-- The written analysis is from 2027-01-01 and is being refreshed; the numbers are current.
 
 ## How to use this file
 
