@@ -1,4 +1,4 @@
-# Market brief (generated 2027-01-01T18:23:41.876Z)
+# Market brief (generated 2027-01-02T03:26:45.708Z)
 
 Prices are Yahoo Finance daily closes; macro figures are official releases. Statistics are computed by code. Base rates describe the past and are not predictions.
 
@@ -26,7 +26,7 @@ Prices are Yahoo Finance daily closes; macro figures are official releases. Stat
 | Shanghai Composite | Asia-Pacific | 3610.97 | +0.76% | +0.76% | -1.55% | -9.02% | -7.04% | 50.82 | -14.89% |
 | Shenzhen Component | Asia-Pacific | 10497.77 | +1.68% | +0.19% | -5.10% | -22.38% | -22.11% | 44.82 | -35.88% |
 | Nifty 50 | Asia-Pacific | 25275.50 | -0.14% | -0.02% | -1.54% | -0.14% | +5.15% | 47.19 | -4.00% |
-| BSE Sensex | Asia-Pacific | 82228.83 | -0.02% | +0.06% | -1.68% | -0.02% | +6.42% | 47.42 | -4.12% |
+| BSE Sensex | Asia-Pacific | 82154.55 | -0.12% | -0.03% | -1.77% | -0.12% | +6.32% | 46.9 | -4.21% |
 | KOSPI | Asia-Pacific | 5177.80 | -1.16% | +0.08% | -0.83% | +22.87% | -20.07% | 48.54 | -43.19% |
 | S&P/ASX 200 | Asia-Pacific | 8994.50 | -0.90% | +1.17% | +0.73% | +3.22% | +1.74% | 53.7 | -2.99% |
 | TAIEX | Asia-Pacific | 38835.27 | -0.62% | +4.20% | -6.51% | +34.08% | -8.29% | 48.62 | -22.05% |
@@ -37,14 +37,14 @@ Prices are Yahoo Finance daily closes; macro figures are official releases. Stat
 - VIX (volatility): 17.69 (1d +5.17%, 1m -8.15%) as of 2026-12-31
 - US 10-year Treasury yield: 5.20 (1d +2.85%, 1m +2.89%) as of 2026-12-31
 - US Dollar Index: 107.44 (1d +0.41%, 1m +2.60%) as of 2026-12-31
-- EUR/USD: 1.06 (1d -0.43%, 1m -2.82%) as of 2027-01-01
-- USD/INR: 93.56 (1d -0.13%, 1m +1.11%) as of 2027-01-01
-- USD/JPY: 162.55 (1d +0.08%, 1m +1.14%) as of 2027-01-01
+- EUR/USD: 1.06 (1d -0.30%, 1m -2.63%) as of 2026-12-31
+- USD/INR: 93.68 (1d +0.12%, 1m +1.53%) as of 2026-12-31
+- USD/JPY: 162.43 (1d -0.19%, 1m +1.76%) as of 2026-12-31
 - Brent crude oil: 90.33 (1d +3.79%, 1m -4.71%) as of 2026-12-31
 - WTI crude oil: 80.87 (1d +5.91%, 1m -6.41%) as of 2026-12-31
 - Gold: 3596.70 (1d +1.79%, 1m -0.85%) as of 2026-12-31
 - Copper: 5.98 (1d +10.11%, 1m +8.68%) as of 2026-12-31
-- Bitcoin: 49016.71 (1d -0.62%, 1m +4.45%) as of 2027-01-01
+- Bitcoin: 47238.77 (1d -4.23%, 1m +0.66%) as of 2027-01-02
 
 ## Macro indicators (official sources)
 
@@ -90,9 +90,11 @@ Prices are Yahoo Finance daily closes; macro figures are official releases. Stat
 
 ## Largest companies in the indices (hand-kept list, no weights), biggest movers first
 
+- TCS (nifty50, sensex): 1d +3.56%, 5d +0.76%
 - SK Hynix (kospi): 1d -2.85%, 5d -4.91%
 - Samsung Electronics (kospi): 1d -2.76%, 5d -1.57%
 - Toyota (nikkei): 1d +2.05%, 5d +0.89%
+- HDFC Bank (nifty50, sensex): 1d +1.94%, 5d -1.98%
 - Shopify (tsx): 1d -1.91%, 5d -1.33%
 - Broadcom (sp500, nasdaq): 1d -1.74%, 5d -3.20%
 - Commonwealth Bank (asx200): 1d -1.55%, 5d +1.17%
@@ -100,21 +102,19 @@ Prices are Yahoo Finance daily closes; macro figures are official releases. Stat
 - Vale (bovespa): 1d -1.42%, 5d -3.03%
 - Nvidia (sp500, nasdaq): 1d -1.33%, 5d -4.23%
 - SAP (dax, eurostoxx50): 1d +1.21%, 5d +2.81%
-- State Bank of India (nifty50, sensex): 1d -1.20%, 5d -2.01%
 - BP (ftse100): 1d +1.16%, 5d +2.82%
 - TSMC (taiex): 1d -1.15%, 5d +4.12%
 - Midea Group (shenzhen): 1d -1.14%, 5d -0.21%
-- Infosys (nifty50, sensex): 1d -1.14%, 5d -0.88%
 - Royal Bank of Canada (tsx): 1d -1.12%, 5d +0.00%
 - Caterpillar (dow): 1d -1.11%, 5d -3.18%
+- ITC (nifty50, sensex): 1d +1.09%, 5d -2.50%
 - Tencent (hangseng): 1d -1.08%, 5d -3.22%
 - Microsoft (sp500, nasdaq, dow): 1d -1.05%, 5d -0.63%
+- State Bank of India (nifty50, sensex): 1d +1.05%, 5d -0.81%
 - BHP (asx200): 1d +1.03%, 5d +2.40%
 - Tokyo Electron (nikkei): 1d -1.02%, 5d +0.93%
 - Shell (ftse100): 1d +0.96%, 5d +2.95%
 - JPMorgan Chase (sp500, dow): 1d -0.95%, 5d -1.20%
-- LVMH (cac40, eurostoxx50): 1d -0.89%, 5d -1.30%
-- HSBC Holdings (hangseng): 1d -0.81%, 5d -0.65%
 
 ## Written analysis already produced (each item was checked against its sources)
 
@@ -125,31 +125,37 @@ Prices are Yahoo Finance daily closes; macro figures are official releases. Stat
 
 ## Headlines collected today
 
-- TechCreate Group names Susan Lim as financial controller (Investing.com, 2027-01-01T18:04:32.000Z) https://www.investing.com/news/company-news/techcreate-group-names-susan-lim-as-financial-controller-93CH-5109710
-- Chartered Speed files draft papers for ₹600 crore initial offering (Business Standard, 2027-01-01T17:58:53.000Z) https://www.business-standard.com/markets/ipo/chartered-speed-files-draft-papers-for-600-crore-initial-offering-127010100728_1.html
-- Royal Chain, Shreejikrupa Project secures Sebi's approval for IPO (Business Standard, 2027-01-01T17:54:19.000Z) https://www.business-standard.com/markets/news/royal-chain-shreejikrupa-project-secures-sebi-s-approval-for-ipo-127010100795_1.html
-- Cisco best performing Dow 30 stock of 2026, while Nike is the worst (Investing.com, 2027-01-01T17:54:10.000Z) https://www.investing.com/news/stock-market-news/cisco-best-performing-dow-30-stock-of-2026-while-nike-is-the-worst-5109708
-- Iran plans regional meeting as fears rise of new US military strikes (Financial Times, 2027-01-01T17:36:34.000Z) https://www.ft.com/content/fa0f9e88-429f-482d-9386-7221529e1506?syn-25a6b1a6=1
-- MCX to launch Crude Oil Lite futures for smaller businesses on Jan 18 (Business Standard, 2027-01-01T17:24:24.000Z) https://www.business-standard.com/markets/news/mcx-to-launch-crude-oil-lite-futures-for-smaller-businesses-on-jan-18-127010100898_1.html
-- OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1 (CNBC, 2027-01-01T17:22:10.000Z) https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html
-- Two Palestinian children injured during Israeli settler attack in West Bank (Al Jazeera, 2027-01-01T17:06:40.000Z) https://www.aljazeera.com/news/2027/1/1/two-palestinian-children-injured-during-israeli-settler-attack-in-west-bank?traffic_source=rss
-- Opinion | The Debate Over Medical Assistance in Dying (WSJ, 2027-01-01T16:58:00.000Z) https://www.wsj.com/opinion/the-debate-over-medical-assistance-in-dying-3db2bf16?mod=rss_worldnews
+- Opinion | This Time, Win the Iran War (WSJ, 2027-01-02T03:11:00.000Z) https://www.wsj.com/opinion/this-time-win-the-iran-war-bd6c8365?mod=rss_worldnews
+- The Game of Chicken at the Center of France’s Election (WSJ, 2027-01-02T03:00:00.000Z) https://www.wsj.com/world/europe/the-game-of-chicken-at-the-center-of-frances-election-d28981ef?mod=rss_worldnews
+- Russia Wants to Crush Ukraine’s Economy. Businesses Are Putting Up a Fight. (WSJ, 2027-01-02T03:00:00.000Z) https://www.wsj.com/world/russia-wants-to-crush-ukraines-economy-businesses-are-putting-up-a-fight-ec5de204?mod=rss_worldnews
+- Bitcoin Stalls Below $50,000 as Geopolitical Tensions Escalate (Mint, 2027-01-02T02:52:31.000Z) https://www.livemint.com/market/bitcoin-stalls-below-50-000-as-geopolitical-tensions-escalate-11798858351525.html
+- US and Israel Reignite Iran Conflict (Bloomberg, 2027-01-02T02:18:57.000Z) https://www.bloomberg.com/news/videos/2027-01-02/us-and-israel-reignite-iran-conflict-video
+- Trump and Eisenkot signal prolonged conflict as Iran retaliates (Financial Times, 2027-01-02T02:14:41.000Z) https://www.ft.com/content/374f9b50-d1ec-422e-ad4b-47c06352010b?syn-25a6b1a6=1
+- US Launches Missile and Drone Strikes in Iran, Trump Says (Bloomberg, 2027-01-02T02:03:00.000Z) https://news.google.com/rss/articles/CBMiogFBVV95cUxNa3dSM3ZjQnZ1TV9pZFZtNW9sV3pBYzFIZ1BjUkJubWxGWnpiVy05N1NMSEFwWnZzbUhnVFB4YWVtUFloSGpvTEF5OFZUUlI2Q0lfZ0RrZ2EtWmU4d2FGeU8wMkZ4a0dpSTZrZEM3Z3FSMnRub3NlX01Rbkk4VHRvVk9yRHRiVzBHX2tmbndEbGJvUTNqTnVsQW0wdGFoQ0Z3UEE?oc=5
+- The Iran war reignites. Markets face a rocky start to 2027. (Mint, 2027-01-02T02:00:44.000Z) https://www.livemint.com/market/stock-market-news/the-iran-war-reignites-markets-face-a-rocky-start-to-2027-11798855097578.html
+- Why Trump’s Latest Show of Force Won’t Rebuild America’s Global Dominance (WSJ, 2027-01-02T02:00:00.000Z) https://www.wsj.com/world/trump-cuba-iran-83d862f6?mod=rss_worldnews
+- Cuba’s Drone Program Reflects Its Rulers’ Evolving Guerrilla Mindset (WSJ, 2027-01-02T02:00:00.000Z) https://www.wsj.com/world/americas/cubas-drone-program-reflects-its-rulers-evolving-guerrilla-mindset-ce17f209?mod=rss_worldnews
+- Treasury Yields Mixed Following Underlying Strength In Retail Sales (WSJ, 2027-01-02T01:59:18.000Z) https://news.google.com/rss/articles/CBMikAFBVV95cUxQVUVQdUpNa0trVWlOMmdBOVdpc05sZDhGMm5JNDRjRlpCYnlHLVdPWElqRFV6cXN4MjhZd0wwSFlfandFOVNzWlFDLW0xZFZlc20yTDFHN1B6ZFFvbk1sQV8tN0tzY2NFdnNwdTdLLTRjQVJMNVNSelRwbExQU0diR05zM3Z6M2E3V1BjSHJxVHE?oc=5
+- Trump says the U.S. has launched airstrikes against Iran (CNBC, 2027-01-02T01:47:44.000Z) https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html
+- Gold and silver lost their shine in 2026. Can 2027 bring it back? (Financial Express, 2027-01-02T01:37:00.000Z) https://news.google.com/rss/articles/CBMiwAFBVV95cUxPMjhyOGpNcTZsYkF5SW5ES3AtMC03SEo4OU5kc0F0eUlBM0YtUUNHeXVSUWZZb3JSenNMeHhvXzJSbzJ2MU9GZ0FYYXRmODlFSG9Gb2JicERkb2hOdUxFclhCMEZ2b2cxUHFvbjhWcTBsMzZmckhKLW5iZmJvTk90azhLaExJajFqVVpJdkpXX1gwUnpOQ0RnQlhoeWtOU29YVGVpaUNvcFc2VzFoLUkteW1DV2lHdFBZVTZkeFo1M1XSAccBQVVfeXFMUHU5YWltTkRULWRGZVdmYmV2MEFqenZNQUZGSzRFN1M5X2RqdE8xVnJfNmZjZENGZzdSZFJENjRXSGVMTGVyaWtkdTc1VHNnTlVPRno3YlZzSzMtRFp0MUJGOTlmaW1IZWhzQzVsV0p3WW9BeFpGRWZFdnZoclgxcWpTRVQxZjRaNVQzaUhWeGFqdTV3VmlMdUZZcnZCZjRia01RRGZzelhVN3RWZ1p1aHo3TGdLTlkzM3psdkdYMjhzZTZuRHhQaw?oc=5
+- Five defence stocks to watch ahead of Budget 2027 (Mint, 2027-01-02T01:30:03.000Z) https://www.livemint.com/market/stock-market-news/defence-stocks-india-defence-stocks-budget-2027-11798806985236.html
+- Democrats Says They Will Try to Curb Trump’s Escalation in Iran (Bloomberg, 2027-01-02T01:24:00.000Z) https://news.google.com/rss/articles/CBMitAFBVV95cUxNNWxTek5hY2RXekxZWkhRVFI0dHJZd2s4aGgybFBHcllWc1FCZTlIVV9QTEswNGI4amMwYjBlb1o5aUE3eU1xOEJFSTI4cGlUSkg1Yk0xZHM5YS1FUEZpTFAzbUxpVnNJdGEteDNmVVNHS2dnQmhPUDk0amJwMExGVmZTc1VmWlRsdHBGMDc1Zl9LMHFqa0FQTmVqT2dHbWhXZC10UHF4TUtBcFJUdWxzakVHWWM?oc=5
+- JetBlue Flight Makes Emergency Landing After Malfunction in Fort Lauderdale (WSJ, 2027-01-02T01:19:00.000Z) https://news.google.com/rss/articles/CBMivwFBVV95cUxQYzI0QnJ0cEFMX2hiaHJobFFEclZ6NmlhcktKaW4wSXVRVzBOT3RUMW9OaTdiMEQ3eGpoV2VYMVB0dnd0V3BUTTJGMGpnN0VESHNOMG5aVzhRSmZOVjFHUU1UTDNSNDk4cEtJMmdORjBQTEhBVnp5TXJhZF9obGxMTUxpNEdZODdZTXQxSWtQVDBuUkc4TjlfRHhWNGFZZ3ZTek1ydzd0bW9HUlNfSkdCVUswQnlPS1dOLTk2QVVHVQ?oc=5
+- North Korean economy supported by Russia and China ties, but gains are uneven (Investing.com, 2027-01-02T01:18:42.000Z) https://www.investing.com/news/economy-news/north-korean-economy-supported-by-russia-and-china-ties-but-gains-are-uneven-5109729
+- Democrats Say They’ll Try to Curb Trump’s Escalation in Iran (Bloomberg, 2027-01-02T00:38:57.000Z) https://www.bloomberg.com/news/articles/2027-01-02/democrats-says-they-will-try-to-curb-trump-s-escalation-in-iran
+- Opinion | Democrats, Trump and War Powers (WSJ, 2027-01-02T00:30:00.000Z) https://www.wsj.com/opinion/donald-trump-bill-clinton-war-powers-democrats-1c6b9045?mod=rss_worldnews
+- Your Weekend Brew: The year Dalal Street broke its 10-yr winning streak & what 2027 holds (Financial Express, 2027-01-02T00:30:00.000Z) https://news.google.com/rss/articles/CBMi1gFBVV95cUxNRk5vRDlrNEgxbzNyTWF2bE1JZHZpUEFiT2xOQnBibDBqRkNjWFhCT21Ba25HR1BXSGNqS1lxcDZTWmhaZk85TGpldmo2SnY5NUFnRVFQbXYyYzFZOWdON3Z4LV9QOEJXTm9fQXBGM0ktMmhPaEU3azJUaGt1TkY5STVsWnZxNC12c2VqcndQX0dfMThXdDJ0NGY1WjBJRFVoLVBxaUxMSmN0bFphaGx6SnhzUWtVMllLZDhnalVWeURySXl0a3UyYkJtaVFDUFZMMXRibjhB0gHcAUFVX3lxTE44MkZTZDNaMTZqSnJLdVAzTnVQYUdKcXh0VW5RVnpqUWM4V0haRzV1VXl1N1AwRHNBdFoxclYzd3ZPQ1NfazBJeEdtR1lxWk5mWEdTOFhrV2c1WUx3a2hTd1NnUnhSSkp0ZnRnektiY01tTDRFakFfQ1Q0ZzJSbTFDV20tOHlNc1pEMlJPTmpzY1FxN2VPaEFxSDlJeWNkWDhGUUE0bFVfbzVTZ0VuNV9nUXhOUm9RRUNMbzJkSUVQNXlxbjhjWVpENkVRTUlsU2Y3aFJEck1nbTdjbUI?oc=5
+- Three Trends That Defined Tech in 2026 (WSJ, 2027-01-02T00:25:53.000Z) https://news.google.com/rss/articles/CBMijwFBVV95cUxNSkVOQVFqRHVDUUNZRjRvQ3NRWEYyS08zaVBDYmhXeWNwY3NYWHdCZHpoU2M2M0dRZ0JRWVlUNkc2a0J0b2JRWkNVY1ZQN2wwSzZEZ0hxTUhwV3R3UUIxcUxyZVM4SW51bFBqeHQtR3UtbTV3cDRkb3dnU1ZkZHQzRXg3X1h0OEpnS1d3bWM3SQ?oc=5
+- Shanghai and Hong Kong expanding efforts to build cross-border gold trading ecosystem (SCMP, 2027-01-02T00:00:15.000Z) https://www.scmp.com/business/commodities/article/3380062/shanghai-and-hong-kong-expanding-efforts-build-cross-border-gold-trading-ecosystem
+- The Canadian government and North American automakers expressed hope that the U.S. and Canada could agree to avert higher tariffs on vehicles after President Trump moved to increase the levies (WSJ, 2027-01-01T23:59:00.000Z) https://www.wsj.com/economy/trade/trump-raises-tariffs-on-canadian-autos-to-35-e8df8754?mod=rss_socialeconomyfeed
+- Trump Auto-Tariff Increase Tees Up More Talks With Canada (WSJ, 2027-01-01T23:59:00.000Z) https://news.google.com/rss/articles/CBMikAFBVV95cUxPMnpwNjhDbnRUWFZIc2VfQzFaN09laVFvQTZudGRnN2ZXamFvUG5LQnh1OGtGd0FuckxjYWFhMGRPOVpiaGdTM05tYjdocHFodVUtMTkxUFZEMHJIZ3ZUV2FSLVdSMzc5ZTY3akJXZHBDS1hob1Vxc01pVTZYdmNjb0daY1ZRYXRlTF8zM21qc1Y?oc=5
+- Your predictions for Asia in 2027 (Nikkei Asia, 2027-01-01T21:00:00.000Z) https://news.google.com/rss/articles/CBMihgFBVV95cUxNeHFqSERXaVBxUkhXVlVfQjFFWFAwcXdIYkppRDQ2SzZBbzVqUkU5VEREeGo4WEpLUE1WSENyUGNyOVRKZ0RaVG9UdGQ3akZxa0J6X2c4QmlQVkwwaUluMnFQX0wxTHplXzlveGJ2Y3VZUUtCb2c2UDJXZ0FqZjNHbDhleVlmUQ?oc=5
 - BYD ends 2026 as Brazil’s fourth-largest automaker, nearly doubling market share (Investing.com, 2027-01-01T16:42:19.000Z) https://www.investing.com/news/stock-market-news/byd-ends-2026-as-brazils-fourthlargest-automaker-nearly-doubling-market-share-5109707
-- Moderna easily the best S&P 500 stock performer of 2026, Fair Isaac tops losers (Investing.com, 2027-01-01T16:36:14.000Z) https://www.investing.com/news/stock-market-news/moderna-easily-the-best-sp-500-stock-performer-of-2026-fair-isaac-tops-losers-5109706
-- Donald Trump’s Auto Parts Tariffs Create Multibillion Dollar Problem for Carney (Bloomberg, 2027-01-01T16:30:07.000Z) https://www.bloomberg.com/news/articles/2027-01-01/donald-trump-s-auto-parts-tariffs-create-multibillion-dollar-problem-for-carney
-- Explained: How Polycab, KEI and RR Kabel could face margin pressure as Trump’s 15% copper tariff sends prices soaring (Mint, 2027-01-01T16:08:07.000Z) https://www.livemint.com/market/explained-how-polycab-kei-and-rr-kabel-could-face-margin-pressure-as-trump-s-15-copper-tariff-sends-prices-soaring-11798817586086.html
-- Israel stocks lower at close of trade; TA 35 down 0.09% (Investing.com, 2027-01-01T15:55:02.000Z) https://www.investing.com/news/stock-market-news/israel-stocks-lower-at-close-of-trade-ta-35-down-009-5109703
-- Avenue Supermarts Q3 results: DMart to declare December quarter earnings on January 9; stock down 41% from peak (Mint, 2027-01-01T15:52:24.000Z) https://www.livemint.com/market/stock-market-news/avenue-supermarts-q3-results-dmart-to-declare-december-quarter-earnings-on-january-9-stock-down-41-from-peak-11798818257078.html
-- U.S. Treasury Yields Steady Amid U.S. Strike on Cuba (WSJ, 2027-01-01T15:49:31.000Z) https://news.google.com/rss/articles/CBMikwFBVV95cUxPZjJ1VmpoWlJDUS1ORXhtc1VNcjdMaGw4NkhEd1NkMXpaWENZaS14MTFMZjJUQ1RrT3FNamNsUmFDZzBsaXNQSWRKbE1GY3N6eFpzcDBFOGtzSGY2WUxxcHJSdENuQTBtU3lwUXk2Y0h5YXFob3FneDhELS1RMnRfRjBGRVdELUE0VEtPN0JhVGRLNzQ?oc=5
-- Hakeem Jeffries calls for pause of advanced AI models (Financial Times, 2027-01-01T15:45:08.000Z) https://www.ft.com/content/9d9681ef-65b3-48aa-8d2e-a9081c545b38?syn-25a6b1a6=1
-- D.E. Shaw’s Multistrategy Hedge Funds Soar Up to 35.5% in 2026 (Bloomberg, 2027-01-01T15:16:47.000Z) https://www.bloomberg.com/news/articles/2027-01-01/d-e-shaw-s-multistrategy-hedge-funds-soar-up-to-35-5-in-2026
-- Sebi clears Rs 1,500-cr IPOs of Royal Chain, Shreejikrupa Project (Economic Times, 2027-01-01T15:14:25.000Z) https://economictimes.indiatimes.com/markets/ipos/fpos/sebi-clears-rs-1500-cr-ipos-of-royal-chain-shreejikrupa-project/articleshow/137228060.cms
-- Nvidia sale by Cleo Fields tops reported stock transactions (Investing.com, 2027-01-01T15:07:34.000Z) https://www.investing.com/news/company-news/nvidia-sale-by-cleo-fields-tops-reported-stock-transactions-93CH-5109701
-- Unhedged (Financial Times, 2027-01-01T15:05:09.000Z) https://news.google.com/rss/articles/CBMixgFBVV95cUxPb0ZSZnlVZlZ3OHIwOG9PbEV5OXNpek1qdnNTWFJvTUp4anVBUHR1al96Rm1QVnI3Mmo2dlJKbEdlMFNEUmN0RXJiT01BdExSMy1SallPY05VVmZzNTZUdGpDVnRSems3eTAzcjR4N2xiYU5qRnpDMmpOQlJQWS1KZjQtLTY3MF9wYnVaQy1KOTNXZ3JwVk04VnM2N2hPZllsYXZCVk95dUs2T3pTaUptV2VScFFLSXJWcjdDTTBnQUJYSURuWUE?oc=5
-- Upcoming IPOs in 2027: Royal Chain, Shreejikrupa Project get SEBI nod to raise ₹1,500 cr; key details of both issues (Mint, 2027-01-01T14:53:07.000Z) https://www.livemint.com/market/stock-market-news/upcoming-ipos-in-2027-royal-chain-shreejikrupa-project-get-sebi-nod-to-raise-rs-1-500-cr-key-details-of-both-issues-11798813955925.html
+- Nvidia Is at 9.3 Times Forward Earnings, and Wall Street Is Losing Interest (Yahoo Finance, 2027-01-01T14:37:14.000Z) https://news.google.com/rss/articles/CBMikwFBVV95cUxOZDZnUEx2ejZEZFhwOUhLVEFXcU5NQVlOOVBENnB5aEZzT2oyM0w3QnRrYkpfUzlkZUtrRHBQNXUxT2pTQUpTRFFJLWttYklVS0drdXdYU0tSUG1xMXlwTFFVUUtxVTBYYVRJMXhEUGd1NGdzUEx5WUZhSS01SnZSQ3I0aW9Ib2VlOW1jMXAzbHBQRHM?oc=5
 - Retail investors pour $7.7b into Singapore stocks in 2026 (Straits Times, 2027-01-01T14:37:00.000Z) https://www.straitstimes.com/business/companies-markets/retail-investors-pour-7-7b-into-singapore-stocks-in-2026
 - Wall Street's 2026 report card: Fourth straight year of gains, but a rocky finish (Economic Times, 2027-01-01T13:44:33.000Z) https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/wall-streets-2026-report-card-fourth-straight-year-of-gains-but-a-rocky-finish/slideshow/137226460.cms
 - How Nifty, Sensex and 12 other major global indices performed in 2026 (Economic Times, 2027-01-01T13:29:12.000Z) https://economictimes.indiatimes.com/markets/stocks/news/how-nifty-sensex-and-12-other-indices-performed-in-2026/slideshow/137226273.cms
+- 10 Stock Market Predictions for 2027 (Nasdaq, 2027-01-01T11:51:00.000Z) https://news.google.com/rss/articles/CBMickFVX3lxTE83LUpYUmVBekxBSjVLZEFkcmpHejhsSG1iaG1zb3hYZnlYclZsN1pnTTh2RUtVTWp0QmVkTjdPUDZKMUlwLXJVS0NkQjhmVTFyQVRQS0FUdnNQZFIyWlFNQzdrdGFONFVjLTJnc2hsekw5Zw?oc=5
 - 5 big 2027 market predictions: Nifty at new highs, FII comeback and more (Financial Express, 2027-01-01T11:50:39.000Z) https://news.google.com/rss/articles/CBMiuwFBVV95cUxPMVBRYlZZcmdWU2d5YkZ3M2tYSkZxcHhJY3IxR0hIb3RXQXFySHNaejBrcVZTVXMtZjZJczVDYVVfODVxZ2xKSVpnTU9TMDBzV0tEOGNGcGhzd2dYbUQ2aTI5ZDVPRFdYMHBUdkFOR0pjTzkxaElyaUJqdWhrY0RHc3NSSHQtM3R0RWU3NVJBcVJES2EzeDE1dXpFN2JYNlR4ZHVYLXJJdDNKYUJWbXpWVEN2TzlXdFdwYmpj0gHCAUFVX3lxTFBvd1p3aVUydHpTcU90eEhLMjlyZ1Y4MFUwWlBfWk05cmsxNkhJWlZ2QWM3YjFYSEFsTjNWUjQyOVJNYXJOWGRRZzRueGo5UVVlTXFkR2E3SG9zUVdDX01GOGowVHQyYTlJQmFjN2kzemdzeGxXdklYNnVRWWp1bENNZTMzMnpROGRHYWdCVlNEOUx1dlRkSmxCS1BvWXY0bm4zZmdhcGpBZnNfY0VQdV9QNmVBY1pVLUJVYk1PSVZfVy1B?oc=5
 - Indian stock market in New Year 2027: Can Nifty 50 index break the 8-year 'January Jinx'? Here's what experts predict (Mint, 2027-01-01T11:14:39.000Z) https://www.livemint.com/market/stock-market-news/indian-stock-market-in-new-year-2027-can-nifty-50-index-break-the-8-year-january-jinx-heres-what-experts-predict-11798798411495.html
 - Wall Street Ends Year on a Major Down Note (Bloomberg, 2027-01-01T10:26:17.000Z) https://news.google.com/rss/articles/CBMitwFBVV95cUxQV0dSZVdXand2bm4wZjRBTXQwQ0ZQUXpHTWpNOURCdTVYYXVkcGNQX1BtTW5QQ2txX0ZlczRqbGpiYTNiOFlLa1hGdFdPVXNJM0wtVlEtOEw4VHpNay1qdGVMeDV3NEpzOFJxeHRDWHFra0RYcGV1Q2xEeEpYc0t6MEVNVFNvRldLWGh3ZGZnc000VXJFdTg5Y19saDBsQTdCLWJjanZmQjVDWkg1cml4SHdQWmprOGM?oc=5
@@ -158,18 +164,17 @@ Prices are Yahoo Finance daily closes; macro figures are official releases. Stat
 - Police place BYD Electronic executive in custody; firm says not related to business (SCMP, 2027-01-01T08:01:50.000Z) https://www.scmp.com/business/article/3380048/police-place-byd-electronic-executive-custody-firm-says-not-related-business
 - Small-cap stock under ₹150: Bajel Projects skyrockets 14% on new order worth ₹350 crore | Should you buy sell or hold? (Mint, 2027-01-01T07:24:05.000Z) https://www.livemint.com/market/stock-market-news/smallcap-stock-under-150-bajel-projects-skyrockets-14-on-new-order-worth-350-crore-should-you-buy-sell-or-hold-11798786323279.html
 - CDL launches luxury apartments in Shanghai’s Xintiandi at average $4,076 psf (Straits Times, 2027-01-01T07:20:00.000Z) https://www.straitstimes.com/business/cdl-launches-luxury-apartments-in-shanghais-xintiandi-at-average-4076-psf
-- Hong Kong expects more rate rises in 2027, cost of funding to get higher: analysts (SCMP, 2027-01-01T06:30:09.000Z) https://www.scmp.com/business/article/3380026/hong-kong-expects-more-rate-rises-2027-cost-funding-get-higher-analysts
 - 49,800% rally in 3 years! This small-cap power stock hits 20% upper circuit today; should you add it to your portfolio? (Mint, 2027-01-01T06:06:11.000Z) https://www.livemint.com/market/stock-market-news/after-33-rally-in-week-small-cap-power-stock-ujaas-energy-hits-20-upper-circuit-today-check-target-returns-11798781258383.html
 - US stock markets prediction: Will Dow Jones, S&P 500, Nasdaq face more selling in 2027? Forecast by experts on New Year (Mint, 2027-01-01T05:42:48.000Z) https://www.livemint.com/market/stock-market-news/us-stock-market-dow-jones-sp-500-nasdaq-2027-experts-11798779466854.html
 - Meesho stock rallies 5%, hits record high on huge volume; here's why (Business Standard, 2027-01-01T05:28:03.000Z) https://www.business-standard.com/markets/news/meesho-stock-rallies-5-hits-record-high-on-huge-volume-here-s-why-127010100221_1.html
 - Stock Market Highlights: Sensex, Nifty End First Session Of 2027 In Red; SBI Life, Cipla, IndiGo Among Top Losers (NDTV Profit, 2027-01-01T03:45:41.000Z) https://news.google.com/rss/articles/CBMi7wFBVV95cUxNbUlwRDQzdFAtazdidUJSbHRmckVLelJFLWc0VmY2RUpHLTBDMlE2Wm82NlB0aWtDUkZJSXBoLVBicmZPMWRNMVQyeGN6YzVsbWhidnp1RHZWanFVX3BWOHJJQ0J4QWVYTTQxcmdOdmxRcmltV29EdWY0U2ZWWUFtLXhnV1ZFbmg3N002b2pyS3duRmZFMjY3YVBpZS15MDVacTdzZGo0WnVtcEI4b2liS3lQT1Z6eGF1SFZtWUg1QktZemxsdXFrb3NObGRzSzlHdUdUUnZlM09Fb0M1c1JOXzdDZDRxM2JLQi0wX3hCRdIB9wFBVV95cUxQUnhCbkVrTDdhX2E3MzlaZEpoNkVPcEJRbE1YU0RzWDhKWWdnVnBocmhWbElvM2RMTkxyNG9JVEoweVJvVWF1aG9CZkVjUHVRdVpCaDZsYzFXSnUxMnZGLVN4eWwxellNdDRqVTNiU1RqNGZqMFVjQzhVa3FXVXpRZGlycXNtWW1TR0F1ZjdKUVhiQ05lQTI0d19MbkplQldiTW5lWTJSZzMwVTlzRmNjYmJNWkxqcHZ4LU92Sjk4UVJaU19zajVzVlg5UUp3MFVnV3hMMlRFRi04WFZSSzVkOEtFbUh6enZYZy1veGVIVXpURTY3ZzZn?oc=5
 - Markets are closed in Asia, set to reopen next week for new year (Economic Times, 2027-01-01T03:33:31.000Z) https://economictimes.indiatimes.com/markets/stocks/news/markets-are-closed-in-asia-set-to-reopen-next-week-for-new-year/articleshow/137214959.cms
 - US markets today: Why did Nasdaq, Dow Jones, S&P 500 end 2026 in the red? 3 key factors for Wall Street's sell-off (Mint, 2027-01-01T03:16:59.000Z) https://news.google.com/rss/articles/CBMijgJBVV95cUxPQ0VfN3NXdl95eE0zT1l6UFcwMmtpeGdlTzh3ZGx0VXVjNHFZckdJN05TbGxObmdiVkFKejdqZXBFUjg5WkdQSlhSY1AyWHpHbi04aGZuWmRoUktPc3VnMFd1bm1oY0d5S0p6SDNvUGRZQjM1Y2tCR1lXalJCZVRnZXNGSjdxU3l1UFM3dEpqeW9RMElkZVh1QXVVVjBvVllzNmUxTHJ3QV9fS3lBQ0w4UUtPam9qSG1KeGhoTGZPNjZCLWdDSEJ2S01fdjRNR1pHZWVtUkxKNVZjOTNGTmZOWi1vOGt3U0NWNGY0ZkdRME1veUpVWlZWSTdkU3U2Z0QyOUNLNVlzRzhhVFFfUGfSAZMCQVVfeXFMTXlnQ3h5S1FIY1M1Sks0c0VkNHR6T2VTaWhkZUxQT2xvX2U4dEdPYjJSd2o0Z3laUVNGX2dLcHJJRTJnM0dBOEVydTY1VGlQaFF4ODRXOFF1TjNIYlNXeXRoMVYyYk5jajRralZELU5ZSEVsV18yX3lZczh4NE1mSnNHNUk0Y2lFZmFHTk9IdXNkSkZkVlV4aFJraHhadUd2anBjS3B1STVGN2x3WmRESEV4OUdXTW5HTjFlX01Wa0ctdzYxeDBNUUNDeksteUNDUHlRckhwa0MtSEl3bXlVMEtPbVhUX3otZEFXWjN5MTdVcGdxQk43WjZuRjhZaE05NjdRVzdXbmU4ejdxS3VTYzg0MzQ?oc=5
-- Japan’s Takaichi Vows to Boost Economy Through Fiscal Policy (Bloomberg, 2027-01-01T02:53:17.000Z) https://www.bloomberg.com/news/articles/2027-01-01/japan-takaichi-economy-fiscal-policy-investment-corporate-growth-rising-wages
 - South Korea’s Exports Hit Record in 2026 on Chip Boom (WSJ, 2027-01-01T01:55:00.000Z) https://www.wsj.com/economy/trade/south-koreas-exports-hit-record-in-2026-on-chip-boom-30e92ca0?mod=rss_worldnews
 - Taiwan’s Lai Urges Firmer China Deterrence Citing Hong Kong (Bloomberg, 2027-01-01T01:33:04.000Z) https://www.bloomberg.com/news/articles/2027-01-01/taiwan-lai-ching-te-stronger-china-deterrence-citing-hong-kong
-- South Korea Exports Rise for 19th Month as Chip Boom Endures (Bloomberg, 2027-01-01T00:30:40.000Z) https://www.bloomberg.com/news/articles/2027-01-01/south-korea-exports-rise-for-19th-month-on-historic-chip-boom
-- Opinion | Trump Plays With Fire on Taiwan (WSJ, 2026-12-31T23:34:00.000Z) https://www.wsj.com/opinion/donald-trump-taiwan-china-xi-jinping-683bfd71?mod=rss_worldnews
+- South Korea Exports Rise for 19th Month as Chip Boom Endures (Bloomberg, 2027-01-01T01:11:00.000Z) https://news.google.com/rss/articles/CBMisgFBVV95cUxPM3RuX2J3MHhtby1WTXBDSDRPRnhCZ291ZzZQREVzczRWR0F6SEE5SEFoRFFyTmVLWjZOV2xjbWwzLU9kZ3VTZEZjNVNEYkJ0M2tmWTgxOTd5VXd6OFJLWXI1bEtOenpzaU8tWVcyc1NaV2pSUlg5bGp4c3BpMnNwNXFVYjdXZ3IxaTVGdUV3eTE3VUJTTkFnRHhkTGtJQ0JEU1FTdV9aelExNG45dEV4MU9B?oc=5
+- US stocks stumble to end 2026, down for fourth straight day (Straits Times, 2026-12-31T21:54:30.000Z) https://www.straitstimes.com/business/companies-markets/us-stocks-stumble-to-end-2026-down-for-fourth-straight-day
+- China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says (CNBC, 2026-12-31T17:03:21.000Z) https://www.cnbc.com/2026/12/31/china-taiwan-military-us-pentagon-report.html
 - Inside Mexico’s Race to Avoid Global Watchdog’s Dirty-Money List (Bloomberg, 2026-12-31T12:30:00.000Z) https://news.google.com/rss/articles/CBMitgFBVV95cUxOOTVLS0pKakZuNVZEZ0NUV3IxXzR5TDNtZ1dyNnN1Y3k5N2FISi14d0czTGFMaHNPeGUyTXlYeVNwZUd5QUY4U05OM01LakNTR0RneWN2dllQUjdkUHg3V0lNcms0a2Z3MWtlRVJOOEZUa3UzNzBidEZadno5MkNKd1A2cllaUnlRS2NGS2pPRlpJU1M4Q0VDbWZtcF9SekFaZlVDaGdJd1ZScUhTaTlIa2tMcEVzdw?oc=5
 - Singapore banking body’s pledge to cover cyberattack losses welcome, but execution is key (Straits Times, 2026-12-31T12:29:26.000Z) https://www.straitstimes.com/business/singapore-banking-bodys-pledge-to-cover-cyberattack-losses-welcome-but-execution-is-key
 - Singapore’s Wong Warns of Rising Cyber Threats, Economic Risks (Bloomberg, 2026-12-31T10:01:47.000Z) https://news.google.com/rss/articles/CBMisgFBVV95cUxQbkJoUVZjRm95OVB2bkczZ2dFenNlRDFTNTZWaG5VdHdTVGFTcGVRZzNwQnhHWTVyRDJkR1RleWNrOVNMbDVkZlRzVXljcnJjWTlFeC1YN18zWV92SUtJMnUzaTJFWHY4amNfS09qbWNwZEJiQ3JYSmFaUXRpcmNKZHNpeTJGOXZPbTJHTWo3cHpTU2JxWDF6TWZkSFdUUlFFMEZqQl9UMk1rOTFiQ1hjNl9R?oc=5
@@ -178,17 +183,13 @@ Prices are Yahoo Finance daily closes; macro figures are official releases. Stat
 - LONDON MARKET EARLY CALL: FTSE 100 seen down after Wall Street losses (Morningstar, 2026-12-31T07:04:47.000Z) https://news.google.com/rss/articles/CBMi3AFBVV95cUxQZWd6M3ppUV9CWWxJTXJjQ09pem5MR1JXOG9PZ0l1NWNOZzZLb0Vhc1pFYkJ3MnhSUjViRHJVVFVPSVYzX19ULWdBMmxDR2VFTzhkcXdiQkZPTGhuZGgyVjlGdjJ5QTVvSEIzQXVJb05LQTZic0o2eU4wNG9Iclg3MHhoZ1R1UUI3N2lUaUtVUU5sTTB3R1FaMDRKNTlBQUllaDdxQV9Fdml6OWUtRVB3Q09iaURjS0NXMWFwN3RLc0tTOUFzcEVvNFYwbF81ejRPQlVUZ3R1ZnVCWGU2?oc=5
 - Turbulent Year for European Stocks Hinged on Iran War and AI (Bloomberg, 2026-12-31T06:00:00.000Z) https://news.google.com/rss/articles/CBMisAFBVV95cUxPalpiaEN5NjlSal9xQmphQzNfZGF5ZkZ4NXdCUllCVm9CdHFYX1BIUXVaSmVfeWxYMWNyd3R1QnZUUTM0V2tHWFMzajdtYTI5WnFMTUYwTXh5M1d0N1NRcjk5Q3FLdDBuNGNTYmpBeG1WWS1jczY0dXVDeER3NVF4VWsydnZwUTI3UjZyYmdPT3cwYkJBSFcwVmRxUVBjS2F2elRVa2xlSzJmdzJLRlpoSg?oc=5
 - UK stocks’ biggest winners and losers of 2026 (Financial Times, 2026-12-31T05:00:28.000Z) https://www.ft.com/content/cdfd67d5-3ecd-47f8-9827-5bf367d0e473?syn-25a6b1a6=1
-- Australian shares set for smallest annual gain since 2014 as inflation, rate hikes bite (Reuters, 2026-12-31T00:20:00.000Z) https://news.google.com/rss/articles/CBMizAFBVV95cUxNbVFKNUdkLV9Day14UEMwWDZ4cXFoYVhXRmdDaElkaFJqSnJDcjlod3B1cENWT3Z2S2ZKT2c3YlVFd015SkVGV0EwemNHV0dkMDdOblF4YlViT2NRd2EwY0pqX2Z6WlpqbUpLVTJJYkJ3UjlMdEZ3WWw4dG1OM2FXSlN6YWlqNVFLbUZDVk5vMEVxbzZEWU5kbXJfd2NTaktVZDdKdHFCLTlwMGJHcG1kQUdPd1pxN3NERnVQQXBEMklzVGRPdElmbWd6eGg?oc=5
-- US stocks drop as AI uncertainty mounts (Straits Times, 2026-12-30T21:44:26.000Z) https://www.straitstimes.com/business/companies-markets/stocks-drop-as-ai-uncertainty-mounts
-- TSX falls as oil, mining shares decline (Reuters, 2026-12-30T21:34:24.000Z) https://news.google.com/rss/articles/CBMinwFBVV95cUxOdUhlMEt3cFhHb1V5NnFsNC14QjNGUnRpUlpEYVg1OXB1TW85LUpBelRsdXlOcHlhVFJHaGlnSl9VU2ZWaTNseGlEZjVadktXVTd1S1NEQ011MnViNHgtZ0J6dkVZWFNyNDNnTXJvald6TDlHa3dpUUw2MzZlRm93bm16ZUJUdjh0ZVV6UFlpZnk5YlREOUIzdnFKUVcyMVE?oc=5
-- IBOVESPA (^BVSP) charts, data and news (Yahoo Finance, 2026-12-30T21:20:00.000Z) https://news.google.com/rss/articles/CBMiVkFVX3lxTE15SU5rWjdzNTFwQTJlZHVaS0xuMElxR3VmcEFvYjA4bGNyUURHYmo1Tjg4QjdGQkNzR2g0bFllVWJSaG1xUXZiOHBFQy1mQ2I0MmZWc2FR?oc=5
-- Australian Stock Market Today: ASX 200 Futures Slip On Higher US Yield Pressure (Yahoo Finance, 2026-12-30T21:09:35.000Z) https://news.google.com/rss/articles/CBMinwFBVV95cUxNYjlyMHhqV0UyRWZub1cxVm1GU2xKRlNqalJGcnRIVW5GSS1QMmVZWW5QZnVRZTZvbm5ZUGE5LWhwZFl5UGRLSmFLd3EtWWU0aHVJMVVScXFmUVdMaHBVcUZVemZpRW5IQTVKSzNKRWtDcklfUUpPZ19YN2F6TGE5XzRzVWJ1WDdJUVV2Yi12VWd1YUJoZktRX1A5djB4NDg?oc=5
 - Spanish Inflation Cools to Nine-Month Low on Lower Fuel Prices (WSJ, 2026-12-30T12:38:00.000Z) https://www.wsj.com/economy/global/spanish-inflation-cools-to-nine-month-low-on-lower-fuel-prices-8b856d5b?mod=rss_socialeconomyfeed
 - New Bank Lending to Eurozone Businesses Jumped in November (WSJ, 2026-12-30T10:06:00.000Z) https://www.wsj.com/economy/global/new-bank-lending-to-eurozone-businesses-jumped-in-november-575ad6d8?mod=rss_worldnews
 
 ## Data warnings
 
-- 5 news feed(s) could not be read this time: Euronews business (HTTP 406); Guardian business (HTTP 403); RBI press releases (no items); Google News: site:economist.com stock markets indices (no items); Google News: site:economist.com central bank inflation oil dollar (no items).
+- 4 news feed(s) could not be read this time: Euronews business (HTTP 406); Guardian business (HTTP 403); RBI press releases (no items); Google News: site:economist.com stock markets indices (no items).
+- The written analysis is from 2027-01-01 and is being refreshed; the numbers are current.
 
 ## How to use this file
 
